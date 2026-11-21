@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+<style>@font-face{font-family:Inter;font-weight:800;src:url(Inter-800.woff2)}@font-face{font-family:Inter;font-weight:600;src:url(Inter-600.woff2)}</style>
+<defs>    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0" stop-color="#1D2741"/>
+      <stop offset="1" stop-color="#0E1424"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FF6B4A" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FF6B4A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A6B"/>
+      <stop offset="1" stop-color="#F0532F"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F3EC"/>
+      <stop offset="1" stop-color="#CFC8BC"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A6480"/>
+      <stop offset="1" stop-color="#2E3650"/>
+    </linearGradient>
+    <radialGradient id="pipGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFF6E8"/>
+      <stop offset="0.55" stop-color="#FFE3C8"/>
+      <stop offset="1" stop-color="#FFE3C8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+
+<radialGradient id="bgB" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#1A2338"/><stop offset="1" stop-color="#0B101D"/></radialGradient>
+<pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse"><circle cx="24" cy="24" r="1.6" fill="#8A93A8" opacity="0.10"/></pattern>
+</defs>
+<rect width="2560" height="1440" fill="url(#bgB)"/>
+<rect width="2560" height="1440" fill="url(#dots)"/>
+<text x="180" y="260" font-size="64" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">37,2 °C</text><text x="2180" y="300" font-size="72" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">8,1 Mrd.</text><text x="300" y="1180" font-size="80" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">1989</text><text x="2250" y="1150" font-size="90" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">206</text><text x="1900" y="1300" font-size="56" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">40 000 km</text><text x="120" y="700" font-size="52" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">3,8 Mrd. Jahre</text><text x="2350" y="720" font-size="70" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">196</text><text x="600" y="140" font-size="54" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">100 Billionen</text><text x="1500" y="170" font-size="60" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">71 %</text><text x="1050" y="1320" font-size="64" fill="#8A93A8" opacity="0.13" font-family="Inter" font-weight="600">1492</text>
+<ellipse cx="750" cy="700" rx="420" ry="300" fill="url(#glow)"/>
+<g transform="translate(750 728) scale(0.86) translate(-400 -415)">
+  <!-- linke Seite: zwei Augen -->
+  <g transform="matrix(1.9 1.1 0 2.2 210 300)">
+    <rect x="3" y="3" width="94" height="94" rx="14" fill="url(#left)"/>
+    <circle cx="30" cy="30" r="9" fill="#0E1424"/>
+    <circle cx="70" cy="70" r="9" fill="#0E1424"/>
+  </g>
+
+  <!-- rechte Seite: drei Augen -->
+  <g transform="matrix(1.9 -1.1 0 2.2 400 410)">
+    <rect x="3" y="3" width="94" height="94" rx="14" fill="url(#right)"/>
+    <circle cx="28" cy="72" r="9" fill="#0E1424" opacity="0.85"/>
+    <circle cx="50" cy="50" r="9" fill="#0E1424" opacity="0.85"/>
+    <circle cx="72" cy="28" r="9" fill="#0E1424" opacity="0.85"/>
+  </g>
+
+  <!-- Oberseite: ein leuchtendes Auge = die Idee -->
+  <g transform="matrix(1.9 -1.1 1.9 1.1 210 300)">
+    <rect x="3" y="3" width="94" height="94" rx="14" fill="url(#top)"/>
+    <rect x="10" y="10" width="80" height="24" rx="10" fill="#FFFFFF" opacity="0.14"/>
+    <circle cx="50" cy="50" r="24" fill="url(#pipGlow)"/>
+    <circle cx="50" cy="50" r="12" fill="#FFF8EE"/>
+  </g>
+
+</g>
+<text x="1020" y="735" font-family="Inter" font-weight="800" font-size="168" letter-spacing="-5" fill="#F3EFE7">Denk<tspan fill="#FF6B4A">würfel</tspan></text>
+<text x="1026" y="822" font-family="Inter" font-weight="600" font-size="46" fill="#8A93A8">Allgemeinwissen in Zahlen · jede Woche neu</text>
+</svg>

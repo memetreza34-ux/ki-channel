@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0" stop-color="#1D2741"/>
+      <stop offset="1" stop-color="#0E1424"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FF6B4A" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#FF6B4A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A6B"/>
+      <stop offset="1" stop-color="#F0532F"/>
+    </linearGradient>
+    <linearGradient id="left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F3EC"/>
+      <stop offset="1" stop-color="#CFC8BC"/>
+    </linearGradient>
+    <linearGradient id="right" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A6480"/>
+      <stop offset="1" stop-color="#2E3650"/>
+    </linearGradient>
+    <radialGradient id="pipGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#FFF6E8"/>
+      <stop offset="0.55" stop-color="#FFE3C8"/>
+      <stop offset="1" stop-color="#FFE3C8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#000" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="380" r="330" fill="url(#glow)"/>
+  <g transform="translate(400 415) scale(1.17) translate(-400 -415)">
+  <ellipse cx="400" cy="648" rx="230" ry="40" fill="url(#shadow)"/>
+
+  <!-- linke Seite: zwei Augen -->
+  <g transform="matrix(1.9 1.1 0 2.2 210 300)">
+    <rect x="3" y="3" width="94" height="94" rx="14" fill="url(#left)"/>
+    <circle cx="30" cy="30" r="9" fill="#0E1424"/>
+    <circle cx="70" cy="70" r="9" fill="#0E1424"/>
+  </g>
+
+  <!-- rechte Seite: drei Augen -->
+  <g transform="matrix(1.9 -1.1 0 2.2 400 410)">
+    <rect x="3" y="3" width="94" height="94" rx="14" fill="url(#right)"/>
+    <circle cx="28" cy="72" r="9" fill="#0E1424" opacity="0.85"/>
+    <circle cx="50" cy="50" r="9" fill="#0E1424" opacity="0.85"/>
+    <circle cx="72" cy="28" r="9" fill="#0E1424" opacity="0.85"/>
+  </g>
+
+  <!-- Oberseite: ein leuchtendes Auge = die Idee -->
+  <g transform="matrix(1.9 -1.1 1.9 1.1 210 300)">
+    <rect x="3" y="3" width="94" height="94" rx="14" fill="url(#top)"/>
+    <rect x="10" y="10" width="80" height="24" rx="10" fill="#FFFFFF" opacity="0.14"/>
+    <circle cx="50" cy="50" r="24" fill="url(#pipGlow)"/>
+    <circle cx="50" cy="50" r="12" fill="#FFF8EE"/>
+  </g>
+  </g>
+</svg>

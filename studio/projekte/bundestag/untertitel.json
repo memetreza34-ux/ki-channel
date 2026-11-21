@@ -1,0 +1,870 @@
+[
+  {
+    "text": "23",
+    "startMs": 20,
+    "endMs": 450,
+    "timestampMs": 780,
+    "confidence": 0.962617
+  },
+  {
+    "text": " Leute",
+    "startMs": 450,
+    "endMs": 840,
+    "timestampMs": 1160,
+    "confidence": 0.995235
+  },
+  {
+    "text": " haben",
+    "startMs": 840,
+    "endMs": 1210,
+    "timestampMs": 1460,
+    "confidence": 0.997341
+  },
+  {
+    "text": " 2025",
+    "startMs": 1210,
+    "endMs": 2180,
+    "timestampMs": 2680,
+    "confidence": 0.984273
+  },
+  {
+    "text": " ihren",
+    "startMs": 2180,
+    "endMs": 2550,
+    "timestampMs": 2900,
+    "confidence": 0.989385
+  },
+  {
+    "text": " Wahlkreis",
+    "startMs": 2550,
+    "endMs": 3170,
+    "timestampMs": 3160,
+    "confidence": 0.99689
+  },
+  {
+    "text": " gewonnen",
+    "startMs": 3170,
+    "endMs": 3830,
+    "timestampMs": 3620,
+    "confidence": 0.981478
+  },
+  {
+    "text": " und",
+    "startMs": 3830,
+    "endMs": 4010,
+    "timestampMs": 4000,
+    "confidence": 0.736043
+  },
+  {
+    "text": " sitzen",
+    "startMs": 4010,
+    "endMs": 4240,
+    "timestampMs": 4260,
+    "confidence": 0.987843
+  },
+  {
+    "text": " trotzdem",
+    "startMs": 4240,
+    "endMs": 4680,
+    "timestampMs": 4760,
+    "confidence": 0.952786
+  },
+  {
+    "text": " nicht",
+    "startMs": 4680,
+    "endMs": 4950,
+    "timestampMs": 4980,
+    "confidence": 0.986848
+  },
+  {
+    "text": " im",
+    "startMs": 4950,
+    "endMs": 5040,
+    "timestampMs": 5180,
+    "confidence": 0.990331
+  },
+  {
+    "text": " Bundestag.",
+    "startMs": 5040,
+    "endMs": 5780,
+    "timestampMs": 5520,
+    "confidence": 0.895528
+  },
+  {
+    "text": " Das",
+    "startMs": 5780,
+    "endMs": 5960,
+    "timestampMs": 6060,
+    "confidence": 0.994097
+  },
+  {
+    "text": " ist",
+    "startMs": 5960,
+    "endMs": 6230,
+    "timestampMs": 6300,
+    "confidence": 0.999237
+  },
+  {
+    "text": " kein",
+    "startMs": 6230,
+    "endMs": 6380,
+    "timestampMs": 6480,
+    "confidence": 0.998997
+  },
+  {
+    "text": " Fehler,",
+    "startMs": 6380,
+    "endMs": 6870,
+    "timestampMs": 6740,
+    "confidence": 0.998751
+  },
+  {
+    "text": " das",
+    "startMs": 6870,
+    "endMs": 7050,
+    "timestampMs": 7100,
+    "confidence": 0.987037
+  },
+  {
+    "text": " ist",
+    "startMs": 7050,
+    "endMs": 7230,
+    "timestampMs": 7300,
+    "confidence": 0.997778
+  },
+  {
+    "text": " Absicht,",
+    "startMs": 7230,
+    "endMs": 7820,
+    "timestampMs": 7500,
+    "confidence": 0.994232
+  },
+  {
+    "text": " denn",
+    "startMs": 7820,
+    "endMs": 8060,
+    "timestampMs": 8160,
+    "confidence": 0.965867
+  },
+  {
+    "text": " der",
+    "startMs": 8060,
+    "endMs": 8240,
+    "timestampMs": 8440,
+    "confidence": 0.998182
+  },
+  {
+    "text": " Bundestag",
+    "startMs": 8240,
+    "endMs": 8770,
+    "timestampMs": 8780,
+    "confidence": 0.998791
+  },
+  {
+    "text": " ist",
+    "startMs": 8770,
+    "endMs": 8950,
+    "timestampMs": 9100,
+    "confidence": 0.996375
+  },
+  {
+    "text": " immer",
+    "startMs": 8950,
+    "endMs": 9250,
+    "timestampMs": 9400,
+    "confidence": 0.996972
+  },
+  {
+    "text": " weitergewachsen.",
+    "startMs": 9250,
+    "endMs": 10340,
+    "timestampMs": 9680,
+    "confidence": 0.994806
+  },
+  {
+    "text": " Vorgesehen",
+    "startMs": 10340,
+    "endMs": 11230,
+    "timestampMs": 10660,
+    "confidence": 0.722827
+  },
+  {
+    "text": " sind",
+    "startMs": 11230,
+    "endMs": 11420,
+    "timestampMs": 11180,
+    "confidence": 0.997577
+  },
+  {
+    "text": " knapp",
+    "startMs": 11420,
+    "endMs": 11810,
+    "timestampMs": 11480,
+    "confidence": 0.998988
+  },
+  {
+    "text": " 600",
+    "startMs": 11810,
+    "endMs": 12520,
+    "timestampMs": 11940,
+    "confidence": 0.99572
+  },
+  {
+    "text": " Sitze,",
+    "startMs": 12520,
+    "endMs": 13040,
+    "timestampMs": 12260,
+    "confidence": 0.980598
+  },
+  {
+    "text": " 2021",
+    "startMs": 13040,
+    "endMs": 13980,
+    "timestampMs": 13640,
+    "confidence": 0.959476
+  },
+  {
+    "text": " saßen",
+    "startMs": 13980,
+    "endMs": 14440,
+    "timestampMs": 13900,
+    "confidence": 0.991628
+  },
+  {
+    "text": " dort",
+    "startMs": 14440,
+    "endMs": 14760,
+    "timestampMs": 14340,
+    "confidence": 0.999725
+  },
+  {
+    "text": " 736",
+    "startMs": 14760,
+    "endMs": 15450,
+    "timestampMs": 14560,
+    "confidence": 0.997988
+  },
+  {
+    "text": " Abgeordnete.",
+    "startMs": 15450,
+    "endMs": 16640,
+    "timestampMs": 15860,
+    "confidence": 0.839079
+  },
+  {
+    "text": " Schuld",
+    "startMs": 16640,
+    "endMs": 17040,
+    "timestampMs": 17020,
+    "confidence": 0.957941
+  },
+  {
+    "text": " waren",
+    "startMs": 17040,
+    "endMs": 17370,
+    "timestampMs": 17320,
+    "confidence": 0.995507
+  },
+  {
+    "text": " deine",
+    "startMs": 17370,
+    "endMs": 17690,
+    "timestampMs": 17560,
+    "confidence": 0.928244
+  },
+  {
+    "text": " zwei",
+    "startMs": 17690,
+    "endMs": 17960,
+    "timestampMs": 17800,
+    "confidence": 0.923365
+  },
+  {
+    "text": " Stimmen.",
+    "startMs": 17960,
+    "endMs": 18460,
+    "timestampMs": 17940,
+    "confidence": 0.999468
+  },
+  {
+    "text": " Die",
+    "startMs": 18460,
+    "endMs": 18620,
+    "timestampMs": 18700,
+    "confidence": 0.998068
+  },
+  {
+    "text": " Erststimme",
+    "startMs": 18620,
+    "endMs": 19170,
+    "timestampMs": 19040,
+    "confidence": 0.966109
+  },
+  {
+    "text": " wählt",
+    "startMs": 19170,
+    "endMs": 19500,
+    "timestampMs": 19420,
+    "confidence": 0.997718
+  },
+  {
+    "text": " eine",
+    "startMs": 19500,
+    "endMs": 19750,
+    "timestampMs": 19740,
+    "confidence": 0.998049
+  },
+  {
+    "text": " Person",
+    "startMs": 19750,
+    "endMs": 20050,
+    "timestampMs": 20060,
+    "confidence": 0.998841
+  },
+  {
+    "text": " aus",
+    "startMs": 20050,
+    "endMs": 20250,
+    "timestampMs": 20300,
+    "confidence": 0.998483
+  },
+  {
+    "text": " deinem",
+    "startMs": 20250,
+    "endMs": 20540,
+    "timestampMs": 20420,
+    "confidence": 0.977491
+  },
+  {
+    "text": " Wahlkreis.",
+    "startMs": 20540,
+    "endMs": 21240,
+    "timestampMs": 20800,
+    "confidence": 0.999397
+  },
+  {
+    "text": " Die",
+    "startMs": 21240,
+    "endMs": 21420,
+    "timestampMs": 21520,
+    "confidence": 0.999051
+  },
+  {
+    "text": " Zweitstimme",
+    "startMs": 21420,
+    "endMs": 22110,
+    "timestampMs": 21560,
+    "confidence": 0.986782
+  },
+  {
+    "text": " entscheidet,",
+    "startMs": 22110,
+    "endMs": 22900,
+    "timestampMs": 22340,
+    "confidence": 0.999083
+  },
+  {
+    "text": " wie",
+    "startMs": 22900,
+    "endMs": 23110,
+    "timestampMs": 22880,
+    "confidence": 0.996945
+  },
+  {
+    "text": " viele",
+    "startMs": 23110,
+    "endMs": 23390,
+    "timestampMs": 23120,
+    "confidence": 0.953956
+  },
+  {
+    "text": " Sitze",
+    "startMs": 23390,
+    "endMs": 23690,
+    "timestampMs": 23340,
+    "confidence": 0.983958
+  },
+  {
+    "text": " eine",
+    "startMs": 23690,
+    "endMs": 23940,
+    "timestampMs": 23640,
+    "confidence": 0.998761
+  },
+  {
+    "text": " Partei",
+    "startMs": 23940,
+    "endMs": 24300,
+    "timestampMs": 23920,
+    "confidence": 0.998797
+  },
+  {
+    "text": " bekommt.",
+    "startMs": 24300,
+    "endMs": 25000,
+    "timestampMs": 24380,
+    "confidence": 0.996917
+  },
+  {
+    "text": " Holt",
+    "startMs": 25060,
+    "endMs": 25250,
+    "timestampMs": 25140,
+    "confidence": 0.900015
+  },
+  {
+    "text": " eine",
+    "startMs": 25250,
+    "endMs": 25510,
+    "timestampMs": 25520,
+    "confidence": 0.996683
+  },
+  {
+    "text": " Partei",
+    "startMs": 25510,
+    "endMs": 25900,
+    "timestampMs": 25760,
+    "confidence": 0.997681
+  },
+  {
+    "text": " mehr",
+    "startMs": 25900,
+    "endMs": 26160,
+    "timestampMs": 26100,
+    "confidence": 0.993942
+  },
+  {
+    "text": " Wahlkreise",
+    "startMs": 26160,
+    "endMs": 26880,
+    "timestampMs": 26380,
+    "confidence": 0.999192
+  },
+  {
+    "text": " als",
+    "startMs": 26880,
+    "endMs": 26990,
+    "timestampMs": 26900,
+    "confidence": 0.475083
+  },
+  {
+    "text": " ihr",
+    "startMs": 26990,
+    "endMs": 27170,
+    "timestampMs": 27080,
+    "confidence": 0.976084
+  },
+  {
+    "text": " Sitze",
+    "startMs": 27170,
+    "endMs": 27500,
+    "timestampMs": 27260,
+    "confidence": 0.983327
+  },
+  {
+    "text": " zustehen,",
+    "startMs": 27500,
+    "endMs": 28140,
+    "timestampMs": 27640,
+    "confidence": 0.667493
+  },
+  {
+    "text": " durfte",
+    "startMs": 28140,
+    "endMs": 28520,
+    "timestampMs": 28260,
+    "confidence": 0.885638
+  },
+  {
+    "text": " sie",
+    "startMs": 28520,
+    "endMs": 28710,
+    "timestampMs": 28540,
+    "confidence": 0.997025
+  },
+  {
+    "text": " die",
+    "startMs": 28710,
+    "endMs": 28900,
+    "timestampMs": 28700,
+    "confidence": 0.9987
+  },
+  {
+    "text": " Extrasitze",
+    "startMs": 28900,
+    "endMs": 29540,
+    "timestampMs": 28940,
+    "confidence": 0.645312
+  },
+  {
+    "text": " behalten.",
+    "startMs": 29540,
+    "endMs": 30200,
+    "timestampMs": 29420,
+    "confidence": 0.988604
+  },
+  {
+    "text": " Und",
+    "startMs": 30200,
+    "endMs": 30400,
+    "timestampMs": 30460,
+    "confidence": 0.993267
+  },
+  {
+    "text": " alle",
+    "startMs": 30400,
+    "endMs": 30660,
+    "timestampMs": 30660,
+    "confidence": 0.998894
+  },
+  {
+    "text": " anderen",
+    "startMs": 30660,
+    "endMs": 31150,
+    "timestampMs": 31000,
+    "confidence": 0.975502
+  },
+  {
+    "text": " bekamen",
+    "startMs": 31150,
+    "endMs": 31520,
+    "timestampMs": 31280,
+    "confidence": 0.98089
+  },
+  {
+    "text": " Ausgleich.",
+    "startMs": 31520,
+    "endMs": 32400,
+    "timestampMs": 31760,
+    "confidence": 0.9936
+  },
+  {
+    "text": " Mit",
+    "startMs": 32400,
+    "endMs": 32590,
+    "timestampMs": 32640,
+    "confidence": 0.997276
+  },
+  {
+    "text": " jeder",
+    "startMs": 32590,
+    "endMs": 32910,
+    "timestampMs": 32900,
+    "confidence": 0.998658
+  },
+  {
+    "text": " Wahl",
+    "startMs": 32910,
+    "endMs": 33170,
+    "timestampMs": 33120,
+    "confidence": 0.999706
+  },
+  {
+    "text": " wurde",
+    "startMs": 33170,
+    "endMs": 33510,
+    "timestampMs": 33340,
+    "confidence": 0.997109
+  },
+  {
+    "text": " der",
+    "startMs": 33510,
+    "endMs": 33670,
+    "timestampMs": 33520,
+    "confidence": 0.999112
+  },
+  {
+    "text": " Saal",
+    "startMs": 33670,
+    "endMs": 33910,
+    "timestampMs": 33680,
+    "confidence": 0.980137
+  },
+  {
+    "text": " größer.",
+    "startMs": 33910,
+    "endMs": 34640,
+    "timestampMs": 34080,
+    "confidence": 0.996795
+  },
+  {
+    "text": " Also",
+    "startMs": 34640,
+    "endMs": 34900,
+    "timestampMs": 34940,
+    "confidence": 0.998034
+  },
+  {
+    "text": " hat",
+    "startMs": 34900,
+    "endMs": 35100,
+    "timestampMs": 35140,
+    "confidence": 0.997931
+  },
+  {
+    "text": " der",
+    "startMs": 35100,
+    "endMs": 35300,
+    "timestampMs": 35300,
+    "confidence": 0.999527
+  },
+  {
+    "text": " Bundestag",
+    "startMs": 35300,
+    "endMs": 35900,
+    "timestampMs": 35660,
+    "confidence": 0.999047
+  },
+  {
+    "text": " die",
+    "startMs": 35900,
+    "endMs": 36160,
+    "timestampMs": 35940,
+    "confidence": 0.999542
+  },
+  {
+    "text": " Notbremse",
+    "startMs": 36160,
+    "endMs": 36690,
+    "timestampMs": 36220,
+    "confidence": 0.996145
+  },
+  {
+    "text": " gezogen.",
+    "startMs": 36690,
+    "endMs": 37400,
+    "timestampMs": 36800,
+    "confidence": 0.998342
+  },
+  {
+    "text": " Seit",
+    "startMs": 37400,
+    "endMs": 37740,
+    "timestampMs": 37680,
+    "confidence": 0.999035
+  },
+  {
+    "text": " 2025",
+    "startMs": 37740,
+    "endMs": 38800,
+    "timestampMs": 38920,
+    "confidence": 0.995843
+  },
+  {
+    "text": " gibt",
+    "startMs": 38800,
+    "endMs": 39100,
+    "timestampMs": 39220,
+    "confidence": 0.997238
+  },
+  {
+    "text": " es",
+    "startMs": 39100,
+    "endMs": 39370,
+    "timestampMs": 39420,
+    "confidence": 0.998814
+  },
+  {
+    "text": " genau",
+    "startMs": 39370,
+    "endMs": 39690,
+    "timestampMs": 39700,
+    "confidence": 0.998658
+  },
+  {
+    "text": " 630",
+    "startMs": 39690,
+    "endMs": 40480,
+    "timestampMs": 40020,
+    "confidence": 0.996932
+  },
+  {
+    "text": " Sitze.",
+    "startMs": 40480,
+    "endMs": 41160,
+    "timestampMs": 40780,
+    "confidence": 0.996278
+  },
+  {
+    "text": " Keinen",
+    "startMs": 41160,
+    "endMs": 41710,
+    "timestampMs": 41380,
+    "confidence": 0.997737
+  },
+  {
+    "text": " einzigen",
+    "startMs": 41710,
+    "endMs": 42250,
+    "timestampMs": 41800,
+    "confidence": 0.979578
+  },
+  {
+    "text": " mehr.",
+    "startMs": 42250,
+    "endMs": 42840,
+    "timestampMs": 42160,
+    "confidence": 0.998967
+  },
+  {
+    "text": " Gewinnt",
+    "startMs": 42840,
+    "endMs": 43220,
+    "timestampMs": 43060,
+    "confidence": 0.997731
+  },
+  {
+    "text": " eine",
+    "startMs": 43220,
+    "endMs": 43440,
+    "timestampMs": 43440,
+    "confidence": 0.998331
+  },
+  {
+    "text": " Partei",
+    "startMs": 43440,
+    "endMs": 43770,
+    "timestampMs": 43660,
+    "confidence": 0.998548
+  },
+  {
+    "text": " jetzt",
+    "startMs": 43770,
+    "endMs": 44040,
+    "timestampMs": 43980,
+    "confidence": 0.995421
+  },
+  {
+    "text": " zu",
+    "startMs": 44040,
+    "endMs": 44200,
+    "timestampMs": 44240,
+    "confidence": 0.998658
+  },
+  {
+    "text": " viele",
+    "startMs": 44200,
+    "endMs": 44420,
+    "timestampMs": 44440,
+    "confidence": 0.9876
+  },
+  {
+    "text": " Wahlkreise,",
+    "startMs": 44420,
+    "endMs": 45120,
+    "timestampMs": 44720,
+    "confidence": 0.999613
+  },
+  {
+    "text": " gehen",
+    "startMs": 45120,
+    "endMs": 45440,
+    "timestampMs": 45400,
+    "confidence": 0.975266
+  },
+  {
+    "text": " die",
+    "startMs": 45440,
+    "endMs": 45630,
+    "timestampMs": 45640,
+    "confidence": 0.998193
+  },
+  {
+    "text": " knappsten",
+    "startMs": 45630,
+    "endMs": 46200,
+    "timestampMs": 45800,
+    "confidence": 0.960867
+  },
+  {
+    "text": " Sieger leer",
+    "startMs": 46200,
+    "endMs": 46860,
+    "timestampMs": 46220,
+    "confidence": 0.987033
+  },
+  {
+    "text": " aus.",
+    "startMs": 46860,
+    "endMs": 47240,
+    "timestampMs": 46780,
+    "confidence": 0.962168
+  },
+  {
+    "text": " So",
+    "startMs": 47240,
+    "endMs": 47430,
+    "timestampMs": 47580,
+    "confidence": 0.986715
+  },
+  {
+    "text": " wurden",
+    "startMs": 47430,
+    "endMs": 48000,
+    "timestampMs": 47800,
+    "confidence": 0.998399
+  },
+  {
+    "text": " es",
+    "startMs": 48000,
+    "endMs": 48180,
+    "timestampMs": 47980,
+    "confidence": 0.998235
+  },
+  {
+    "text": " 23.",
+    "startMs": 48180,
+    "endMs": 49040,
+    "timestampMs": 48720,
+    "confidence": 0.993629
+  },
+  {
+    "text": " Gewonnen.",
+    "startMs": 49040,
+    "endMs": 50040,
+    "timestampMs": 49320,
+    "confidence": 0.981802
+  },
+  {
+    "text": " Und",
+    "startMs": 50040,
+    "endMs": 50190,
+    "timestampMs": 50260,
+    "confidence": 0.966663
+  },
+  {
+    "text": " trotzdem",
+    "startMs": 50190,
+    "endMs": 50550,
+    "timestampMs": 50600,
+    "confidence": 0.999527
+  },
+  {
+    "text": " draußen.",
+    "startMs": 50550,
+    "endMs": 51080,
+    "timestampMs": 50980,
+    "confidence": 0.992411
+  },
+  {
+    "text": " Fair?",
+    "startMs": 51080,
+    "endMs": 51420,
+    "timestampMs": 51340,
+    "confidence": 0.693808
+  },
+  {
+    "text": " oder",
+    "startMs": 51420,
+    "endMs": 51660,
+    "timestampMs": 51640,
+    "confidence": 0.986327
+  },
+  {
+    "text": " nicht?",
+    "startMs": 51660,
+    "endMs": 52440,
+    "timestampMs": 51900,
+    "confidence": 0.984722
+  }
+]

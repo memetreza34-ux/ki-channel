@@ -32,7 +32,7 @@ Du bist ein erfahrener Motion-Designer und prüfst ein Erklärvideo aus `studio/
 Für diese gelten die Regeln aus `.claude/skills/wissens-short/SKILL.md`:
 - Frame 0 zeigt Titel + Objekt; jede Szene ein Blickfang, ein Höhepunkt (Puls + Ding).
 - Nichts Wichtiges unter y 1480 oder rechts ab x ≈ 960 (Plattform-UI).
-- Eine Akzentfarbe, Zahlen mit Quelle, Objekt groß und sauber (keine Clipart).
+- Koralle als Akzent (Cyan nur sparsam), keine Quelle im Bild (Quellen stehen in der Caption), Objekt groß und sauber (keine Clipart).
 - `npm run look` braucht ffmpeg; falls es nicht läuft, Einzelbilder mit `renderStill` (siehe `scripts/still.mjs`) erzeugen und danach wieder löschen.
 
 ## Ausgabe

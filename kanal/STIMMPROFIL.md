@@ -1,6 +1,6 @@
 # Stimmprofil Denkwürfel
 
-Entwurf vom 2026-11-07. Seit 2026-11-08 freigegeben: Arman hat den Klon seiner Stimme (normale Qwen-Version) für das GPS-Video freigegeben. Jeder weitere Klon-Text braucht seine Hörfreigabe.
+Entwurf vom 2026-11-07. Seit 2026-11-08 freigegeben: Arman hat den Klon seiner Stimme (normale Qwen-Version) für das GPS-Video freigegeben. Seit 2026-11-15 (`PRODUKTION.md`) braucht ein Klon-Text keine einzelne Hörfreigabe mehr; Claude prüft ihn selbst (Pausen kürzen, Whisper-Abgleich mit dem Skript).
 
 **Idee:** Die Bauart des Sprechens stammt aus der Vorbild-Analyse in `.claude/skills/wissens-short/SKILL.md`. Die Stimme selbst ist eine andere.
 
@@ -53,3 +53,5 @@ Arman will prüfen, ob ein Klon seiner eigenen Stimme die Aufnahme ersetzen kann
 - **Nachbesserung:** Absatz 4 und 6 neu mit getrennter Schreibweise („Hundertstel Sekunden“, „Millionstel Sekunden“). Arman wählte beide neu. Ergebnis `proben/qwen-normal-gps-ganz-v2.wav`: 67,0 s, 169 Wörter pro Minute. Für Klon-Texte Bruchzahlen deshalb getrennt schreiben.
 - **Freigabe 2026-11-08:** Arman gibt `qwen-normal-gps-ganz-v2.wav` für das GPS-Video frei. Regeln in `.claude/arman-regeln.md`, `studio/CLAUDE.md` und Skill `wissens-short` angepasst.
 - **Freigabe 2026-11-12:** Arman gibt die Klon-Fassung für `GPS-Mittel` frei (`studio/public/projekte/gps-mittel/voiceover.wav`, 55,4 s). Vorher Pausen gekürzt, weil sie ihm in den Sätzen zu lang waren: im Satz 0,12 s, nach Komma 0,18 s, Satzende 0,30 s (`kanal/stimme/pausen-kuerzen.py`, Rohton bleibt als `voiceover-roh.wav`). Ab jetzt jeden Klon-Ton so kürzen, bevor Arman ihn hört.
+- **Freigabe 2026-11-14:** Arman gibt die Klon-Fassung für den Bundestag-Short frei (`studio/public/projekte/bundestag/voiceover.wav`, 63,2 s, Pausen gekürzt). Aussprache-Ergänzungen in `mac-stimme-normal.py`: „US-Kongress“ → „U Es Kongress“, Jahreszahlen 2021/2023/2025 ausgeschrieben. Rechenzeit diesmal 43 Min statt 6, weil der Mac-Speicher voll war (15 GB Swap) – vor dem Lauf große Apps schließen.
+- **Freigabe 2026-11-15:** Arman gibt Bundestag v2 frei (`studio/public/projekte/bundestag/voiceover-v2.wav`, 53,4 s). Der Klon hatte den kurzen Schlusssatz verschluckt; er wurde einzeln nachgeklont und angehängt. Kurze Fragen am Ende besser als eigenen Absatz schreiben und nach dem Lauf mit Whisper prüfen.

@@ -1,5 +1,7 @@
 # Studio — Arbeitsvertrag
 
+> **Verbindlicher 1-Phasen-Vollautopilot mit Google Flow:** Siehe [PRODUKTION.md](../PRODUKTION.md). Der Agent führt Produktionen von Skript, Voiceover (`kanal/stimme/`), Flow MCP-Bilderzeugung, Cover-Auswahl und Bildkontrolle bis zum finalen Render komplett autonom in einem durchgehenden Lauf aus.
+
 Hier entstehen alle Videos des Kanals **Denkwürfel**: ein Erklärkanal für Allgemeinwissen in Zahlen (Biologie, Geschichte, Politik, Geographie, Ideologien …) als 9:16-Shorts.
 
 **Standard für jedes neue Video: Skill `wissens-short`** – Look, Bewegungssprache, Sicherheitszonen, Sounds, Musik und Checkliste stehen dort. Grundlook seit 2026-11-11 ist das **Mittelding** (`projekte/wissen/mittel.tsx`, Beispiele `GPS-Mittel` und `Mittel-Stilbilder`). Weitere Bausteine: `projekte/wissen/` (`bausteine.tsx`, `stil.tsx`, `welten.tsx`). Prüfbilder: `npm run look -- <ID>`, MP4: `npm run render -- <ID>` (beide gehen auch ohne System-ffmpeg; dann ohne Kontaktbogen).
@@ -13,13 +15,11 @@ Mit Arman auf Deutsch, kurz und klar.
 
 Im Zweifel mit dem Ersteller anfangen; einzelne Szenen, die mehr brauchen, in einem eigenen Projekt bauen.
 
-## Drei Phasen (jedes Kanal-Video)
+## Ablauf jedes Kanal-Videos
 
-Armans Ordner: `kanal/shorts/<Montag>_bis_<Sonntag>/<thema>/` mit `audio/` und `export/` (siehe `kanal/README.md`).
+Verbindlich ist der 1-Phasen-Vollautopilot in [`PRODUKTION.md`](../PRODUKTION.md): Thema → Skript → Klon-Ton (`kanal/stimme/`) → Flow-Bilder mit Referenz und Cover-Auswahl → Eigenkontrolle → Render → Ablage, ohne Freigabe-Stopps.
 
-1. **Phase 1 – Skript (Claude, ohne Freigabe-Stopps):** Thema, Recherche, `studio/projekte/<thema>/skript.md` (Fakten + Quelle + Datum, Szenenplan), Kanal-Ordner anlegen, `audio/script.txt` (nur Sprechtext, Absätze mit Leerzeile, 1:1 kopierbar) + `audio/LIES-MICH.txt`. **Keine Animation, kein Render.** Dann auf Armans Audio warten.
-2. **Phase 2 – Audio (Arman):** Aufnahme in `audio/` (eine Datei oder `1.m4a … n.m4a`) – oder Klon seiner Stimme (`kanal/STIMMPROFIL.md`): erzeugen, Pausen kürzen (`kanal/stimme/pausen-kuerzen.py`), dann erst Arman vorspielen; ins Video nur nach seiner Hörfreigabe.
-3. **Phase 3 – Video (Claude):** Audio säubern → Wortzeiten → Absatzgrenzen → Szenen direkt auf die echte Stimme bauen, Sounds + leise Musik (`musik-wissen.py`), ansehen, Render, -14 LUFS. `export/` füllen: `video.mp4`, `cover.png` (1280×720), `caption.txt` (Titel, Beschreibung, Kapitel mit Zeiten, Quellen, 5 Hashtags), `untertitel-zeitstempel.txt` (`00:00 Satz` je Zeile, wie FinanzNeo).
+Ordner (siehe `kanal/README.md`): `kanal/shorts/<Montag>_bis_<Sonntag>/Clip-<n>/` mit genau `Short.mp4`, `Cover.png`, `Caption.txt` (Titel, Beschreibung, Kapitel, Quellen, Hinweis auf KI-Bilder und Klon-Stimme, 5 Hashtags); alles andere in `kanal/arbeit/<Montag>_bis_<Sonntag>/Clip-<n>/` (`script.txt`, Ton, Rohbilder, `untertitel.srt`, `untertitel-zeitstempel.txt`, `TITEL.txt`). Fertiges Video auf -14 LUFS.
 
 ## Ablauf (eigenes Projekt)
 
@@ -44,7 +44,7 @@ Ohne angesehene Bilder gilt nichts als fertig. Ein bestandener Typecheck sagt ni
 - **Kontinuität vor Effekt:** dasselbe Objekt über Szenen weiterführen (z. B. Kamera zoomt ins Handy → nächste Szene startet im Zoom). Sonst harter Schnitt.
 - **Text-Rollen:** Überschrift (3–7 Wörter) ordnet ein · Untertitel = gesprochener Text · Labels kurz · nie denselben Satz zweimal im Bild.
 - **Ton:** Soundeffekte leise (0,3–0,5) und nur an echten Ereignissen (Klick, Ankunft, Ergebnis).
-- **Look:** Kanal-Look ist das Mittelding (`projekte/wissen/mittel.tsx`): isometrische 3D-Bühne in Navy, matte Objekte, Korallrot als einzige Akzentfarbe, Wort-Untertitel aus `stil.tsx`. Ereignisse hängen an gesprochenen Wörtern (Muster: `bei('wort')` in `GpsMittel.tsx`). Die `ThemeProvider`-Designs unten gelten nur für Werbung/Spots. Faceless.
+- **Look:** Bildwelt laut `PRODUKTION.md` („High-Tech & Data Editorial 2.5D“): isometrische 3D-Bühne in Navy, matte Objekte, Korallrot als Akzent, Cyan als zweite Signalfarbe. Code-Bausteine im selben Look: das Mittelding (`projekte/wissen/mittel.tsx`), Wort-Untertitel aus `stil.tsx`. Ereignisse hängen an gesprochenen Wörtern (Muster: `bei('wort')` in `GpsMittel.tsx`). Die `ThemeProvider`-Designs unten gelten nur für Werbung/Spots. Faceless.
 
 ## Werkzeuge für jedes Thema (`projekte/wissen/erklaer-werkzeuge.tsx`)
 
@@ -139,7 +139,7 @@ Ansehen: Composition `Design-Katalog`. Farben im Code über `useTheme().c.*`, ni
 ## Wahrheit & Medien
 
 - Keine erfundenen Zahlen oder Fakten. Beispielwerte sichtbar als „Beispiel“ kennzeichnen.
-- Keine KI-generierten Bilder, Videos oder Stimmen ohne Armans ausdrückliche Freigabe für genau dieses Video. Erlaubt ohne Rückfrage: Code-Grafik (React/SVG), alle Icon-Sammlungen oben, die Lottie-Dateien in `public/lottie` (bei `emoji/` mit Namensnennung), die Kenney-CC0-Sounds in `public/sfx`, Dateien von Arman. Neue Downloads nur nach Rückfrage (Datei, Quelle, Größe, Lizenz).
+- KI-Bilder kommen aus Google Flow (`flow-mcp`) und sind ohne Rückfrage erlaubt (0 Credits); Flow-Videos kosten Credits und brauchen Armans OK; Stimme nur Armans Klon. Ebenfalls erlaubt ohne Rückfrage: Code-Grafik (React/SVG), alle Icon-Sammlungen oben, die Lottie-Dateien in `public/lottie` (bei `emoji/` mit Namensnennung), die Kenney-CC0-Sounds in `public/sfx`, Dateien von Arman. Neue Downloads nur nach Rückfrage (Datei, Quelle, Größe, Lizenz).
 - Nachgebaute App-Oberflächen sind Illustration – nie als echten Screenshot ausgeben.
 - Nur melden, was wirklich passiert ist: gebaut ≠ gerendert ≠ angesehen ≠ freigegeben.
 
@@ -156,7 +156,7 @@ Ansehen: Composition `Design-Katalog`. Farben im Code über `useTheme().c.*`, ni
 ## Stimme & Musik
 
 - **Armans Aufnahme (Standard):** je Absatz eine Datei `1.m4a … n.m4a` nach `public/projekte/<slug>/aufnahme/` → `python3 studio/scripts/stimme-aufnahme.py <slug>` säubert, setzt zusammen, schreibt `voiceover.wav` + `absaetze.json` und Wortzeiten. Sprechzettel für Arman: `projekte/<slug>/SPRECHZETTEL.md`.
-- **Stimme nur Arman:** Armans Aufnahme oder der Klon seiner eigenen Stimme (Freigabe 2026-11-08, Ablauf in `kanal/STIMMPROFIL.md`, Skript `kanal/stimme/mac-stimme-normal.py`). Jeder Klon-Text braucht vor dem Einbau Armans Hörfreigabe. Keine andere TTS- oder fremde Stimme, auch nicht als Platzhalter. Kein Zeitraster nötig: Animation entsteht erst in Phase 3 auf der echten Aufnahme.
+- **Stimme nur Arman:** Armans Aufnahme oder der Klon seiner eigenen Stimme (Ablauf in `kanal/STIMMPROFIL.md`, Skript `kanal/stimme/mac-stimme-normal.py`). Keine andere TTS- oder fremde Stimme, auch nicht als Platzhalter. Der Ton entsteht vor den Bildern; Bild und Animation werden auf die echten Wortzeiten gelegt.
 - **Musik: leise eigene Musik** (Arman, 2026-10-31): `python3 studio/scripts/musik-wissen.py` → `public/musik/wissen.wav`, im Video `<Music src="musik/wissen.wav" volume={0.22} captions={…} duckTo={0.35} />`.
 - **Kanal-Sounds:** `python3 studio/scripts/sounds-kanal.py` → `public/sfx/kanal/`, Namen `k…` in `SFX_FILES` (Zuordnung siehe Skill `wissens-short`).
 - ElevenLabs-MCP ist derzeit falsch eingerichtet (und Gratis-Konto ohne Bibliotheksstimmen) – nicht darauf verlassen.

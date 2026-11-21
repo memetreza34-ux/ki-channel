@@ -14,6 +14,9 @@ import {werkzeuge} from './wissen/WerkzeugBeispiele';
 import {stilKatalog} from './wissen/StilKatalog';
 import {mittelStilbilder} from './wissen/MittelStilbilder';
 import {gpsMittel} from './wissen/GpsMittel';
+import {bundestag} from './wissen/Bundestag';
+import {cover} from './wissen/Cover';
+import {dokuDemo} from './wissen/DokuDemo';
 // neu:import
 
 export const PROJEKTE: Project[] = [
@@ -37,5 +40,8 @@ export const PROJEKTE: Project[] = [
   ...stilKatalog,
   ...mittelStilbilder,
   ...gpsMittel,
+  ...bundestag,
+  ...cover,
+  ...dokuDemo,
   // neu:eintrag
 ];

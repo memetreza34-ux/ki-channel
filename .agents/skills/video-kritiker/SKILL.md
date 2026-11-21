@@ -1,0 +1,1 @@
+../../../.claude/agents/video-kritiker.md

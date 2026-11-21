@@ -1,6 +1,6 @@
 ---
 name: wissens-short
-description: Produziert einen Allgemeinwissen-Short (9:16, 45–75 s) im Denkwürfel-Daten-Look – fester neugieriger Titel, ein sauberes Objekt oder Diagramm, echte Zahl mit Quelle. Verwenden, sobald Arman einen Wissens-Short, ein Fakten-Video, „Zahlen-Video“ oder ein neues Thema für den Kanal will („mach ein Short über …“, „wie viel …“, „so oft …“).
+description: Produziert einen Allgemeinwissen-Short (9:16, 45–60 s) im Denkwürfel-Daten-Look – fester neugieriger Titel, ein sauberes Objekt oder Diagramm, echte Zahl mit Quelle. Verwenden, sobald Arman einen Wissens-Short, ein Fakten-Video, „Zahlen-Video“ oder ein neues Thema für den Kanal will („mach ein Short über …“, „wie viel …“, „so oft …“).
 ---
 
 # Wissens-Short produzieren
@@ -9,17 +9,20 @@ Seit 2026-10-31 ist Denkwürfel ein **Allgemeinwissen-Kanal in Zahlen** (Format-
 
 Code: `studio/projekte/wissen/` – `bausteine.tsx` (Farben, Titel, Zähler, Puls, Auftritt, Globus), Beispiele `Szenen.tsx` (Blitze, Jeans, Erdbahn) und `Daten.tsx` (Strom pro ChatGPT-Frage).
 
-## Ablauf (3 Phasen wie immer)
+## Ablauf
+
+Verbindlich ist der 1-Phasen-Vollautopilot in `PRODUKTION.md` (ein Lauf, keine Freigabe-Stopps). Dieser Skill liefert dazu Look, Skriptregeln und Bausteine.
 
 1. **Thema + Fakten:** eine überraschende Zahl, die man in *einem* Bild zeigen kann. Quelle + Datum aus Primärquelle (NASA, UN, Statistisches Bundesamt, Firmenangabe …). Eigene Rechnungen als „rund“ kennzeichnen und im Skript vorrechnen.
-2. **Skript** (`kanal/shorts/<Mo>_bis_<So>/<thema>/audio/script.txt` + `LIES-MICH.txt`): Satz 1 = Titel als Frage/Behauptung, dann 4–7 Beats (Zahl → Mechanismus/Vergleich → Wendung → Pointe, letzter Satz führt in den Anfang zurück), 130–220 Wörter (≈ 180 Wörter/Minute), Regeln unter „Skript“ weiter unten. Danach aufhören – **Stimme nur Arman**, nie synthetisch.
-3. **Video aus dem Audio:** Wortzeiten (`npm run untertitel`), Beats wortgenau legen, mit Bausteinen bauen, Probebilder prüfen, Agent `video-kritiker` laufen lassen, nachbessern, rendern, -14 LUFS.
+2. **Skript** (`kanal/arbeit/<Mo>_bis_<So>/Clip-<n>/script.txt`; Ordnerregel in `kanal/README.md`): Satz 1 = stärkster Widerspruch/Rätsel, dann Ursache-Kette mit Brückensätzen (höchstens 3 große Zahlen), Schluss löst den Hook auf und führt ins erste Bild zurück. 130–180 Wörter (≈ 180 Wörter/Minute), Regeln unter „Skript“ weiter unten.
+3. **Ton:** Klon von Armans Stimme (`kanal/STIMMPROFIL.md`), Pausen kürzen, mit Whisper gegenlesen (fehlende Sätze einzeln nachklonen).
+4. **Bild + Video:** Flow-Bilder laut `PRODUKTION.md` und/oder Code-Bausteine; Wortzeiten (`npm run untertitel`), Beats wortgenau legen, Probebilder prüfen, Agent `video-kritiker`, nachbessern, rendern, -14 LUFS, ablegen.
 
 ## Look und Regelwerk Text · Untertitel · Titel · Animation (Arman, 2026-11-08)
 
 Grundlage: Vorbild-Analyse vom 08.11. (`vorbild-analyse-2026-11-08.md`, 11 Reels je Kanal). Bausteine: `projekte/wissen/stil.tsx` (Text) und `projekte/wissen/welten.tsx` (Bühnen), Beispiele in Composition `Stil-Katalog`.
 
-**Farben:** Grund `BG #0E1424`, Text `HELL #F3EFE7`, **eine** Akzentfarbe `AKZENT #FF6B4A`, Nebeninfo `STAHL #8A93A8`. Eine Welt darf eigene Grundtöne haben (warmes Zimmer, grüne Insel), die Akzentfarbe bleibt.
+**Farben:** Grund `BG #0E1424`, Text `HELL #F3EFE7`, Akzent `AKZENT #FF6B4A` (Koralle), Cyan als zweite Signalfarbe nur sparsam (`PRODUKTION.md`), Nebeninfo `STAHL #8A93A8`. Eine Welt darf eigene Grundtöne haben (warmes Zimmer, grüne Insel), der Akzent bleibt.
 
 ### Überschrift
 - **Welt-Video (schraffuren-Art):** `TitelStart`, weiß, 68 px, linksbündig oben, höchstens 3 Zeilen, ein Wort in Akzent. Steht nur, bis der erste Satz gesprochen ist (2–5 s), dann blendet sie aus. Nie das ganze Video lang.
@@ -40,7 +43,7 @@ Grundlage: Vorbild-Analyse vom 08.11. (`vorbild-analyse-2026-11-08.md`, 11 Reels
   - die eine Zahl, um die es gerade geht (1–2 große Zahlen im ganzen Video, sonst klein am Objekt: `Mass` „13 mm“, „40 µm“),
   - ein Vergleichspaar (`ZahlPaar` 79,0 ↔ 83,3),
   - Ortsname oder Jahr als kleines Label,
-  - Quelle winzig unten links.
+  - **Keine Quelle im Bild** (Arman, 2026-11-14): Quellen stehen nur in `Caption.txt`.
 - **Nein:**
   - Sätze, die schon gesprochen werden (dafür gibt es den Untertitel),
   - Kapitel-Labels, Statuszeilen, Erklärkästen, Legenden ohne Not,
@@ -89,11 +92,11 @@ Vorbilder: Instagram **schraffuren** (Welt) und **scroll.engineer** (Technik). N
 |---|---|---|
 | Frage | „Wie viel / wie oft / wo?“ – Zahl, Vergleich, Gesellschaft, Geografie, Alltag | „Wie funktioniert …?“ – Mechanismus in Technik, Körper, Natur, Physik |
 | Bild | kleine 3D-Welt schräg von oben (Kenney-Modelle, `Modell` aus `kit/Modell3D`), Abendlicht, Karte/Route | Kamera fliegt **in** das Objekt: Ego-Perspektive, Durchsicht/Röntgen, Schnitt, Explosionsansicht; Lehm-Look (einfache Formen, Dunst) oder dunkel-kinoreif |
-| Text im Bild | Titel oben, große Zahl + Quelle | Callouts: Pille mit Linie + Kreis am Bauteil („Turbine“), Messwert-Panel live (z. B. „15 km/h · sonst 100“), Ecken-Tag `nachgebaut` / `Illustration` (Mono, klein) |
+| Text im Bild | Titel oben, große Zahl (Quelle nur in der Caption) | Callouts: Pille mit Linie + Kreis am Bauteil („Turbine“), Messwert-Panel live (z. B. „15 km/h · sonst 100“), Ecken-Tag `nachgebaut` / `Illustration` (Mono, klein) |
 | Beispiel | `Stil-Katalog` | `GPS-Mittel` (Mittelding) |
 
 - **Pro Video eine Hauptwelt** wählen und in `skript.md` begründen. Mischen pro Szene erlaubt, wenn es der Story dient: z. B. Welt für Einstieg und Zahl → Kamera taucht ins Objekt → Technik für den Mechanismus.
-- Gemeinsam bleibt: Denkwürfel-Farben, eine Akzentfarbe, Titel oben, Quelle, Armans Stimme (Aufnahme oder freigegebener Klon, siehe `kanal/STIMMPROFIL.md`), faceless.
+- Gemeinsam bleibt: Denkwürfel-Farben, Koralle als Akzent, Titel oben, Quellen in der Caption, Armans Stimme (Aufnahme oder freigegebener Klon, siehe `kanal/STIMMPROFIL.md`), faceless.
 - Nachgebaute Geräte/Apps immer mit Ecken-Tag `nachgebaut` – nie als echte Aufnahme ausgeben.
 
 ### Was die Vorbilder konkret machen (Bild-für-Bild-Analyse 2026-11-01)
@@ -102,14 +105,14 @@ Ausgewertet, je 6 Reels Bild für Bild über die ganze Länge: schraffuren „Zu
 
 | Muster | schraffuren | scroll.engineer | Für uns |
 |---|---|---|---|
-| Länge | 50–66 s | 83–98 s (einmal 158 s) | **45–75 s** statt 15–45 s; Länge kommt aus der Geschichte, nicht aus der Regel |
+| Länge | 50–66 s | 83–98 s (einmal 158 s) | **45–60 s** (`PRODUKTION.md`); Länge kommt aus der Geschichte |
 | Bild 0 | Titel groß + Held-Objekt sofort (Karte, Balken, Kassenbon) | mitten im Mechanismus (Hautschnitt, Rakete über Wasser), Untertitel läuft ab Wort 1 | Frame 0 = Titel + Held, schon in Bewegung |
 | Held | **ein** Objekt trägt das ganze Video und verändert sich (Kassenbon wird länger, Summe sinkt; Balken wachsen; Wochen-Raster färbt sich nach Lebensphasen; Ranglisten-Linien laufen durch 60 Jahre; Karte → 3D-Landschaft) | ein Gerät/Ort, Kamera wechselt Blickwinkel (außen → Schnitt → Detail → außen) | ein Held pro Video, der sich verwandelt statt neuer Szenen |
 | Schnitte | selten (alle 10–20 s), meist Kamerafahrt/Zoom als Übergang | alle 5–10 s neue Einstellung, oft harter Schnitt | Welt: Fahrten; Technik: Einstellungswechsel erlaubt |
 | Live-Element | „Während du dieses Video schaust …“ + Uhr 0:13 und mitlaufender Betrag; Jahr + Tabellenführer oben links wechseln mit | Messwert-Panel live; **Status-Chip** unten links wechselt (REPORTED → OFFLINE → NEARBY → PRECISE) | mind. ein Wert läuft mit der Videozeit |
 | Untertitel | Satzstücke 4–7 Wörter, weiß, teils roter Kasten | 3–4 Wörter, Wort für Wort: aktives Wort hell/fett, Rest grau, Kasten mit Akzentbalken; Schlüsselwort unterstrichen | Wort-für-Wort im Kanal-Look (`Untertitel` in `technik-bausteine.tsx`) |
 | Labels | kleine Ortsnamen, Zahlen am Objekt („+19 Min“) | Mono-Labels mit Pfeil („‹ BLOOD VESSELS“), Callout-Pillen; **Kapitel-Label** oben links pro Abschnitt („▢ ORBITING CELL TOWER“ → „▢ THE SATELLITE“ → „▢ ORBITAL SPEED“); große Zahl als Karte mit Umrechnung („17,000 mph ≈ 7.7 km every second“) | `Callout`, kurze Mono-Labels, Kapitel-Label (`EckTag` links oben), Zahl immer mit greifbarer Umrechnung |
-| Ehrlichkeit | Quelle winzig unten links, dauerhaft | Tag „illustrative reconstruction“, „magnified illustration“, „recreated model · not to scale · time-lapse“ | `EckTag` + Quelle |
+| Ehrlichkeit | Quelle winzig unten links, dauerhaft | Tag „illustrative reconstruction“, „magnified illustration“, „recreated model · not to scale · time-lapse“ | `EckTag`; Quellen nur in der Caption |
 | Schluss | Pointe als Rechenergebnis/Wendung („… kommen bei dir also nur knapp 0,53 € an.“, „Und du zehn Cent.“, „Sie lässt sie nur nicht mehr in ihr Netz.“) oder Frage („Und du wartest noch?“); letztes Bild = erstes Bild → **Loop** | 4 von 6 enden mit Frage an die Zuschauer („Would you trust …?“, „Would you rather hear …?“, „Did you know …?“), 1 mit Auflösung als Pointe (Maps: „the phones sitting inside are the sensors“) | Pointe-Satz, dann Bild in Frame 0 zurückführen; Fragen nur, wenn echte Meinungsfrage |
 | Farbe | Schwarz/Creme + eine Signalfarbe (Rot) | gedämpft Grau/Blau + eine Leuchtfarbe (Grün, Orange) | bleibt: Blau + Koralle |
 
@@ -187,7 +190,7 @@ Messwerte je Reel (Pausen ≥ 0,3 s · Bassband Ø · Dynamik = Spitze/Median ·
 
 - Erst selbst bauen (3D, SVG, Karte) – echte Fotos nur, wenn das Original zählt (historisches Foto, echter Ort, Weltall).
 - Quellen ohne Key: Wikimedia Commons (`npm run bilder`), NASA-Archiv (`--quelle=nasa`), Pixabay (`npm run broll`). Vor jedem Download Datei + Lizenz nennen; Lizenzzeile kommt automatisch in `quellen.md`.
-- KI-generierte Bilder nur mit Armans Freigabe für genau dieses Video, im Bild mit `EckTag` „KI-Illustration“ (der verbundene Generator hat derzeit kein Guthaben).
+- KI-Bilder erzeugt Claude selbst in Google Flow (`flow-mcp`, 0 Credits) nach `PRODUKTION.md`; Hinweis auf KI-Bilder in der Caption.
 
 ## Bewegungssprache (fest)
 
@@ -218,6 +221,6 @@ Alles Wichtige zwischen **y 200 und y 1480**. Darunter verdecken TikTok/Instagra
 - [ ] Jeder Satz hat ein sichtbares Ereignis auf dem Schlüsselwort.
 - [ ] Ein Blickfang pro Bild, keine großen leeren Flächen.
 - [ ] Nichts unter y 1480 oder rechts in der Button-Spalte.
-- [ ] Jede Zahl mit Quelle; nichts doppelt (Titel ≠ Label ≠ Quelle).
+- [ ] Jede Zahl hat eine Quelle in der Caption, keine Quelle im Bild; nichts doppelt (Titel ≠ Label).
 - [ ] Ein Höhepunkt pro Szene, Sound nur an Ereignissen.
 - [ ] `video-kritiker` gelaufen, Punkte erledigt.

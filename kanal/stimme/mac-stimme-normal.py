@@ -37,6 +37,10 @@ TESTSATZ = "Dein Handy schickt für GPS kein einziges Signal ins All. Es hört n
 AUSSPRACHE = {
     "GPS-Satelliten": "Ge Pe Es Satelliten",
     "GPS": "Ge Pe Es",
+    "US-Kongress": "U Es Kongress",
+    "2021": "zweitausendeinundzwanzig",
+    "2023": "zweitausenddreiundzwanzig",
+    "2025": "zweitausendfünfundzwanzig",
 }
 SEED = 7
 MAX_TOKENS = 600  # 12 Tokens sind 1 Sekunde, also höchstens 50 Sekunden pro Absatz

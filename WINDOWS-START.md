@@ -54,4 +54,4 @@ Bei Bedarf per USB-Stick oder Cloud vom Mac holen:
 
 ## Weiter geht es mit
 
-GPS-Video: `kanal/shorts/2026-11-02_bis_2026-11-08/gps-handy/audio/script.txt` einsprechen, die Aufnahme in denselben Ordner legen und Claude schreiben: „Audio für GPS ist drin, mach Phase 3“.
+Neues Video: Claude schreiben „mach ein neues Video über …“ – der Ablauf steht in `PRODUKTION.md`.

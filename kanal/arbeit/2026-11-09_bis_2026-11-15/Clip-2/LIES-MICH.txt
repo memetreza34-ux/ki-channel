@@ -1,0 +1,18 @@
+Short: Der Bundestag hat sich geschrumpft (736 → 630) – ca. 50–55 Sekunden
+
+Stand 2026-11-14: Phase 1 fertig, Skript und Szenenplan von Arman freigegeben.
+Skript: script.txt (150 Wörter, Zahlen ausgeschrieben für Aufnahme/Klon).
+Fakten, Quellen, Szenenplan: ../skript.md
+Nächster Schritt: Arman nimmt script.txt auf (oder Klon-Ton nach Hörfreigabe), Datei hier ablegen.
+
+Klon-Ton 2026-11-14: bundestag-klon.wav (63,2 s, Pausen gekürzt; Rohton bundestag-klon-roh.wav 68,2 s).
+Kopie fürs Studio: studio/public/projekte/bundestag/voiceover.wav (+ voiceover-roh.wav), Wortzeiten studio/projekte/bundestag/untertitel.json.
+Whisper-Gegenlesen: alle Wörter stimmen. Von Arman am 2026-11-14 freigegeben.
+
+Phase 3 am 2026-11-14: Composition „Bundestag“ (studio/projekte/wissen/Bundestag.tsx), 64,6 s, -14 LUFS.
+Export: ../export/video.mp4, cover.png (9:16, Frame 60), caption.txt, untertitel.srt, untertitel-zeitstempel.txt.
+video-kritiker gelaufen, Punkte umgesetzt (außer Titelgröße 68 px = Skill-Regel, Blau = Mittelding-Palette).
+
+Klon-Ton v2 am 2026-11-15: bundestag-v2-klon-ganz.wav (53,4 s, Pausen gekürzt, Schlusssatz einzeln nachgeklont und angehängt). Von Arman am 2026-11-15 freigegeben.
+
+Entscheidung 2026-11-15: Arman behält Video v1 als fertigen Clip (Short.mp4). Ton v2 + Skript v2 bleiben ungenutzt hier liegen. Achtung: studio/projekte/wissen/Bundestag.tsx ist inzwischen auf v2 umgebaut (Code von v1 nicht mehr im Studio).
