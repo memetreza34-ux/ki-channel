@@ -6,4 +6,6 @@ Alle Videos entstehen in **`studio/`** – Ablauf, Regeln und Bausteine stehen i
 
 Armans feste Arbeitsregeln: @.claude/arman-regeln.md
 
+Die aktuellen Vorgaben für Quellen und Captions stehen in @AGENTS.md.
+
 Einrichtung auf einem neuen Rechner: `WINDOWS-START.md`.
