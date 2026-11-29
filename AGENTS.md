@@ -58,6 +58,12 @@ Global (in `~/.agents/skills`) hast du zusätzlich `remotion-best-practices`, `r
 - **Nichts gilt als fertig ohne angesehene Bilder.** Ein bestandener Typecheck sagt nichts über Qualität. Melde ehrlich: gebaut ≠ gerendert ≠ angesehen.
 - **Git:** Arbeitsbranch `claude/studio`. Pushen und nach `main` übernehmen nur mit Armans OK.
 
+## Quellen und Captions
+
+- Bei neuen Shorts und langen Videos erscheinen Quellenangaben ausschließlich in der Publishing-Caption. Das Bild, die eingebrannten Untertitel und das Cover bleiben frei von Quellenzeilen, Logos zur Quellenangabe und Quellen-URLs.
+- Quellen bei der Recherche mit direkten Links im Skript festhalten. Zu jedem Export eine kopierfertige `caption.txt` mit den Quellenlinks liefern und sie Arman zusammen mit der MP4 geben.
+- Diese Vorgabe vom 21.11.2026 gilt auch, wenn ältere Studio-Beispiele noch `QuelleKlein` verwenden.
+
 ## Stolperfallen aus der Praxis
 
 - Innerhalb von `<Sequence>` liefert `useCurrentFrame()` den **lokalen** Frame. Wer absolute Zeiten rechnet, darf keine `Sequence` nutzen (Muster: `Zeige` in `DokuDemo.tsx`).
