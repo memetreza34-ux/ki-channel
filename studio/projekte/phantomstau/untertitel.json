@@ -1,0 +1,1157 @@
+[
+  {
+    "text": "Du",
+    "startMs": 80,
+    "endMs": 140,
+    "timestampMs": 180,
+    "confidence": 0.851883
+  },
+  {
+    "text": " stehst",
+    "startMs": 140,
+    "endMs": 560,
+    "timestampMs": 480,
+    "confidence": 0.995826
+  },
+  {
+    "text": " auf",
+    "startMs": 560,
+    "endMs": 770,
+    "timestampMs": 740,
+    "confidence": 0.998285
+  },
+  {
+    "text": " der",
+    "startMs": 770,
+    "endMs": 1040,
+    "timestampMs": 980,
+    "confidence": 0.998616
+  },
+  {
+    "text": " Autobahn",
+    "startMs": 1040,
+    "endMs": 1600,
+    "timestampMs": 1220,
+    "confidence": 0.998622
+  },
+  {
+    "text": " im",
+    "startMs": 1600,
+    "endMs": 1680,
+    "timestampMs": 1540,
+    "confidence": 0.992956
+  },
+  {
+    "text": " Stau.",
+    "startMs": 1680,
+    "endMs": 2200,
+    "timestampMs": 1780,
+    "confidence": 0.990365
+  },
+  {
+    "text": " Endlich",
+    "startMs": 2200,
+    "endMs": 2620,
+    "timestampMs": 2480,
+    "confidence": 0.995664
+  },
+  {
+    "text": " rollt",
+    "startMs": 2620,
+    "endMs": 2820,
+    "timestampMs": 2800,
+    "confidence": 0.978379
+  },
+  {
+    "text": " es",
+    "startMs": 2820,
+    "endMs": 2920,
+    "timestampMs": 3000,
+    "confidence": 0.997923
+  },
+  {
+    "text": " wieder,",
+    "startMs": 2920,
+    "endMs": 3380,
+    "timestampMs": 3260,
+    "confidence": 0.992434
+  },
+  {
+    "text": " du",
+    "startMs": 3380,
+    "endMs": 3490,
+    "timestampMs": 3540,
+    "confidence": 0.917279
+  },
+  {
+    "text": " kommst",
+    "startMs": 3490,
+    "endMs": 3770,
+    "timestampMs": 3700,
+    "confidence": 0.99712
+  },
+  {
+    "text": " an",
+    "startMs": 3770,
+    "endMs": 3870,
+    "timestampMs": 3900,
+    "confidence": 0.997394
+  },
+  {
+    "text": " die",
+    "startMs": 3870,
+    "endMs": 4050,
+    "timestampMs": 4100,
+    "confidence": 0.998266
+  },
+  {
+    "text": " Stelle",
+    "startMs": 4050,
+    "endMs": 4450,
+    "timestampMs": 4320,
+    "confidence": 0.970223
+  },
+  {
+    "text": " und",
+    "startMs": 4450,
+    "endMs": 4590,
+    "timestampMs": 4560,
+    "confidence": 0.536861
+  },
+  {
+    "text": " da",
+    "startMs": 4590,
+    "endMs": 4710,
+    "timestampMs": 4760,
+    "confidence": 0.993962
+  },
+  {
+    "text": " ist",
+    "startMs": 4710,
+    "endMs": 4910,
+    "timestampMs": 4980,
+    "confidence": 0.996084
+  },
+  {
+    "text": " nichts.",
+    "startMs": 4910,
+    "endMs": 5500,
+    "timestampMs": 5300,
+    "confidence": 0.994327
+  },
+  {
+    "text": " Kein",
+    "startMs": 5500,
+    "endMs": 5840,
+    "timestampMs": 5760,
+    "confidence": 0.993705
+  },
+  {
+    "text": " Unfall,",
+    "startMs": 5840,
+    "endMs": 6530,
+    "timestampMs": 6100,
+    "confidence": 0.996145
+  },
+  {
+    "text": " keine",
+    "startMs": 6530,
+    "endMs": 6970,
+    "timestampMs": 6620,
+    "confidence": 0.99609
+  },
+  {
+    "text": " Baustelle.",
+    "startMs": 6970,
+    "endMs": 7800,
+    "timestampMs": 6880,
+    "confidence": 0.996856
+  },
+  {
+    "text": " Warum",
+    "startMs": 7800,
+    "endMs": 8150,
+    "timestampMs": 8140,
+    "confidence": 0.996339
+  },
+  {
+    "text": " stehst",
+    "startMs": 8150,
+    "endMs": 8500,
+    "timestampMs": 8400,
+    "confidence": 0.997904
+  },
+  {
+    "text": " du",
+    "startMs": 8500,
+    "endMs": 8630,
+    "timestampMs": 8660,
+    "confidence": 0.969803
+  },
+  {
+    "text": " dann?",
+    "startMs": 8630,
+    "endMs": 9100,
+    "timestampMs": 8840,
+    "confidence": 0.984786
+  },
+  {
+    "text": " 2008",
+    "startMs": 9100,
+    "endMs": 9950,
+    "timestampMs": 9900,
+    "confidence": 0.990531
+  },
+  {
+    "text": " stellte",
+    "startMs": 9950,
+    "endMs": 10530,
+    "timestampMs": 10220,
+    "confidence": 0.998289
+  },
+  {
+    "text": " ein",
+    "startMs": 10530,
+    "endMs": 10660,
+    "timestampMs": 10520,
+    "confidence": 0.995129
+  },
+  {
+    "text": " Physiker",
+    "startMs": 10660,
+    "endMs": 11210,
+    "timestampMs": 10780,
+    "confidence": 0.992398
+  },
+  {
+    "text": " 22",
+    "startMs": 11210,
+    "endMs": 11630,
+    "timestampMs": 11660,
+    "confidence": 0.984033
+  },
+  {
+    "text": " Autos",
+    "startMs": 11630,
+    "endMs": 11980,
+    "timestampMs": 11980,
+    "confidence": 0.993879
+  },
+  {
+    "text": " auf",
+    "startMs": 11980,
+    "endMs": 12190,
+    "timestampMs": 12280,
+    "confidence": 0.989064
+  },
+  {
+    "text": " eine",
+    "startMs": 12190,
+    "endMs": 12480,
+    "timestampMs": 12520,
+    "confidence": 0.996763
+  },
+  {
+    "text": " 230",
+    "startMs": 12480,
+    "endMs": 13100,
+    "timestampMs": 13300,
+    "confidence": 0.987862
+  },
+  {
+    "text": " Meter",
+    "startMs": 13100,
+    "endMs": 13450,
+    "timestampMs": 13640,
+    "confidence": 0.859763
+  },
+  {
+    "text": " lange",
+    "startMs": 13450,
+    "endMs": 13800,
+    "timestampMs": 13880,
+    "confidence": 0.993282
+  },
+  {
+    "text": " Kreisbahn.",
+    "startMs": 13800,
+    "endMs": 14700,
+    "timestampMs": 14100,
+    "confidence": 0.998216
+  },
+  {
+    "text": " Alle",
+    "startMs": 14700,
+    "endMs": 14940,
+    "timestampMs": 15060,
+    "confidence": 0.993574
+  },
+  {
+    "text": " Fahrer",
+    "startMs": 14940,
+    "endMs": 15300,
+    "timestampMs": 15360,
+    "confidence": 0.998957
+  },
+  {
+    "text": " sollten",
+    "startMs": 15300,
+    "endMs": 15720,
+    "timestampMs": 15700,
+    "confidence": 0.994093
+  },
+  {
+    "text": " einfach",
+    "startMs": 15720,
+    "endMs": 16140,
+    "timestampMs": 16160,
+    "confidence": 0.994795
+  },
+  {
+    "text": " nur",
+    "startMs": 16140,
+    "endMs": 16330,
+    "timestampMs": 16420,
+    "confidence": 0.999432
+  },
+  {
+    "text": " gleichmäßig",
+    "startMs": 16330,
+    "endMs": 17100,
+    "timestampMs": 16640,
+    "confidence": 0.998809
+  },
+  {
+    "text": " 30",
+    "startMs": 17100,
+    "endMs": 17460,
+    "timestampMs": 17400,
+    "confidence": 0.988823
+  },
+  {
+    "text": " Kilometer",
+    "startMs": 17460,
+    "endMs": 18000,
+    "timestampMs": 17680,
+    "confidence": 0.805
+  },
+  {
+    "text": " fahren.",
+    "startMs": 18000,
+    "endMs": 18600,
+    "timestampMs": 18300,
+    "confidence": 0.996837
+  },
+  {
+    "text": " Keine",
+    "startMs": 18600,
+    "endMs": 18920,
+    "timestampMs": 18820,
+    "confidence": 0.998275
+  },
+  {
+    "text": " Ampel,",
+    "startMs": 18920,
+    "endMs": 19440,
+    "timestampMs": 19160,
+    "confidence": 0.998334
+  },
+  {
+    "text": " keine",
+    "startMs": 19440,
+    "endMs": 19740,
+    "timestampMs": 19720,
+    "confidence": 0.985614
+  },
+  {
+    "text": " Spurverengung,",
+    "startMs": 19740,
+    "endMs": 20760,
+    "timestampMs": 19940,
+    "confidence": 0.994133
+  },
+  {
+    "text": " kein",
+    "startMs": 20760,
+    "endMs": 20950,
+    "timestampMs": 20900,
+    "confidence": 0.993949
+  },
+  {
+    "text": " Hindernis.",
+    "startMs": 20950,
+    "endMs": 21800,
+    "timestampMs": 21140,
+    "confidence": 0.999605
+  },
+  {
+    "text": " Trotzdem",
+    "startMs": 21800,
+    "endMs": 22300,
+    "timestampMs": 22040,
+    "confidence": 0.998515
+  },
+  {
+    "text": " entstand",
+    "startMs": 22300,
+    "endMs": 22830,
+    "timestampMs": 22520,
+    "confidence": 0.997645
+  },
+  {
+    "text": " nach",
+    "startMs": 22830,
+    "endMs": 23090,
+    "timestampMs": 22840,
+    "confidence": 0.997421
+  },
+  {
+    "text": " wenigen",
+    "startMs": 23090,
+    "endMs": 23500,
+    "timestampMs": 23140,
+    "confidence": 0.998925
+  },
+  {
+    "text": " Sekunden",
+    "startMs": 23500,
+    "endMs": 24100,
+    "timestampMs": 23480,
+    "confidence": 0.996061
+  },
+  {
+    "text": " ein",
+    "startMs": 24100,
+    "endMs": 24200,
+    "timestampMs": 23960,
+    "confidence": 0.995718
+  },
+  {
+    "text": " echter",
+    "startMs": 24200,
+    "endMs": 24610,
+    "timestampMs": 24100,
+    "confidence": 0.993794
+  },
+  {
+    "text": " Stau.",
+    "startMs": 24610,
+    "endMs": 25100,
+    "timestampMs": 24480,
+    "confidence": 0.996554
+  },
+  {
+    "text": " Der",
+    "startMs": 25100,
+    "endMs": 25310,
+    "timestampMs": 25360,
+    "confidence": 0.989972
+  },
+  {
+    "text": " Grund",
+    "startMs": 25310,
+    "endMs": 25600,
+    "timestampMs": 25600,
+    "confidence": 0.997246
+  },
+  {
+    "text": " ist",
+    "startMs": 25600,
+    "endMs": 25790,
+    "timestampMs": 25840,
+    "confidence": 0.999497
+  },
+  {
+    "text": " unsere",
+    "startMs": 25790,
+    "endMs": 26170,
+    "timestampMs": 26120,
+    "confidence": 0.991718
+  },
+  {
+    "text": " Reaktionszeit.",
+    "startMs": 26170,
+    "endMs": 27200,
+    "timestampMs": 26420,
+    "confidence": 0.99713
+  },
+  {
+    "text": " Ein",
+    "startMs": 27200,
+    "endMs": 27380,
+    "timestampMs": 27480,
+    "confidence": 0.704652
+  },
+  {
+    "text": " Fahrer",
+    "startMs": 27380,
+    "endMs": 27750,
+    "timestampMs": 27740,
+    "confidence": 0.999007
+  },
+  {
+    "text": " bremst",
+    "startMs": 27750,
+    "endMs": 28120,
+    "timestampMs": 28000,
+    "confidence": 0.989106
+  },
+  {
+    "text": " minimal",
+    "startMs": 28120,
+    "endMs": 28540,
+    "timestampMs": 28520,
+    "confidence": 0.991686
+  },
+  {
+    "text": " ab.",
+    "startMs": 28540,
+    "endMs": 28900,
+    "timestampMs": 28780,
+    "confidence": 0.99838
+  },
+  {
+    "text": " Der",
+    "startMs": 28920,
+    "endMs": 29060,
+    "timestampMs": 29040,
+    "confidence": 0.995516
+  },
+  {
+    "text": " Wagen",
+    "startMs": 29060,
+    "endMs": 29320,
+    "timestampMs": 29260,
+    "confidence": 0.981555
+  },
+  {
+    "text": " dahinter",
+    "startMs": 29320,
+    "endMs": 29750,
+    "timestampMs": 29540,
+    "confidence": 0.946911
+  },
+  {
+    "text": " reagiert",
+    "startMs": 29750,
+    "endMs": 30170,
+    "timestampMs": 30160,
+    "confidence": 0.994351
+  },
+  {
+    "text": " eine",
+    "startMs": 30170,
+    "endMs": 30380,
+    "timestampMs": 30500,
+    "confidence": 0.977687
+  },
+  {
+    "text": " Sekunde",
+    "startMs": 30380,
+    "endMs": 30750,
+    "timestampMs": 30660,
+    "confidence": 0.994175
+  },
+  {
+    "text": " später",
+    "startMs": 30750,
+    "endMs": 31200,
+    "timestampMs": 31180,
+    "confidence": 0.99605
+  },
+  {
+    "text": " und",
+    "startMs": 31200,
+    "endMs": 31390,
+    "timestampMs": 31360,
+    "confidence": 0.950822
+  },
+  {
+    "text": " bremst",
+    "startMs": 31390,
+    "endMs": 31750,
+    "timestampMs": 31520,
+    "confidence": 0.990371
+  },
+  {
+    "text": " etwas",
+    "startMs": 31750,
+    "endMs": 32020,
+    "timestampMs": 31920,
+    "confidence": 0.992633
+  },
+  {
+    "text": " stärker.",
+    "startMs": 32020,
+    "endMs": 32700,
+    "timestampMs": 32200,
+    "confidence": 0.995042
+  },
+  {
+    "text": " Der",
+    "startMs": 32700,
+    "endMs": 32860,
+    "timestampMs": 32980,
+    "confidence": 0.998662
+  },
+  {
+    "text": " nächste",
+    "startMs": 32860,
+    "endMs": 33280,
+    "timestampMs": 33240,
+    "confidence": 0.978047
+  },
+  {
+    "text": " bremst",
+    "startMs": 33280,
+    "endMs": 33590,
+    "timestampMs": 33480,
+    "confidence": 0.994226
+  },
+  {
+    "text": " noch",
+    "startMs": 33590,
+    "endMs": 33800,
+    "timestampMs": 33800,
+    "confidence": 0.997244
+  },
+  {
+    "text": " härter,",
+    "startMs": 33800,
+    "endMs": 34320,
+    "timestampMs": 34040,
+    "confidence": 0.983699
+  },
+  {
+    "text": " bis",
+    "startMs": 34320,
+    "endMs": 34500,
+    "timestampMs": 34540,
+    "confidence": 0.985752
+  },
+  {
+    "text": " irgendwann",
+    "startMs": 34500,
+    "endMs": 35090,
+    "timestampMs": 34960,
+    "confidence": 0.995019
+  },
+  {
+    "text": " ein",
+    "startMs": 35090,
+    "endMs": 35270,
+    "timestampMs": 35160,
+    "confidence": 0.997006
+  },
+  {
+    "text": " Auto",
+    "startMs": 35270,
+    "endMs": 35510,
+    "timestampMs": 35460,
+    "confidence": 0.997999
+  },
+  {
+    "text": " komplett",
+    "startMs": 35510,
+    "endMs": 35980,
+    "timestampMs": 35860,
+    "confidence": 0.995059
+  },
+  {
+    "text": " steht.",
+    "startMs": 35980,
+    "endMs": 36500,
+    "timestampMs": 36220,
+    "confidence": 0.998475
+  },
+  {
+    "text": " Und",
+    "startMs": 36500,
+    "endMs": 36710,
+    "timestampMs": 36740,
+    "confidence": 0.995866
+  },
+  {
+    "text": " jetzt",
+    "startMs": 36710,
+    "endMs": 36990,
+    "timestampMs": 37000,
+    "confidence": 0.998704
+  },
+  {
+    "text": " wird",
+    "startMs": 36990,
+    "endMs": 37180,
+    "timestampMs": 37140,
+    "confidence": 0.997759
+  },
+  {
+    "text": " es",
+    "startMs": 37180,
+    "endMs": 37290,
+    "timestampMs": 37360,
+    "confidence": 0.997432
+  },
+  {
+    "text": " verrückt.",
+    "startMs": 37290,
+    "endMs": 38000,
+    "timestampMs": 37480,
+    "confidence": 0.999506
+  },
+  {
+    "text": " Während",
+    "startMs": 38000,
+    "endMs": 38420,
+    "timestampMs": 38200,
+    "confidence": 0.998273
+  },
+  {
+    "text": " die",
+    "startMs": 38420,
+    "endMs": 38660,
+    "timestampMs": 38460,
+    "confidence": 0.998746
+  },
+  {
+    "text": " ersten",
+    "startMs": 38660,
+    "endMs": 38880,
+    "timestampMs": 38740,
+    "confidence": 0.834402
+  },
+  {
+    "text": " längst",
+    "startMs": 38880,
+    "endMs": 39240,
+    "timestampMs": 38960,
+    "confidence": 0.990924
+  },
+  {
+    "text": " wieder",
+    "startMs": 39240,
+    "endMs": 39550,
+    "timestampMs": 39300,
+    "confidence": 0.996793
+  },
+  {
+    "text": " anfahren,",
+    "startMs": 39550,
+    "endMs": 40000,
+    "timestampMs": 39620,
+    "confidence": 0.888635
+  },
+  {
+    "text": " wandert",
+    "startMs": 40000,
+    "endMs": 40450,
+    "timestampMs": 40300,
+    "confidence": 0.989632
+  },
+  {
+    "text": " diese",
+    "startMs": 40450,
+    "endMs": 40780,
+    "timestampMs": 40660,
+    "confidence": 0.994814
+  },
+  {
+    "text": " Stauwelle",
+    "startMs": 40780,
+    "endMs": 41360,
+    "timestampMs": 40840,
+    "confidence": 0.944085
+  },
+  {
+    "text": " mit",
+    "startMs": 41360,
+    "endMs": 41630,
+    "timestampMs": 41340,
+    "confidence": 0.991783
+  },
+  {
+    "text": " rund",
+    "startMs": 41630,
+    "endMs": 41860,
+    "timestampMs": 41560,
+    "confidence": 0.988327
+  },
+  {
+    "text": " 20",
+    "startMs": 41860,
+    "endMs": 42200,
+    "timestampMs": 42000,
+    "confidence": 0.989815
+  },
+  {
+    "text": " km",
+    "startMs": 42200,
+    "endMs": 42330,
+    "timestampMs": 42580,
+    "confidence": 0.200293
+  },
+  {
+    "text": " rückwärts",
+    "startMs": 42330,
+    "endMs": 43170,
+    "timestampMs": 42840,
+    "confidence": 0.960213
+  },
+  {
+    "text": " durch",
+    "startMs": 43170,
+    "endMs": 43360,
+    "timestampMs": 43340,
+    "confidence": 0.9983
+  },
+  {
+    "text": " den",
+    "startMs": 43360,
+    "endMs": 43560,
+    "timestampMs": 43540,
+    "confidence": 0.99931
+  },
+  {
+    "text": " Verkehr.",
+    "startMs": 43560,
+    "endMs": 44300,
+    "timestampMs": 43840,
+    "confidence": 0.99674
+  },
+  {
+    "text": " Wenn",
+    "startMs": 44300,
+    "endMs": 44500,
+    "timestampMs": 44560,
+    "confidence": 0.998932
+  },
+  {
+    "text": " du",
+    "startMs": 44500,
+    "endMs": 44600,
+    "timestampMs": 44760,
+    "confidence": 0.994268
+  },
+  {
+    "text": " das",
+    "startMs": 44600,
+    "endMs": 44750,
+    "timestampMs": 44960,
+    "confidence": 0.996485
+  },
+  {
+    "text": " nächste",
+    "startMs": 44750,
+    "endMs": 45160,
+    "timestampMs": 45160,
+    "confidence": 0.99867
+  },
+  {
+    "text": " Mal",
+    "startMs": 45160,
+    "endMs": 45310,
+    "timestampMs": 45360,
+    "confidence": 0.946131
+  },
+  {
+    "text": " aus",
+    "startMs": 45310,
+    "endMs": 45510,
+    "timestampMs": 45520,
+    "confidence": 0.992279
+  },
+  {
+    "text": " dem",
+    "startMs": 45510,
+    "endMs": 45610,
+    "timestampMs": 45700,
+    "confidence": 0.997303
+  },
+  {
+    "text": " Nichts",
+    "startMs": 45610,
+    "endMs": 45920,
+    "timestampMs": 45840,
+    "confidence": 0.888543
+  },
+  {
+    "text": " im",
+    "startMs": 45920,
+    "endMs": 46020,
+    "timestampMs": 46120,
+    "confidence": 0.990237
+  },
+  {
+    "text": " Stau",
+    "startMs": 46020,
+    "endMs": 46220,
+    "timestampMs": 46240,
+    "confidence": 0.996957
+  },
+  {
+    "text": " stehst,",
+    "startMs": 46220,
+    "endMs": 46700,
+    "timestampMs": 46520,
+    "confidence": 0.990522
+  },
+  {
+    "text": " bremst",
+    "startMs": 46700,
+    "endMs": 46950,
+    "timestampMs": 47000,
+    "confidence": 0.976656
+  },
+  {
+    "text": " du",
+    "startMs": 46950,
+    "endMs": 47090,
+    "timestampMs": 47200,
+    "confidence": 0.995771
+  },
+  {
+    "text": " vielleicht",
+    "startMs": 47090,
+    "endMs": 47470,
+    "timestampMs": 47560,
+    "confidence": 0.998525
+  },
+  {
+    "text": " für",
+    "startMs": 47470,
+    "endMs": 47630,
+    "timestampMs": 47720,
+    "confidence": 0.994101
+  },
+  {
+    "text": " ein",
+    "startMs": 47630,
+    "endMs": 47770,
+    "timestampMs": 47880,
+    "confidence": 0.989931
+  },
+  {
+    "text": " Zögern,",
+    "startMs": 47770,
+    "endMs": 48200,
+    "timestampMs": 48000,
+    "confidence": 0.982178
+  },
+  {
+    "text": " das",
+    "startMs": 48200,
+    "endMs": 48420,
+    "timestampMs": 48400,
+    "confidence": 0.960094
+  },
+  {
+    "text": " vor",
+    "startMs": 48420,
+    "endMs": 48620,
+    "timestampMs": 48580,
+    "confidence": 0.998795
+  },
+  {
+    "text": " 20",
+    "startMs": 48620,
+    "endMs": 48960,
+    "timestampMs": 48940,
+    "confidence": 0.988344
+  },
+  {
+    "text": " Minuten",
+    "startMs": 48960,
+    "endMs": 49400,
+    "timestampMs": 49260,
+    "confidence": 0.969309
+  },
+  {
+    "text": " passiert",
+    "startMs": 49400,
+    "endMs": 49890,
+    "timestampMs": 49640,
+    "confidence": 0.999378
+  },
+  {
+    "text": " ist.",
+    "startMs": 49890,
+    "endMs": 50300,
+    "timestampMs": 49920,
+    "confidence": 0.999645
+  },
+  {
+    "text": " Wie",
+    "startMs": 50300,
+    "endMs": 50510,
+    "timestampMs": 50560,
+    "confidence": 0.99822
+  },
+  {
+    "text": " löst",
+    "startMs": 50510,
+    "endMs": 50860,
+    "timestampMs": 50720,
+    "confidence": 0.992763
+  },
+  {
+    "text": " man",
+    "startMs": 50860,
+    "endMs": 51070,
+    "timestampMs": 51000,
+    "confidence": 0.99838
+  },
+  {
+    "text": " so",
+    "startMs": 51070,
+    "endMs": 51210,
+    "timestampMs": 51200,
+    "confidence": 0.998209
+  },
+  {
+    "text": " einen",
+    "startMs": 51210,
+    "endMs": 51560,
+    "timestampMs": 51460,
+    "confidence": 0.997642
+  },
+  {
+    "text": " Phantomstau",
+    "startMs": 51560,
+    "endMs": 52300,
+    "timestampMs": 51880,
+    "confidence": 0.404366
+  },
+  {
+    "text": " auf?",
+    "startMs": 52300,
+    "endMs": 52800,
+    "timestampMs": 52440,
+    "confidence": 0.998174
+  },
+  {
+    "text": " Schon",
+    "startMs": 52800,
+    "endMs": 53060,
+    "timestampMs": 53100,
+    "confidence": 0.9777
+  },
+  {
+    "text": " ein",
+    "startMs": 53060,
+    "endMs": 53200,
+    "timestampMs": 53320,
+    "confidence": 0.998235
+  },
+  {
+    "text": " einzelnes",
+    "startMs": 53200,
+    "endMs": 53670,
+    "timestampMs": 53600,
+    "confidence": 0.985774
+  },
+  {
+    "text": " Auto,",
+    "startMs": 53670,
+    "endMs": 54000,
+    "timestampMs": 54000,
+    "confidence": 0.998068
+  },
+  {
+    "text": " das",
+    "startMs": 54000,
+    "endMs": 54200,
+    "timestampMs": 54220,
+    "confidence": 0.941661
+  },
+  {
+    "text": " gleichmäßig",
+    "startMs": 54200,
+    "endMs": 54790,
+    "timestampMs": 54460,
+    "confidence": 0.998668
+  },
+  {
+    "text": " Tempo",
+    "startMs": 54790,
+    "endMs": 55030,
+    "timestampMs": 54980,
+    "confidence": 0.929272
+  },
+  {
+    "text": " hält",
+    "startMs": 55030,
+    "endMs": 55300,
+    "timestampMs": 55260,
+    "confidence": 0.995731
+  },
+  {
+    "text": " und",
+    "startMs": 55300,
+    "endMs": 55480,
+    "timestampMs": 55460,
+    "confidence": 0.818252
+  },
+  {
+    "text": " genug",
+    "startMs": 55480,
+    "endMs": 55800,
+    "timestampMs": 55660,
+    "confidence": 0.984998
+  },
+  {
+    "text": " Abstand",
+    "startMs": 55800,
+    "endMs": 56200,
+    "timestampMs": 55940,
+    "confidence": 0.97716
+  },
+  {
+    "text": " lässt,",
+    "startMs": 56200,
+    "endMs": 56600,
+    "timestampMs": 56420,
+    "confidence": 0.999037
+  },
+  {
+    "text": " Schluckt",
+    "startMs": 56650,
+    "endMs": 57000,
+    "timestampMs": 56840,
+    "confidence": 0.842533
+  },
+  {
+    "text": " die",
+    "startMs": 57000,
+    "endMs": 57140,
+    "timestampMs": 57140,
+    "confidence": 0.990788
+  },
+  {
+    "text": " komplette",
+    "startMs": 57140,
+    "endMs": 57580,
+    "timestampMs": 57460,
+    "confidence": 0.981079
+  },
+  {
+    "text": " Bremswelle",
+    "startMs": 57580,
+    "endMs": 58050,
+    "timestampMs": 57700,
+    "confidence": 0.980804
+  },
+  {
+    "text": " einfach",
+    "startMs": 58050,
+    "endMs": 58370,
+    "timestampMs": 58380,
+    "confidence": 0.994319
+  },
+  {
+    "text": " weg.",
+    "startMs": 58370,
+    "endMs": 58600,
+    "timestampMs": 58580,
+    "confidence": 0.993854
+  }
+]

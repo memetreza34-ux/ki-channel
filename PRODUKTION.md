@@ -1,7 +1,7 @@
 # KI-Kanal (Denkwürfel) — Verbindlicher 1-Phasen-Vollautopilot mit Google Flow
 
 ## Ziel & Format
-Erklärkanal für Allgemeinwissen in Zahlen, Künstliche Intelligenz, Tech, Wissenschaft und Politik als **9:16-Shorts (1080×1920, 30 fps, 45–60 Sekunden)** und **16:9-Videos (1920×1080)**.
+Erklärkanal mit der Nische „Die unsichtbaren Systeme deines Alltags“ (seit 2026-11-29, `kanal/NISCHE.md`) als **9:16-Shorts (1080×1920, 30 fps, 45–60 Sekunden)** und **16:9-Videos (1920×1080)**.
 Es gibt **keine getrennten Nutzer-Phasen, keine manuellen Zwischenfragen und keine Freigabestopps mehr**. Der Agent führt jedes Video in **einem einzigen, durchgehenden Autopilot-Durchlauf** von der Themenwahl bis zur fertigen MP4-Datei komplett autonom aus und trifft alle kreativen und technischen Entscheidungen (Thema, Bildwelt, Referenzen, Cover-Auswahl, Bild-Nachbesserung, Schnitt) selbstständig.
 
 ---
@@ -32,6 +32,8 @@ Es gibt **keine getrennten Nutzer-Phasen, keine manuellen Zwischenfragen und kei
   2. **3 Cover-Kandidaten (`A`, `B`, `C`) → Autonome Auswahl:** Der Agent generiert 3 Cover-Varianten, **schaut sie sich selbst per `read_file` an**, wählt eigenständig das klickstärkste Cover als finales `Cover.png` aus und **löscht die 2 anderen Kandidaten sofort und restlos**.
 
 ### 5. Vollautomatische Szenen-Produktion & Strenge Eigenkontrolle (`flow-mcp`)
+> **Seit 2026-11-29 (Arman):** Szenen werden in Code animiert (Remotion + Three.js, Rezept A/B in Skill `wissens-short`), **nicht** aus Flow-Standbildern mit Zoom. Flow nur noch für Cover und Referenzen.
+
 - Der Agent übergibt alle Szenen über `flow_agent_images` / `flow_generate` mit angehängter Referenz an Google Flow und lädt sie per `flow_download` direkt herunter.
 - **Verbindliche Sicht- & Qualitätskontrolle durch den Agenten:**
   - Der Agent prüft jedes heruntergeladene Bild selbst visuell.

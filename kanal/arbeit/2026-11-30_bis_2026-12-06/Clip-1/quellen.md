@@ -1,0 +1,4 @@
+# Quellen Kontaktlos (Stand 2026-11-29)
+- NFC/ISO 14443, 13,56 MHz, Karte passiv über das Feld des Lesers versorgt, Reichweite meist ≤ 4 cm: Analog Devices, Secure Microcontrollers NFC Overview – https://www.analog.com/en/resources/app-notes/secure-microcontrollers-nfc-overview.html ; Wikipedia NFC – https://en.wikipedia.org/wiki/Near-field_communication
+- Einmal-Code (Application Cryptogram) aus Zufallszahl der Kasse (Unpredictable Number) und Zähler (ATC), Bank lehnt bereits gesehene Zähler ab: Bond et al., „Chip and Skim“ – https://arxiv.org/pdf/1209.2531
+- Bis 50 € meist ohne PIN, Chip zählt Zahlungen/Summe und verlangt dann PIN, Zurücksetzen durch PIN-Eingabe: Finanztip – https://www.finanztip.de/kreditkarten/nfc-kontaktlos-bezahlen/ ; Sparkasse – https://www.sparkasse.de/unsere-loesungen/privatkunden/karten/girocard-kontaktlos.html ; Berliner Sparkasse – https://www.berliner-sparkasse.de/de/home/aktionen/kontaktlos-zahlverfahren.html

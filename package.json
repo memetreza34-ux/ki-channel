@@ -17,6 +17,8 @@
     "bilder": "node studio/scripts/bilder.mjs",
     "neu": "node studio/scripts/neu.mjs",
     "untertitel": "node studio/scripts/untertitel.mjs",
+    "short-audio": "node studio/scripts/short-audio.mjs",
+    "short-export": "node studio/scripts/short-export.mjs",
     "studio:check": "tsc -p studio/tsconfig.json",
     "test": "vitest run studio"
   },

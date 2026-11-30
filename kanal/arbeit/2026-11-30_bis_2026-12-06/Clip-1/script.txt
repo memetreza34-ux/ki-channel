@@ -1,0 +1,15 @@
+Deine Bankkarte hat keinen Akku. Trotzdem rechnet sie an der Kasse in einem Wimpernschlag einen Geheimcode aus. Und den gibt es danach nie wieder.
+
+Woher kommt der Strom? Aus dem Kartenleser. Er baut ein unsichtbares Magnetfeld auf, das dreizehn Millionen Mal pro Sekunde hin und her schwingt.
+
+In deiner Karte liegt eine Spule aus hauchdünnem Draht. Sie läuft einmal rund um die ganze Karte. Hältst du die Karte ins Feld, fließt in dieser Spule Strom. Genug, um den Chip zu starten.
+
+Deshalb musst du so nah ran. Schon nach wenigen Zentimetern ist das Feld zu schwach.
+
+Jetzt rechnet der Chip. Aus dem Betrag, einem Zähler und einer Zufallszahl der Kasse macht er einen Code. Dafür nutzt er einen geheimen Schlüssel, den nur deine Karte und deine Bank kennen.
+
+Und hier ist der Trick. Fängt jemand diesen Code ab, nützt er ihm nichts. Die Bank hat den Zähler schon gesehen, und die nächste Kasse würfelt eine neue Zufallszahl.
+
+Darum geht es bis fünfzig Euro meistens ohne Pin. Der Chip zählt mit und will nach ein paar Zahlungen wieder deine Pin.
+
+Deine Karte ist also kein Stück Plastik mit Nummer. Sie ist ein winziger Computer, der nur lebt, solange du sie an die Kasse hältst.

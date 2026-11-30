@@ -15,6 +15,17 @@ import {stilKatalog} from './wissen/StilKatalog';
 import {mittelStilbilder} from './wissen/MittelStilbilder';
 import {gpsMittel} from './wissen/GpsMittel';
 import {bundestag} from './wissen/Bundestag';
+import {eiffelturmTest} from './wissen/EiffelturmTest';
+import {kaffeeBon} from './wissen/KaffeeBon';
+import {flugrouteMix} from './wissen/FlugrouteMix';
+import {blindflugNacht} from './wissen/BlindflugNacht';
+import {phantomstau} from './wissen/Phantomstau';
+import {phantomstauWelt} from './wissen/PhantomstauWelt';
+import {kontaktlos} from './wissen/Kontaktlos';
+import {glasMenschTest} from './wissen/GlasMenschTest';
+import {waldkreis} from './wissen/Waldkreis';
+import {steuerjahr} from './wissen/Steuerjahr';
+import {ampelSensor} from './wissen/AmpelSensor';
 import {cover} from './wissen/Cover';
 import {dokuDemo} from './wissen/DokuDemo';
 // neu:import
@@ -41,6 +52,17 @@ export const PROJEKTE: Project[] = [
   ...mittelStilbilder,
   ...gpsMittel,
   ...bundestag,
+  ...eiffelturmTest,
+  ...kaffeeBon,
+  ...flugrouteMix,
+  ...blindflugNacht,
+  ...phantomstau,
+  ...phantomstauWelt,
+  ...kontaktlos,
+  ...glasMenschTest,
+  ...waldkreis,
+  ...steuerjahr,
+  ...ampelSensor,
   ...cover,
   ...dokuDemo,
   // neu:eintrag

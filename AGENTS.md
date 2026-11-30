@@ -1,6 +1,6 @@
 # Denkwürfel – Anleitung für Codex und andere Agenten
 
-Dieses Repo gehört zum Kanal **Denkwürfel**: Allgemeinwissen in Zahlen als animierte Erklärvideos (9:16-Shorts, 16:9-Dokus).
+Dieses Repo gehört zum Kanal **Denkwürfel**: Nische „Die unsichtbaren Systeme deines Alltags“ (`kanal/NISCHE.md`) als animierte Erklärvideos (9:16-Shorts, 16:9-Dokus).
 Du sollst hier **alles genauso können wie Claude**: Thema finden, Skript, Klon-Ton, Flow-Bilder, Animation in Remotion, Prüfen, Rendern, Ablage.
 Die Regeln stehen in den Dateien unten, nicht hier. Lies sie vor jeder Arbeit und befolge sie genau.
 

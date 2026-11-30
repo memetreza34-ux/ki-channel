@@ -1,0 +1,268 @@
+[
+  {
+    "text": "Der",
+    "startMs": 20,
+    "endMs": 200,
+    "timestampMs": 220,
+    "confidence": 0.802007
+  },
+  {
+    "text": " Eiffelturm",
+    "startMs": 200,
+    "endMs": 860,
+    "timestampMs": 420,
+    "confidence": 0.993487
+  },
+  {
+    "text": " wächst",
+    "startMs": 860,
+    "endMs": 1320,
+    "timestampMs": 1040,
+    "confidence": 0.999129
+  },
+  {
+    "text": " im",
+    "startMs": 1320,
+    "endMs": 1450,
+    "timestampMs": 1260,
+    "confidence": 0.987777
+  },
+  {
+    "text": " Sommer",
+    "startMs": 1450,
+    "endMs": 1850,
+    "timestampMs": 1500,
+    "confidence": 0.998971
+  },
+  {
+    "text": " nicht",
+    "startMs": 1850,
+    "endMs": 2200,
+    "timestampMs": 1760,
+    "confidence": 0.996934
+  },
+  {
+    "text": " um",
+    "startMs": 2200,
+    "endMs": 2310,
+    "timestampMs": 1940,
+    "confidence": 0.990399
+  },
+  {
+    "text": " 15",
+    "startMs": 2310,
+    "endMs": 2710,
+    "timestampMs": 2340,
+    "confidence": 0.98812
+  },
+  {
+    "text": " cm.",
+    "startMs": 2710,
+    "endMs": 2920,
+    "timestampMs": 2860,
+    "confidence": 0.681116
+  },
+  {
+    "text": " Nach",
+    "startMs": 2920,
+    "endMs": 3160,
+    "timestampMs": 3260,
+    "confidence": 0.998298
+  },
+  {
+    "text": " oben",
+    "startMs": 3160,
+    "endMs": 3400,
+    "timestampMs": 3440,
+    "confidence": 0.997139
+  },
+  {
+    "text": " dehnt",
+    "startMs": 3400,
+    "endMs": 3700,
+    "timestampMs": 3640,
+    "confidence": 0.92639
+  },
+  {
+    "text": " sich",
+    "startMs": 3700,
+    "endMs": 3940,
+    "timestampMs": 3900,
+    "confidence": 0.999695
+  },
+  {
+    "text": " sein",
+    "startMs": 3940,
+    "endMs": 4180,
+    "timestampMs": 4040,
+    "confidence": 0.99489
+  },
+  {
+    "text": " Eisen",
+    "startMs": 4180,
+    "endMs": 4490,
+    "timestampMs": 4340,
+    "confidence": 0.998574
+  },
+  {
+    "text": " nur",
+    "startMs": 4490,
+    "endMs": 4670,
+    "timestampMs": 4620,
+    "confidence": 0.991104
+  },
+  {
+    "text": " um",
+    "startMs": 4670,
+    "endMs": 4790,
+    "timestampMs": 4860,
+    "confidence": 0.984389
+  },
+  {
+    "text": " wenige",
+    "startMs": 4790,
+    "endMs": 5150,
+    "timestampMs": 5060,
+    "confidence": 0.995467
+  },
+  {
+    "text": " Millimeter.",
+    "startMs": 5150,
+    "endMs": 6040,
+    "timestampMs": 5420,
+    "confidence": 0.962307
+  },
+  {
+    "text": " Doch",
+    "startMs": 6040,
+    "endMs": 6270,
+    "timestampMs": 6240,
+    "confidence": 0.998563
+  },
+  {
+    "text": " die",
+    "startMs": 6270,
+    "endMs": 6440,
+    "timestampMs": 6460,
+    "confidence": 0.998609
+  },
+  {
+    "text": " Sonne",
+    "startMs": 6440,
+    "endMs": 6720,
+    "timestampMs": 6600,
+    "confidence": 0.999258
+  },
+  {
+    "text": " erhitzt",
+    "startMs": 6720,
+    "endMs": 7110,
+    "timestampMs": 6880,
+    "confidence": 0.998517
+  },
+  {
+    "text": " immer",
+    "startMs": 7110,
+    "endMs": 7400,
+    "timestampMs": 7340,
+    "confidence": 0.997124
+  },
+  {
+    "text": " nur",
+    "startMs": 7400,
+    "endMs": 7570,
+    "timestampMs": 7540,
+    "confidence": 0.999359
+  },
+  {
+    "text": " eine",
+    "startMs": 7570,
+    "endMs": 7800,
+    "timestampMs": 7780,
+    "confidence": 0.994913
+  },
+  {
+    "text": " Seite.",
+    "startMs": 7800,
+    "endMs": 8360,
+    "timestampMs": 8100,
+    "confidence": 0.999058
+  },
+  {
+    "text": " Deshalb",
+    "startMs": 8360,
+    "endMs": 8820,
+    "timestampMs": 8800,
+    "confidence": 0.99671
+  },
+  {
+    "text": " neigt",
+    "startMs": 8820,
+    "endMs": 9150,
+    "timestampMs": 9000,
+    "confidence": 0.984228
+  },
+  {
+    "text": " sich",
+    "startMs": 9150,
+    "endMs": 9410,
+    "timestampMs": 9240,
+    "confidence": 0.998022
+  },
+  {
+    "text": " seine",
+    "startMs": 9410,
+    "endMs": 9740,
+    "timestampMs": 9480,
+    "confidence": 0.996945
+  },
+  {
+    "text": " Spitze",
+    "startMs": 9740,
+    "endMs": 10130,
+    "timestampMs": 9700,
+    "confidence": 0.990221
+  },
+  {
+    "text": " im",
+    "startMs": 10130,
+    "endMs": 10360,
+    "timestampMs": 10000,
+    "confidence": 0.994382
+  },
+  {
+    "text": " Kreis",
+    "startMs": 10360,
+    "endMs": 10590,
+    "timestampMs": 10200,
+    "confidence": 0.998104
+  },
+  {
+    "text": " um",
+    "startMs": 10590,
+    "endMs": 10720,
+    "timestampMs": 10580,
+    "confidence": 0.958994
+  },
+  {
+    "text": " genau",
+    "startMs": 10720,
+    "endMs": 11050,
+    "timestampMs": 10820,
+    "confidence": 0.998051
+  },
+  {
+    "text": " 15",
+    "startMs": 11050,
+    "endMs": 11450,
+    "timestampMs": 11280,
+    "confidence": 0.99467
+  },
+  {
+    "text": " cm.",
+    "startMs": 11450,
+    "endMs": 11840,
+    "timestampMs": 11820,
+    "confidence": 0.952885
+  }
+]

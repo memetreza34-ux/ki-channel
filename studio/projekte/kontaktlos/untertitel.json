@@ -1,0 +1,1423 @@
+[
+  {
+    "text": "Deine",
+    "startMs": 80,
+    "endMs": 320,
+    "timestampMs": 80,
+    "confidence": 0.885909
+  },
+  {
+    "text": " Bankkarte",
+    "startMs": 320,
+    "endMs": 900,
+    "timestampMs": 560,
+    "confidence": 0.961824
+  },
+  {
+    "text": " hat",
+    "startMs": 900,
+    "endMs": 1090,
+    "timestampMs": 1060,
+    "confidence": 0.996417
+  },
+  {
+    "text": " keinen",
+    "startMs": 1090,
+    "endMs": 1510,
+    "timestampMs": 1360,
+    "confidence": 0.992504
+  },
+  {
+    "text": " Akku.",
+    "startMs": 1510,
+    "endMs": 1960,
+    "timestampMs": 1640,
+    "confidence": 0.996635
+  },
+  {
+    "text": " Trotzdem",
+    "startMs": 1960,
+    "endMs": 2370,
+    "timestampMs": 2260,
+    "confidence": 0.997921
+  },
+  {
+    "text": " rechnet",
+    "startMs": 2370,
+    "endMs": 2730,
+    "timestampMs": 2660,
+    "confidence": 0.991665
+  },
+  {
+    "text": " sie",
+    "startMs": 2730,
+    "endMs": 2880,
+    "timestampMs": 2920,
+    "confidence": 0.993813
+  },
+  {
+    "text": " an",
+    "startMs": 2880,
+    "endMs": 2980,
+    "timestampMs": 3040,
+    "confidence": 0.991219
+  },
+  {
+    "text": " der",
+    "startMs": 2980,
+    "endMs": 3180,
+    "timestampMs": 3220,
+    "confidence": 0.998593
+  },
+  {
+    "text": " Kasse",
+    "startMs": 3180,
+    "endMs": 3440,
+    "timestampMs": 3400,
+    "confidence": 0.998055
+  },
+  {
+    "text": " in",
+    "startMs": 3440,
+    "endMs": 3540,
+    "timestampMs": 3680,
+    "confidence": 0.90649
+  },
+  {
+    "text": " einem",
+    "startMs": 3540,
+    "endMs": 3790,
+    "timestampMs": 3860,
+    "confidence": 0.995892
+  },
+  {
+    "text": " Wimpernschlag",
+    "startMs": 3790,
+    "endMs": 4450,
+    "timestampMs": 4040,
+    "confidence": 0.970488
+  },
+  {
+    "text": " einen",
+    "startMs": 4450,
+    "endMs": 4760,
+    "timestampMs": 4720,
+    "confidence": 0.913697
+  },
+  {
+    "text": " Geheimcode",
+    "startMs": 4760,
+    "endMs": 5380,
+    "timestampMs": 4960,
+    "confidence": 0.984283
+  },
+  {
+    "text": " aus.",
+    "startMs": 5380,
+    "endMs": 5660,
+    "timestampMs": 5580,
+    "confidence": 0.985137
+  },
+  {
+    "text": " Und",
+    "startMs": 5660,
+    "endMs": 5840,
+    "timestampMs": 5900,
+    "confidence": 0.980812
+  },
+  {
+    "text": " den",
+    "startMs": 5840,
+    "endMs": 6020,
+    "timestampMs": 6040,
+    "confidence": 0.995452
+  },
+  {
+    "text": " gibt",
+    "startMs": 6020,
+    "endMs": 6260,
+    "timestampMs": 6240,
+    "confidence": 0.998826
+  },
+  {
+    "text": " es",
+    "startMs": 6260,
+    "endMs": 6380,
+    "timestampMs": 6440,
+    "confidence": 0.993635
+  },
+  {
+    "text": " danach",
+    "startMs": 6380,
+    "endMs": 6740,
+    "timestampMs": 6680,
+    "confidence": 0.978319
+  },
+  {
+    "text": " nie",
+    "startMs": 6740,
+    "endMs": 6920,
+    "timestampMs": 6900,
+    "confidence": 0.989334
+  },
+  {
+    "text": " wieder.",
+    "startMs": 6920,
+    "endMs": 7480,
+    "timestampMs": 7160,
+    "confidence": 0.998818
+  },
+  {
+    "text": " Woher",
+    "startMs": 7480,
+    "endMs": 7730,
+    "timestampMs": 7760,
+    "confidence": 0.989438
+  },
+  {
+    "text": " kommt",
+    "startMs": 7730,
+    "endMs": 7990,
+    "timestampMs": 8040,
+    "confidence": 0.998087
+  },
+  {
+    "text": " der",
+    "startMs": 7990,
+    "endMs": 8140,
+    "timestampMs": 8300,
+    "confidence": 0.993214
+  },
+  {
+    "text": " Strom?",
+    "startMs": 8140,
+    "endMs": 8600,
+    "timestampMs": 8520,
+    "confidence": 0.999243
+  },
+  {
+    "text": " Aus",
+    "startMs": 8600,
+    "endMs": 8830,
+    "timestampMs": 8820,
+    "confidence": 0.996514
+  },
+  {
+    "text": " dem",
+    "startMs": 8830,
+    "endMs": 9020,
+    "timestampMs": 9000,
+    "confidence": 0.9947
+  },
+  {
+    "text": " Kartenleser.",
+    "startMs": 9020,
+    "endMs": 9880,
+    "timestampMs": 9220,
+    "confidence": 0.967591
+  },
+  {
+    "text": " Er",
+    "startMs": 9880,
+    "endMs": 10010,
+    "timestampMs": 10060,
+    "confidence": 0.996474
+  },
+  {
+    "text": " baut",
+    "startMs": 10010,
+    "endMs": 10210,
+    "timestampMs": 10180,
+    "confidence": 0.993917
+  },
+  {
+    "text": " ein",
+    "startMs": 10210,
+    "endMs": 10380,
+    "timestampMs": 10400,
+    "confidence": 0.994029
+  },
+  {
+    "text": " unsichtbares",
+    "startMs": 10380,
+    "endMs": 11060,
+    "timestampMs": 10680,
+    "confidence": 0.995492
+  },
+  {
+    "text": " Magnetfeld",
+    "startMs": 11060,
+    "endMs": 11630,
+    "timestampMs": 11360,
+    "confidence": 0.991993
+  },
+  {
+    "text": " auf,",
+    "startMs": 11630,
+    "endMs": 11990,
+    "timestampMs": 11900,
+    "confidence": 0.995866
+  },
+  {
+    "text": " das",
+    "startMs": 11990,
+    "endMs": 12200,
+    "timestampMs": 12220,
+    "confidence": 0.840825
+  },
+  {
+    "text": " 13",
+    "startMs": 12200,
+    "endMs": 12530,
+    "timestampMs": 12640,
+    "confidence": 0.957907
+  },
+  {
+    "text": " Millionen",
+    "startMs": 12530,
+    "endMs": 13060,
+    "timestampMs": 13100,
+    "confidence": 0.900914
+  },
+  {
+    "text": " Mal",
+    "startMs": 13060,
+    "endMs": 13240,
+    "timestampMs": 13360,
+    "confidence": 0.743609
+  },
+  {
+    "text": " pro",
+    "startMs": 13240,
+    "endMs": 13410,
+    "timestampMs": 13540,
+    "confidence": 0.990792
+  },
+  {
+    "text": " Sekunde",
+    "startMs": 13410,
+    "endMs": 13830,
+    "timestampMs": 13760,
+    "confidence": 0.988069
+  },
+  {
+    "text": " hin",
+    "startMs": 13830,
+    "endMs": 14010,
+    "timestampMs": 14140,
+    "confidence": 0.986084
+  },
+  {
+    "text": " und",
+    "startMs": 14010,
+    "endMs": 14250,
+    "timestampMs": 14300,
+    "confidence": 0.796674
+  },
+  {
+    "text": " her",
+    "startMs": 14250,
+    "endMs": 14390,
+    "timestampMs": 14460,
+    "confidence": 0.975455
+  },
+  {
+    "text": " schwingt.",
+    "startMs": 14390,
+    "endMs": 15280,
+    "timestampMs": 14620,
+    "confidence": 0.948594
+  },
+  {
+    "text": " In",
+    "startMs": 15280,
+    "endMs": 15380,
+    "timestampMs": 15480,
+    "confidence": 0.998491
+  },
+  {
+    "text": " deiner",
+    "startMs": 15380,
+    "endMs": 15740,
+    "timestampMs": 15620,
+    "confidence": 0.951176
+  },
+  {
+    "text": " Karte",
+    "startMs": 15740,
+    "endMs": 15980,
+    "timestampMs": 16000,
+    "confidence": 0.995989
+  },
+  {
+    "text": " liegt",
+    "startMs": 15980,
+    "endMs": 16270,
+    "timestampMs": 16300,
+    "confidence": 0.996846
+  },
+  {
+    "text": " eine",
+    "startMs": 16270,
+    "endMs": 16420,
+    "timestampMs": 16560,
+    "confidence": 0.998167
+  },
+  {
+    "text": " Spule",
+    "startMs": 16420,
+    "endMs": 16680,
+    "timestampMs": 16720,
+    "confidence": 0.990367
+  },
+  {
+    "text": " aus",
+    "startMs": 16680,
+    "endMs": 16830,
+    "timestampMs": 17060,
+    "confidence": 0.994693
+  },
+  {
+    "text": " hauchdünnem",
+    "startMs": 16830,
+    "endMs": 17470,
+    "timestampMs": 17200,
+    "confidence": 0.982285
+  },
+  {
+    "text": " Draht.",
+    "startMs": 17470,
+    "endMs": 17960,
+    "timestampMs": 17820,
+    "confidence": 0.995414
+  },
+  {
+    "text": " Sie",
+    "startMs": 17960,
+    "endMs": 18130,
+    "timestampMs": 18100,
+    "confidence": 0.995433
+  },
+  {
+    "text": " läuft",
+    "startMs": 18130,
+    "endMs": 18470,
+    "timestampMs": 18360,
+    "confidence": 0.999104
+  },
+  {
+    "text": " einmal",
+    "startMs": 18470,
+    "endMs": 18810,
+    "timestampMs": 18700,
+    "confidence": 0.993259
+  },
+  {
+    "text": " rund",
+    "startMs": 18810,
+    "endMs": 19030,
+    "timestampMs": 18940,
+    "confidence": 0.999504
+  },
+  {
+    "text": " um",
+    "startMs": 19030,
+    "endMs": 19140,
+    "timestampMs": 19100,
+    "confidence": 0.986779
+  },
+  {
+    "text": " die",
+    "startMs": 19140,
+    "endMs": 19310,
+    "timestampMs": 19260,
+    "confidence": 0.999268
+  },
+  {
+    "text": " ganze",
+    "startMs": 19310,
+    "endMs": 19580,
+    "timestampMs": 19580,
+    "confidence": 0.998746
+  },
+  {
+    "text": " Karte.",
+    "startMs": 19580,
+    "endMs": 20080,
+    "timestampMs": 19860,
+    "confidence": 0.998106
+  },
+  {
+    "text": " Hältst",
+    "startMs": 20080,
+    "endMs": 20500,
+    "timestampMs": 20260,
+    "confidence": 0.983093
+  },
+  {
+    "text": " du",
+    "startMs": 20500,
+    "endMs": 20630,
+    "timestampMs": 20540,
+    "confidence": 0.987513
+  },
+  {
+    "text": " die",
+    "startMs": 20630,
+    "endMs": 20800,
+    "timestampMs": 20760,
+    "confidence": 0.998677
+  },
+  {
+    "text": " Karte",
+    "startMs": 20800,
+    "endMs": 21110,
+    "timestampMs": 20900,
+    "confidence": 0.997067
+  },
+  {
+    "text": " ins",
+    "startMs": 21110,
+    "endMs": 21280,
+    "timestampMs": 21200,
+    "confidence": 0.990558
+  },
+  {
+    "text": " Feld,",
+    "startMs": 21280,
+    "endMs": 21710,
+    "timestampMs": 21520,
+    "confidence": 0.996164
+  },
+  {
+    "text": " fließt",
+    "startMs": 21710,
+    "endMs": 22080,
+    "timestampMs": 21920,
+    "confidence": 0.891286
+  },
+  {
+    "text": " in",
+    "startMs": 22080,
+    "endMs": 22200,
+    "timestampMs": 22140,
+    "confidence": 0.998304
+  },
+  {
+    "text": " dieser",
+    "startMs": 22200,
+    "endMs": 22550,
+    "timestampMs": 22420,
+    "confidence": 0.995744
+  },
+  {
+    "text": " Spule",
+    "startMs": 22550,
+    "endMs": 22820,
+    "timestampMs": 22620,
+    "confidence": 0.998329
+  },
+  {
+    "text": " Strom.",
+    "startMs": 22820,
+    "endMs": 23360,
+    "timestampMs": 23060,
+    "confidence": 0.999079
+  },
+  {
+    "text": " Genug,",
+    "startMs": 23360,
+    "endMs": 23880,
+    "timestampMs": 23680,
+    "confidence": 0.990607
+  },
+  {
+    "text": " um",
+    "startMs": 23880,
+    "endMs": 24030,
+    "timestampMs": 23980,
+    "confidence": 0.999104
+  },
+  {
+    "text": " den",
+    "startMs": 24030,
+    "endMs": 24340,
+    "timestampMs": 24120,
+    "confidence": 0.998216
+  },
+  {
+    "text": " Chip",
+    "startMs": 24340,
+    "endMs": 24550,
+    "timestampMs": 24320,
+    "confidence": 0.989551
+  },
+  {
+    "text": " zu",
+    "startMs": 24550,
+    "endMs": 24700,
+    "timestampMs": 24600,
+    "confidence": 0.999344
+  },
+  {
+    "text": " starten.",
+    "startMs": 24700,
+    "endMs": 25480,
+    "timestampMs": 24800,
+    "confidence": 0.997137
+  },
+  {
+    "text": " Deshalb",
+    "startMs": 25480,
+    "endMs": 25890,
+    "timestampMs": 25880,
+    "confidence": 0.997065
+  },
+  {
+    "text": " musst",
+    "startMs": 25890,
+    "endMs": 26210,
+    "timestampMs": 26120,
+    "confidence": 0.990021
+  },
+  {
+    "text": " du",
+    "startMs": 26210,
+    "endMs": 26290,
+    "timestampMs": 26260,
+    "confidence": 0.991333
+  },
+  {
+    "text": " so",
+    "startMs": 26290,
+    "endMs": 26400,
+    "timestampMs": 26440,
+    "confidence": 0.9962
+  },
+  {
+    "text": " nah",
+    "startMs": 26400,
+    "endMs": 26570,
+    "timestampMs": 26520,
+    "confidence": 0.974529
+  },
+  {
+    "text": " ran.",
+    "startMs": 26570,
+    "endMs": 26960,
+    "timestampMs": 26720,
+    "confidence": 0.975057
+  },
+  {
+    "text": " Schon",
+    "startMs": 26960,
+    "endMs": 27220,
+    "timestampMs": 27160,
+    "confidence": 0.988863
+  },
+  {
+    "text": " nach",
+    "startMs": 27220,
+    "endMs": 27430,
+    "timestampMs": 27400,
+    "confidence": 0.999012
+  },
+  {
+    "text": " wenigen",
+    "startMs": 27430,
+    "endMs": 27790,
+    "timestampMs": 27580,
+    "confidence": 0.998308
+  },
+  {
+    "text": " Zentimetern",
+    "startMs": 27790,
+    "endMs": 28430,
+    "timestampMs": 28080,
+    "confidence": 0.9901
+  },
+  {
+    "text": " ist",
+    "startMs": 28430,
+    "endMs": 28510,
+    "timestampMs": 28460,
+    "confidence": 0.996238
+  },
+  {
+    "text": " das",
+    "startMs": 28510,
+    "endMs": 28660,
+    "timestampMs": 28700,
+    "confidence": 0.999188
+  },
+  {
+    "text": " Feld",
+    "startMs": 28660,
+    "endMs": 28860,
+    "timestampMs": 28820,
+    "confidence": 0.998302
+  },
+  {
+    "text": " zu",
+    "startMs": 28860,
+    "endMs": 28970,
+    "timestampMs": 29080,
+    "confidence": 0.986372
+  },
+  {
+    "text": " schwach.",
+    "startMs": 28970,
+    "endMs": 29560,
+    "timestampMs": 29240,
+    "confidence": 0.996831
+  },
+  {
+    "text": " Jetzt",
+    "startMs": 29560,
+    "endMs": 29850,
+    "timestampMs": 29800,
+    "confidence": 0.991047
+  },
+  {
+    "text": " rechnet",
+    "startMs": 29850,
+    "endMs": 30260,
+    "timestampMs": 30080,
+    "confidence": 0.995894
+  },
+  {
+    "text": " der",
+    "startMs": 30260,
+    "endMs": 30420,
+    "timestampMs": 30440,
+    "confidence": 0.998277
+  },
+  {
+    "text": " Chip.",
+    "startMs": 30420,
+    "endMs": 30840,
+    "timestampMs": 30660,
+    "confidence": 0.998306
+  },
+  {
+    "text": " Aus",
+    "startMs": 30840,
+    "endMs": 31040,
+    "timestampMs": 31040,
+    "confidence": 0.998656
+  },
+  {
+    "text": " dem",
+    "startMs": 31040,
+    "endMs": 31200,
+    "timestampMs": 31220,
+    "confidence": 0.977659
+  },
+  {
+    "text": " Betrag,",
+    "startMs": 31200,
+    "endMs": 31690,
+    "timestampMs": 31420,
+    "confidence": 0.998931
+  },
+  {
+    "text": " einem",
+    "startMs": 31690,
+    "endMs": 32010,
+    "timestampMs": 31980,
+    "confidence": 0.970804
+  },
+  {
+    "text": " Zähler",
+    "startMs": 32010,
+    "endMs": 32390,
+    "timestampMs": 32220,
+    "confidence": 0.96445
+  },
+  {
+    "text": " und",
+    "startMs": 32390,
+    "endMs": 32570,
+    "timestampMs": 32540,
+    "confidence": 0.956714
+  },
+  {
+    "text": " einer",
+    "startMs": 32570,
+    "endMs": 32850,
+    "timestampMs": 32740,
+    "confidence": 0.995739
+  },
+  {
+    "text": " Zufallszahl",
+    "startMs": 32850,
+    "endMs": 33440,
+    "timestampMs": 32920,
+    "confidence": 0.998043
+  },
+  {
+    "text": " der",
+    "startMs": 33440,
+    "endMs": 33620,
+    "timestampMs": 33540,
+    "confidence": 0.994924
+  },
+  {
+    "text": " Kasse",
+    "startMs": 33620,
+    "endMs": 33890,
+    "timestampMs": 33740,
+    "confidence": 0.999592
+  },
+  {
+    "text": " macht",
+    "startMs": 33890,
+    "endMs": 34170,
+    "timestampMs": 34060,
+    "confidence": 0.984175
+  },
+  {
+    "text": " er",
+    "startMs": 34170,
+    "endMs": 34280,
+    "timestampMs": 34180,
+    "confidence": 0.891511
+  },
+  {
+    "text": " einen",
+    "startMs": 34280,
+    "endMs": 34550,
+    "timestampMs": 34400,
+    "confidence": 0.995285
+  },
+  {
+    "text": " Code.",
+    "startMs": 34550,
+    "endMs": 35020,
+    "timestampMs": 34700,
+    "confidence": 0.995013
+  },
+  {
+    "text": " Dafür",
+    "startMs": 35020,
+    "endMs": 35330,
+    "timestampMs": 35380,
+    "confidence": 0.99886
+  },
+  {
+    "text": " nutzt",
+    "startMs": 35330,
+    "endMs": 35660,
+    "timestampMs": 35620,
+    "confidence": 0.998814
+  },
+  {
+    "text": " er",
+    "startMs": 35660,
+    "endMs": 35680,
+    "timestampMs": 35840,
+    "confidence": 0.95667
+  },
+  {
+    "text": " einen",
+    "startMs": 35680,
+    "endMs": 35940,
+    "timestampMs": 36040,
+    "confidence": 0.997957
+  },
+  {
+    "text": " geheimen",
+    "startMs": 35940,
+    "endMs": 36350,
+    "timestampMs": 36280,
+    "confidence": 0.664393
+  },
+  {
+    "text": " Schlüssel,",
+    "startMs": 36350,
+    "endMs": 37060,
+    "timestampMs": 36620,
+    "confidence": 0.998961
+  },
+  {
+    "text": " den",
+    "startMs": 37060,
+    "endMs": 37230,
+    "timestampMs": 37180,
+    "confidence": 0.977508
+  },
+  {
+    "text": " nur",
+    "startMs": 37230,
+    "endMs": 37420,
+    "timestampMs": 37400,
+    "confidence": 0.999683
+  },
+  {
+    "text": " deine",
+    "startMs": 37420,
+    "endMs": 37740,
+    "timestampMs": 37600,
+    "confidence": 0.997504
+  },
+  {
+    "text": " Karte",
+    "startMs": 37740,
+    "endMs": 38070,
+    "timestampMs": 37920,
+    "confidence": 0.998435
+  },
+  {
+    "text": " und",
+    "startMs": 38070,
+    "endMs": 38250,
+    "timestampMs": 38220,
+    "confidence": 0.996573
+  },
+  {
+    "text": " deine",
+    "startMs": 38250,
+    "endMs": 38630,
+    "timestampMs": 38400,
+    "confidence": 0.994484
+  },
+  {
+    "text": " Bank",
+    "startMs": 38630,
+    "endMs": 38820,
+    "timestampMs": 38620,
+    "confidence": 0.996058
+  },
+  {
+    "text": " kennen.",
+    "startMs": 38820,
+    "endMs": 39480,
+    "timestampMs": 38920,
+    "confidence": 0.997896
+  },
+  {
+    "text": " Und",
+    "startMs": 39480,
+    "endMs": 39720,
+    "timestampMs": 39680,
+    "confidence": 0.994249
+  },
+  {
+    "text": " hier",
+    "startMs": 39720,
+    "endMs": 39830,
+    "timestampMs": 39940,
+    "confidence": 0.999108
+  },
+  {
+    "text": " ist",
+    "startMs": 39830,
+    "endMs": 40070,
+    "timestampMs": 40120,
+    "confidence": 0.998129
+  },
+  {
+    "text": " der",
+    "startMs": 40070,
+    "endMs": 40130,
+    "timestampMs": 40260,
+    "confidence": 0.999535
+  },
+  {
+    "text": " Trick.",
+    "startMs": 40130,
+    "endMs": 40560,
+    "timestampMs": 40460,
+    "confidence": 0.996822
+  },
+  {
+    "text": " Fängt",
+    "startMs": 40560,
+    "endMs": 40870,
+    "timestampMs": 40740,
+    "confidence": 0.958726
+  },
+  {
+    "text": " jemand",
+    "startMs": 40870,
+    "endMs": 41170,
+    "timestampMs": 41080,
+    "confidence": 0.997843
+  },
+  {
+    "text": " diesen",
+    "startMs": 41170,
+    "endMs": 41490,
+    "timestampMs": 41320,
+    "confidence": 0.992858
+  },
+  {
+    "text": " Code",
+    "startMs": 41490,
+    "endMs": 41790,
+    "timestampMs": 41580,
+    "confidence": 0.997767
+  },
+  {
+    "text": " ab,",
+    "startMs": 41790,
+    "endMs": 41900,
+    "timestampMs": 41940,
+    "confidence": 0.997109
+  },
+  {
+    "text": " nützt",
+    "startMs": 41900,
+    "endMs": 42200,
+    "timestampMs": 42240,
+    "confidence": 0.907218
+  },
+  {
+    "text": " er",
+    "startMs": 42200,
+    "endMs": 42300,
+    "timestampMs": 42460,
+    "confidence": 0.82356
+  },
+  {
+    "text": " ihm",
+    "startMs": 42300,
+    "endMs": 42450,
+    "timestampMs": 42600,
+    "confidence": 0.988323
+  },
+  {
+    "text": " nichts.",
+    "startMs": 42450,
+    "endMs": 43000,
+    "timestampMs": 42880,
+    "confidence": 0.995497
+  },
+  {
+    "text": " Die",
+    "startMs": 43000,
+    "endMs": 43160,
+    "timestampMs": 43140,
+    "confidence": 0.999142
+  },
+  {
+    "text": " Bank",
+    "startMs": 43160,
+    "endMs": 43370,
+    "timestampMs": 43360,
+    "confidence": 0.994093
+  },
+  {
+    "text": " hat",
+    "startMs": 43370,
+    "endMs": 43510,
+    "timestampMs": 43520,
+    "confidence": 0.997969
+  },
+  {
+    "text": " den",
+    "startMs": 43510,
+    "endMs": 43710,
+    "timestampMs": 43700,
+    "confidence": 0.998894
+  },
+  {
+    "text": " Zähler",
+    "startMs": 43710,
+    "endMs": 44020,
+    "timestampMs": 43920,
+    "confidence": 0.995623
+  },
+  {
+    "text": " schon",
+    "startMs": 44020,
+    "endMs": 44270,
+    "timestampMs": 44240,
+    "confidence": 0.99838
+  },
+  {
+    "text": " gesehen",
+    "startMs": 44270,
+    "endMs": 44690,
+    "timestampMs": 44560,
+    "confidence": 0.99655
+  },
+  {
+    "text": " und",
+    "startMs": 44690,
+    "endMs": 44850,
+    "timestampMs": 44820,
+    "confidence": 0.717728
+  },
+  {
+    "text": " die",
+    "startMs": 44850,
+    "endMs": 45120,
+    "timestampMs": 44980,
+    "confidence": 0.998879
+  },
+  {
+    "text": " nächste",
+    "startMs": 45120,
+    "endMs": 45470,
+    "timestampMs": 45240,
+    "confidence": 0.998376
+  },
+  {
+    "text": " Kasse",
+    "startMs": 45470,
+    "endMs": 45750,
+    "timestampMs": 45440,
+    "confidence": 0.999872
+  },
+  {
+    "text": " würfelt",
+    "startMs": 45750,
+    "endMs": 46170,
+    "timestampMs": 45760,
+    "confidence": 0.903883
+  },
+  {
+    "text": " eine",
+    "startMs": 46170,
+    "endMs": 46390,
+    "timestampMs": 46120,
+    "confidence": 0.997619
+  },
+  {
+    "text": " neue",
+    "startMs": 46390,
+    "endMs": 46620,
+    "timestampMs": 46340,
+    "confidence": 0.996189
+  },
+  {
+    "text": " Zufallszahl.",
+    "startMs": 46620,
+    "endMs": 47480,
+    "timestampMs": 46540,
+    "confidence": 0.998108
+  },
+  {
+    "text": " Darum",
+    "startMs": 47480,
+    "endMs": 47800,
+    "timestampMs": 47720,
+    "confidence": 0.98974
+  },
+  {
+    "text": " geht",
+    "startMs": 47800,
+    "endMs": 48130,
+    "timestampMs": 47980,
+    "confidence": 0.999249
+  },
+  {
+    "text": " es",
+    "startMs": 48130,
+    "endMs": 48240,
+    "timestampMs": 48160,
+    "confidence": 0.998494
+  },
+  {
+    "text": " bis",
+    "startMs": 48240,
+    "endMs": 48410,
+    "timestampMs": 48300,
+    "confidence": 0.998654
+  },
+  {
+    "text": " 50",
+    "startMs": 48410,
+    "endMs": 48810,
+    "timestampMs": 48720,
+    "confidence": 0.990862
+  },
+  {
+    "text": " Euro",
+    "startMs": 48810,
+    "endMs": 49080,
+    "timestampMs": 49000,
+    "confidence": 0.856119
+  },
+  {
+    "text": " meistens",
+    "startMs": 49080,
+    "endMs": 49610,
+    "timestampMs": 49280,
+    "confidence": 0.991874
+  },
+  {
+    "text": " ohne",
+    "startMs": 49610,
+    "endMs": 49870,
+    "timestampMs": 49680,
+    "confidence": 0.997912
+  },
+  {
+    "text": " PIN.",
+    "startMs": 49870,
+    "endMs": 50320,
+    "timestampMs": 49880,
+    "confidence": 0.691862
+  },
+  {
+    "text": " Der",
+    "startMs": 50320,
+    "endMs": 50510,
+    "timestampMs": 50520,
+    "confidence": 0.999188
+  },
+  {
+    "text": " Chip",
+    "startMs": 50510,
+    "endMs": 50750,
+    "timestampMs": 50800,
+    "confidence": 0.997788
+  },
+  {
+    "text": " zählt",
+    "startMs": 50750,
+    "endMs": 51140,
+    "timestampMs": 51040,
+    "confidence": 0.999422
+  },
+  {
+    "text": " mit",
+    "startMs": 51140,
+    "endMs": 51330,
+    "timestampMs": 51380,
+    "confidence": 0.9996
+  },
+  {
+    "text": " und",
+    "startMs": 51330,
+    "endMs": 51600,
+    "timestampMs": 51580,
+    "confidence": 0.994583
+  },
+  {
+    "text": " will",
+    "startMs": 51600,
+    "endMs": 51770,
+    "timestampMs": 51760,
+    "confidence": 0.998308
+  },
+  {
+    "text": " nach",
+    "startMs": 51770,
+    "endMs": 52020,
+    "timestampMs": 51940,
+    "confidence": 0.9995
+  },
+  {
+    "text": " ein",
+    "startMs": 52020,
+    "endMs": 52210,
+    "timestampMs": 52180,
+    "confidence": 0.998727
+  },
+  {
+    "text": " paar",
+    "startMs": 52210,
+    "endMs": 52460,
+    "timestampMs": 52320,
+    "confidence": 0.998319
+  },
+  {
+    "text": " Zahlungen",
+    "startMs": 52460,
+    "endMs": 53020,
+    "timestampMs": 52580,
+    "confidence": 0.982602
+  },
+  {
+    "text": " wieder",
+    "startMs": 53020,
+    "endMs": 53400,
+    "timestampMs": 53020,
+    "confidence": 0.998117
+  },
+  {
+    "text": " deine",
+    "startMs": 53400,
+    "endMs": 53730,
+    "timestampMs": 53260,
+    "confidence": 0.997322
+  },
+  {
+    "text": " PIN.",
+    "startMs": 53730,
+    "endMs": 54200,
+    "timestampMs": 53440,
+    "confidence": 0.997326
+  },
+  {
+    "text": " Deine",
+    "startMs": 54200,
+    "endMs": 54530,
+    "timestampMs": 54400,
+    "confidence": 0.996584
+  },
+  {
+    "text": " Karte",
+    "startMs": 54530,
+    "endMs": 54760,
+    "timestampMs": 54780,
+    "confidence": 0.998826
+  },
+  {
+    "text": " ist",
+    "startMs": 54760,
+    "endMs": 54970,
+    "timestampMs": 55020,
+    "confidence": 0.99899
+  },
+  {
+    "text": " also",
+    "startMs": 54970,
+    "endMs": 55160,
+    "timestampMs": 55300,
+    "confidence": 0.999344
+  },
+  {
+    "text": " kein",
+    "startMs": 55160,
+    "endMs": 55390,
+    "timestampMs": 55500,
+    "confidence": 0.999344
+  },
+  {
+    "text": " Stück",
+    "startMs": 55390,
+    "endMs": 55740,
+    "timestampMs": 55740,
+    "confidence": 0.998559
+  },
+  {
+    "text": " Plastik",
+    "startMs": 55740,
+    "endMs": 56140,
+    "timestampMs": 55980,
+    "confidence": 0.994437
+  },
+  {
+    "text": " mit",
+    "startMs": 56140,
+    "endMs": 56290,
+    "timestampMs": 56360,
+    "confidence": 0.996557
+  },
+  {
+    "text": " Nummer.",
+    "startMs": 56290,
+    "endMs": 56880,
+    "timestampMs": 56600,
+    "confidence": 0.977444
+  },
+  {
+    "text": " Sie",
+    "startMs": 56880,
+    "endMs": 57040,
+    "timestampMs": 57040,
+    "confidence": 0.941526
+  },
+  {
+    "text": " ist",
+    "startMs": 57040,
+    "endMs": 57220,
+    "timestampMs": 57280,
+    "confidence": 0.999436
+  },
+  {
+    "text": " ein",
+    "startMs": 57220,
+    "endMs": 57360,
+    "timestampMs": 57460,
+    "confidence": 0.998536
+  },
+  {
+    "text": " winziger",
+    "startMs": 57360,
+    "endMs": 57790,
+    "timestampMs": 57680,
+    "confidence": 0.963696
+  },
+  {
+    "text": " Computer,",
+    "startMs": 57790,
+    "endMs": 58450,
+    "timestampMs": 58360,
+    "confidence": 0.997951
+  },
+  {
+    "text": " der",
+    "startMs": 58450,
+    "endMs": 58580,
+    "timestampMs": 58600,
+    "confidence": 0.963401
+  },
+  {
+    "text": " nur",
+    "startMs": 58580,
+    "endMs": 58760,
+    "timestampMs": 58820,
+    "confidence": 0.997375
+  },
+  {
+    "text": " lebt,",
+    "startMs": 58760,
+    "endMs": 59160,
+    "timestampMs": 59020,
+    "confidence": 0.982278
+  },
+  {
+    "text": " solange",
+    "startMs": 59160,
+    "endMs": 59470,
+    "timestampMs": 59360,
+    "confidence": 0.809213
+  },
+  {
+    "text": " du",
+    "startMs": 59470,
+    "endMs": 59570,
+    "timestampMs": 59660,
+    "confidence": 0.841577
+  },
+  {
+    "text": " sie",
+    "startMs": 59570,
+    "endMs": 59720,
+    "timestampMs": 59780,
+    "confidence": 0.997582
+  },
+  {
+    "text": " an",
+    "startMs": 59720,
+    "endMs": 59820,
+    "timestampMs": 59940,
+    "confidence": 0.992248
+  },
+  {
+    "text": " die",
+    "startMs": 59820,
+    "endMs": 59980,
+    "timestampMs": 60080,
+    "confidence": 0.998702
+  },
+  {
+    "text": " Kasse",
+    "startMs": 59980,
+    "endMs": 60220,
+    "timestampMs": 60200,
+    "confidence": 0.997729
+  },
+  {
+    "text": " hältst.",
+    "startMs": 60220,
+    "endMs": 60640,
+    "timestampMs": 60480,
+    "confidence": 0.710941
+  }
+]

@@ -1,0 +1,11 @@
+Wie eine Ampel im Asphalt erkennt, dass du wartest
+
+Nachts an einer leeren roten Ampel steckt fast immer keine Kamera dahinter, sondern eine Induktionsschleife im Asphalt: Eine unter der Fahrbahn verlegte Kupferspule bildet zusammen mit dem Schaltkasten einen Schwingkreis. Fährt ein Auto aus Metall darüber, induziert das Wechselfeld Wirbelströme, die effektive Induktivität sinkt und die Resonanzfrequenz steigt messbar an. Leichte Alu- oder Carbon-Fahrräder lösen in der Mitte oft zu wenig Signal aus – an den Schnittkanten und Ecken ist das Magnetfeld jedoch am stärksten.
+
+Quellen:
+- SWARCO Traffic Systems (Induktionsschleifen & Schwingkreis-Prinzip): https://www.swarco.com/
+- Wikipedia (Induktionsschleife / LC-Schwingkreis & Wirbelströme): https://de.wikipedia.org/wiki/Induktionsschleife
+
+Hinweis: Bilder KI-generiert, Stimme ist ein KI-Klon.
+
+#denkwürfel #ampel #technik #physik #alltag

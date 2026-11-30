@@ -1,0 +1,541 @@
+[
+  {
+    "text": "Von",
+    "startMs": 0,
+    "endMs": 160,
+    "timestampMs": 280,
+    "confidence": 0.884939
+  },
+  {
+    "text": " jedem",
+    "startMs": 160,
+    "endMs": 430,
+    "timestampMs": 540,
+    "confidence": 0.995011
+  },
+  {
+    "text": " Euro,",
+    "startMs": 430,
+    "endMs": 750,
+    "timestampMs": 880,
+    "confidence": 0.99421
+  },
+  {
+    "text": " den",
+    "startMs": 750,
+    "endMs": 900,
+    "timestampMs": 1020,
+    "confidence": 0.995917
+  },
+  {
+    "text": " du",
+    "startMs": 900,
+    "endMs": 1000,
+    "timestampMs": 1220,
+    "confidence": 0.885775
+  },
+  {
+    "text": " verdienst,",
+    "startMs": 1000,
+    "endMs": 1680,
+    "timestampMs": 1440,
+    "confidence": 0.996124
+  },
+  {
+    "text": " gehören",
+    "startMs": 1680,
+    "endMs": 2070,
+    "timestampMs": 1940,
+    "confidence": 0.945234
+  },
+  {
+    "text": " dir",
+    "startMs": 2070,
+    "endMs": 2230,
+    "timestampMs": 2280,
+    "confidence": 0.99239
+  },
+  {
+    "text": " keine",
+    "startMs": 2230,
+    "endMs": 2500,
+    "timestampMs": 2440,
+    "confidence": 0.997706
+  },
+  {
+    "text": " 50",
+    "startMs": 2500,
+    "endMs": 2830,
+    "timestampMs": 2880,
+    "confidence": 0.982624
+  },
+  {
+    "text": " Cent.",
+    "startMs": 2830,
+    "endMs": 3240,
+    "timestampMs": 3160,
+    "confidence": 0.980978
+  },
+  {
+    "text": " Schau",
+    "startMs": 3240,
+    "endMs": 3520,
+    "timestampMs": 3700,
+    "confidence": 0.998742
+  },
+  {
+    "text": " dir",
+    "startMs": 3520,
+    "endMs": 3670,
+    "timestampMs": 3880,
+    "confidence": 0.977944
+  },
+  {
+    "text": " ein",
+    "startMs": 3670,
+    "endMs": 3830,
+    "timestampMs": 4020,
+    "confidence": 0.998494
+  },
+  {
+    "text": " ganzes",
+    "startMs": 3830,
+    "endMs": 4160,
+    "timestampMs": 4300,
+    "confidence": 0.99819
+  },
+  {
+    "text": " Arbeitsjahr",
+    "startMs": 4160,
+    "endMs": 4750,
+    "timestampMs": 4780,
+    "confidence": 0.993527
+  },
+  {
+    "text": " in",
+    "startMs": 4750,
+    "endMs": 4860,
+    "timestampMs": 5040,
+    "confidence": 0.99354
+  },
+  {
+    "text": " Deutschland",
+    "startMs": 4860,
+    "endMs": 5470,
+    "timestampMs": 5420,
+    "confidence": 0.990847
+  },
+  {
+    "text": " an.",
+    "startMs": 5470,
+    "endMs": 5800,
+    "timestampMs": 5860,
+    "confidence": 0.997052
+  },
+  {
+    "text": " Erst",
+    "startMs": 5800,
+    "endMs": 6040,
+    "timestampMs": 6400,
+    "confidence": 0.997316
+  },
+  {
+    "text": " geht",
+    "startMs": 6040,
+    "endMs": 6470,
+    "timestampMs": 6660,
+    "confidence": 0.990754
+  },
+  {
+    "text": " jeden",
+    "startMs": 6470,
+    "endMs": 6630,
+    "timestampMs": 6920,
+    "confidence": 0.991157
+  },
+  {
+    "text": " Monat",
+    "startMs": 6630,
+    "endMs": 6880,
+    "timestampMs": 7180,
+    "confidence": 0.998039
+  },
+  {
+    "text": " die",
+    "startMs": 6880,
+    "endMs": 7060,
+    "timestampMs": 7460,
+    "confidence": 0.992519
+  },
+  {
+    "text": " Lohn-",
+    "startMs": 7060,
+    "endMs": 7360,
+    "timestampMs": 7580,
+    "confidence": 0.983916
+  },
+  {
+    "text": " und",
+    "startMs": 7360,
+    "endMs": 7540,
+    "timestampMs": 7780,
+    "confidence": 0.992106
+  },
+  {
+    "text": " Einkommensteuer",
+    "startMs": 7540,
+    "endMs": 8440,
+    "timestampMs": 8060,
+    "confidence": 0.987835
+  },
+  {
+    "text": " ab.",
+    "startMs": 8440,
+    "endMs": 8760,
+    "timestampMs": 8780,
+    "confidence": 0.996544
+  },
+  {
+    "text": " Dann",
+    "startMs": 8760,
+    "endMs": 9030,
+    "timestampMs": 9320,
+    "confidence": 0.997714
+  },
+  {
+    "text": " fressen",
+    "startMs": 9030,
+    "endMs": 9490,
+    "timestampMs": 9620,
+    "confidence": 0.977706
+  },
+  {
+    "text": " Rente,",
+    "startMs": 9490,
+    "endMs": 10110,
+    "timestampMs": 9920,
+    "confidence": 0.980684
+  },
+  {
+    "text": " Kranken-",
+    "startMs": 10110,
+    "endMs": 10400,
+    "timestampMs": 10400,
+    "confidence": 0.932567
+  },
+  {
+    "text": " und",
+    "startMs": 10400,
+    "endMs": 10650,
+    "timestampMs": 10600,
+    "confidence": 0.989395
+  },
+  {
+    "text": " Pflegekasse",
+    "startMs": 10650,
+    "endMs": 11130,
+    "timestampMs": 10880,
+    "confidence": 0.996801
+  },
+  {
+    "text": " die",
+    "startMs": 11130,
+    "endMs": 11330,
+    "timestampMs": 11400,
+    "confidence": 0.95641
+  },
+  {
+    "text": " nächsten",
+    "startMs": 11330,
+    "endMs": 11930,
+    "timestampMs": 11680,
+    "confidence": 0.998582
+  },
+  {
+    "text": " Monate.",
+    "startMs": 11930,
+    "endMs": 12600,
+    "timestampMs": 12040,
+    "confidence": 0.995213
+  },
+  {
+    "text": " Beim",
+    "startMs": 12600,
+    "endMs": 12910,
+    "timestampMs": 13100,
+    "confidence": 0.996346
+  },
+  {
+    "text": " Einkaufen",
+    "startMs": 12910,
+    "endMs": 13600,
+    "timestampMs": 13460,
+    "confidence": 0.974656
+  },
+  {
+    "text": " und",
+    "startMs": 13600,
+    "endMs": 13720,
+    "timestampMs": 13940,
+    "confidence": 0.99701
+  },
+  {
+    "text": " Tanken",
+    "startMs": 13720,
+    "endMs": 14160,
+    "timestampMs": 14080,
+    "confidence": 0.545656
+  },
+  {
+    "text": " kommen",
+    "startMs": 14160,
+    "endMs": 14480,
+    "timestampMs": 14480,
+    "confidence": 0.962608
+  },
+  {
+    "text": " Mehrwertsteuer",
+    "startMs": 14480,
+    "endMs": 15160,
+    "timestampMs": 14720,
+    "confidence": 0.964914
+  },
+  {
+    "text": " und",
+    "startMs": 15160,
+    "endMs": 15370,
+    "timestampMs": 15460,
+    "confidence": 0.78514
+  },
+  {
+    "text": " Energieabgaben",
+    "startMs": 15370,
+    "endMs": 16120,
+    "timestampMs": 15800,
+    "confidence": 0.946122
+  },
+  {
+    "text": " noch",
+    "startMs": 16120,
+    "endMs": 16290,
+    "timestampMs": 16400,
+    "confidence": 0.896774
+  },
+  {
+    "text": " oben",
+    "startMs": 16290,
+    "endMs": 16560,
+    "timestampMs": 16640,
+    "confidence": 0.501941
+  },
+  {
+    "text": " drauf.",
+    "startMs": 16560,
+    "endMs": 17360,
+    "timestampMs": 16960,
+    "confidence": 0.963563
+  },
+  {
+    "text": " Zusammen",
+    "startMs": 17360,
+    "endMs": 17910,
+    "timestampMs": 18100,
+    "confidence": 0.990915
+  },
+  {
+    "text": " sind",
+    "startMs": 17910,
+    "endMs": 18190,
+    "timestampMs": 18300,
+    "confidence": 0.999291
+  },
+  {
+    "text": " das",
+    "startMs": 18190,
+    "endMs": 18400,
+    "timestampMs": 18420,
+    "confidence": 0.992899
+  },
+  {
+    "text": " über",
+    "startMs": 18400,
+    "endMs": 18750,
+    "timestampMs": 18640,
+    "confidence": 0.997954
+  },
+  {
+    "text": " 53",
+    "startMs": 18750,
+    "endMs": 19260,
+    "timestampMs": 19320,
+    "confidence": 0.993968
+  },
+  {
+    "text": " Prozent.",
+    "startMs": 19260,
+    "endMs": 19880,
+    "timestampMs": 19920,
+    "confidence": 0.810113
+  },
+  {
+    "text": " Erst",
+    "startMs": 19880,
+    "endMs": 20200,
+    "timestampMs": 20420,
+    "confidence": 0.99931
+  },
+  {
+    "text": " am",
+    "startMs": 20200,
+    "endMs": 20410,
+    "timestampMs": 20620,
+    "confidence": 0.998654
+  },
+  {
+    "text": " 13.",
+    "startMs": 20410,
+    "endMs": 21080,
+    "timestampMs": 21060,
+    "confidence": 0.986976
+  },
+  {
+    "text": " Juli",
+    "startMs": 21080,
+    "endMs": 21300,
+    "timestampMs": 21420,
+    "confidence": 0.886906
+  },
+  {
+    "text": " verdienst",
+    "startMs": 21300,
+    "endMs": 21820,
+    "timestampMs": 21820,
+    "confidence": 0.967296
+  },
+  {
+    "text": " du",
+    "startMs": 21820,
+    "endMs": 21970,
+    "timestampMs": 22140,
+    "confidence": 0.978879
+  },
+  {
+    "text": " deinen",
+    "startMs": 21970,
+    "endMs": 22350,
+    "timestampMs": 22320,
+    "confidence": 0.978358
+  },
+  {
+    "text": " ersten",
+    "startMs": 22350,
+    "endMs": 22680,
+    "timestampMs": 22720,
+    "confidence": 0.860838
+  },
+  {
+    "text": " eigenen",
+    "startMs": 22680,
+    "endMs": 23120,
+    "timestampMs": 23060,
+    "confidence": 0.976587
+  },
+  {
+    "text": " Euro.",
+    "startMs": 23120,
+    "endMs": 23560,
+    "timestampMs": 23420,
+    "confidence": 0.991245
+  },
+  {
+    "text": " Du",
+    "startMs": 23560,
+    "endMs": 23680,
+    "timestampMs": 24020,
+    "confidence": 0.992472
+  },
+  {
+    "text": " arbeitest",
+    "startMs": 23680,
+    "endMs": 24220,
+    "timestampMs": 24380,
+    "confidence": 0.997758
+  },
+  {
+    "text": " also",
+    "startMs": 24220,
+    "endMs": 24480,
+    "timestampMs": 24760,
+    "confidence": 0.998643
+  },
+  {
+    "text": " über",
+    "startMs": 24480,
+    "endMs": 24760,
+    "timestampMs": 24980,
+    "confidence": 0.993663
+  },
+  {
+    "text": " ein",
+    "startMs": 24760,
+    "endMs": 24940,
+    "timestampMs": 25200,
+    "confidence": 0.990711
+  },
+  {
+    "text": " halbes",
+    "startMs": 24940,
+    "endMs": 25300,
+    "timestampMs": 25360,
+    "confidence": 0.991889
+  },
+  {
+    "text": " Jahr,",
+    "startMs": 25300,
+    "endMs": 25720,
+    "timestampMs": 25760,
+    "confidence": 0.990427
+  },
+  {
+    "text": " bevor",
+    "startMs": 25720,
+    "endMs": 25960,
+    "timestampMs": 26080,
+    "confidence": 0.96203
+  },
+  {
+    "text": " dein",
+    "startMs": 25960,
+    "endMs": 26130,
+    "timestampMs": 26240,
+    "confidence": 0.997636
+  },
+  {
+    "text": " Gehalt",
+    "startMs": 26130,
+    "endMs": 26400,
+    "timestampMs": 26400,
+    "confidence": 0.994053
+  },
+  {
+    "text": " überhaupt",
+    "startMs": 26400,
+    "endMs": 26940,
+    "timestampMs": 26920,
+    "confidence": 0.998009
+  },
+  {
+    "text": " dir",
+    "startMs": 26940,
+    "endMs": 27010,
+    "timestampMs": 27140,
+    "confidence": 0.972133
+  },
+  {
+    "text": " gehört.",
+    "startMs": 27010,
+    "endMs": 27520,
+    "timestampMs": 27500,
+    "confidence": 0.99818
+  }
+]

@@ -1,0 +1,219 @@
+[
+  {
+    "text": "bei",
+    "startMs": 80,
+    "endMs": 230,
+    "timestampMs": 240,
+    "confidence": 0.334118
+  },
+  {
+    "text": " 100",
+    "startMs": 230,
+    "endMs": 920,
+    "timestampMs": 660,
+    "confidence": 0.911567
+  },
+  {
+    "text": " km/h",
+    "startMs": 920,
+    "endMs": 1210,
+    "timestampMs": 1220,
+    "confidence": 0.61396
+  },
+  {
+    "text": " nur",
+    "startMs": 1210,
+    "endMs": 1510,
+    "timestampMs": 2020,
+    "confidence": 0.9817
+  },
+  {
+    "text": " 2",
+    "startMs": 1510,
+    "endMs": 1670,
+    "timestampMs": 2260,
+    "confidence": 0.478335
+  },
+  {
+    "text": " Sekunden",
+    "startMs": 1670,
+    "endMs": 2280,
+    "timestampMs": 2520,
+    "confidence": 0.785528
+  },
+  {
+    "text": " aufs",
+    "startMs": 2280,
+    "endMs": 2590,
+    "timestampMs": 2860,
+    "confidence": 0.9894
+  },
+  {
+    "text": " Handy",
+    "startMs": 2590,
+    "endMs": 2960,
+    "timestampMs": 3180,
+    "confidence": 0.991173
+  },
+  {
+    "text": " schauen.",
+    "startMs": 2960,
+    "endMs": 3800,
+    "timestampMs": 3480,
+    "confidence": 0.984626
+  },
+  {
+    "text": " Klingt",
+    "startMs": 3800,
+    "endMs": 4140,
+    "timestampMs": 4040,
+    "confidence": 0.757696
+  },
+  {
+    "text": " harmlos,",
+    "startMs": 4140,
+    "endMs": 4550,
+    "timestampMs": 4400,
+    "confidence": 0.986267
+  },
+  {
+    "text": " oder?",
+    "startMs": 4550,
+    "endMs": 4820,
+    "timestampMs": 4900,
+    "confidence": 0.994548
+  },
+  {
+    "text": " In",
+    "startMs": 4820,
+    "endMs": 5030,
+    "timestampMs": 5420,
+    "confidence": 0.762515
+  },
+  {
+    "text": " genau",
+    "startMs": 5030,
+    "endMs": 5480,
+    "timestampMs": 5640,
+    "confidence": 0.986961
+  },
+  {
+    "text": " diesen",
+    "startMs": 5480,
+    "endMs": 5800,
+    "timestampMs": 5900,
+    "confidence": 0.878386
+  },
+  {
+    "text": " 2",
+    "startMs": 5800,
+    "endMs": 6000,
+    "timestampMs": 6160,
+    "confidence": 0.878704
+  },
+  {
+    "text": " Sekunden",
+    "startMs": 6000,
+    "endMs": 6540,
+    "timestampMs": 6360,
+    "confidence": 0.929117
+  },
+  {
+    "text": " rast",
+    "startMs": 6540,
+    "endMs": 6870,
+    "timestampMs": 6820,
+    "confidence": 0.944905
+  },
+  {
+    "text": " dein",
+    "startMs": 6870,
+    "endMs": 7050,
+    "timestampMs": 7040,
+    "confidence": 0.933569
+  },
+  {
+    "text": " Auto",
+    "startMs": 7050,
+    "endMs": 7370,
+    "timestampMs": 7300,
+    "confidence": 0.998719
+  },
+  {
+    "text": " 55",
+    "startMs": 7370,
+    "endMs": 7700,
+    "timestampMs": 8000,
+    "confidence": 0.990809
+  },
+  {
+    "text": " Meter",
+    "startMs": 7700,
+    "endMs": 8070,
+    "timestampMs": 8380,
+    "confidence": 0.766057
+  },
+  {
+    "text": " komplett",
+    "startMs": 8070,
+    "endMs": 8570,
+    "timestampMs": 8760,
+    "confidence": 0.995854
+  },
+  {
+    "text": " blind.",
+    "startMs": 8570,
+    "endMs": 9250,
+    "timestampMs": 9000,
+    "confidence": 0.993583
+  },
+  {
+    "text": " Das",
+    "startMs": 9250,
+    "endMs": 9300,
+    "timestampMs": 9460,
+    "confidence": 0.968808
+  },
+  {
+    "text": " ist",
+    "startMs": 9300,
+    "endMs": 9460,
+    "timestampMs": 9660,
+    "confidence": 0.998437
+  },
+  {
+    "text": " mehr",
+    "startMs": 9460,
+    "endMs": 9690,
+    "timestampMs": 9880,
+    "confidence": 0.998193
+  },
+  {
+    "text": " als",
+    "startMs": 9690,
+    "endMs": 9860,
+    "timestampMs": 10080,
+    "confidence": 0.909573
+  },
+  {
+    "text": " ein",
+    "startMs": 9860,
+    "endMs": 10030,
+    "timestampMs": 10220,
+    "confidence": 0.971204
+  },
+  {
+    "text": " halbes",
+    "startMs": 10030,
+    "endMs": 10370,
+    "timestampMs": 10380,
+    "confidence": 0.997813
+  },
+  {
+    "text": " Fußballfeld.",
+    "startMs": 10370,
+    "endMs": 11100,
+    "timestampMs": 10840,
+    "confidence": 0.982094
+  }
+]

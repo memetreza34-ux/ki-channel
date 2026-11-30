@@ -1,0 +1,548 @@
+[
+  {
+    "text": "Ein",
+    "startMs": 170,
+    "endMs": 200,
+    "timestampMs": 360,
+    "confidence": 0.934953
+  },
+  {
+    "text": " Flug",
+    "startMs": 200,
+    "endMs": 460,
+    "timestampMs": 640,
+    "confidence": 0.994547
+  },
+  {
+    "text": " von",
+    "startMs": 460,
+    "endMs": 690,
+    "timestampMs": 860,
+    "confidence": 0.996759
+  },
+  {
+    "text": " Frankfurt",
+    "startMs": 690,
+    "endMs": 1310,
+    "timestampMs": 1300,
+    "confidence": 0.99318
+  },
+  {
+    "text": " nach",
+    "startMs": 1310,
+    "endMs": 1510,
+    "timestampMs": 1500,
+    "confidence": 0.997261
+  },
+  {
+    "text": " New",
+    "startMs": 1510,
+    "endMs": 1710,
+    "timestampMs": 1740,
+    "confidence": 0.998828
+  },
+  {
+    "text": " York",
+    "startMs": 1710,
+    "endMs": 2050,
+    "timestampMs": 1960,
+    "confidence": 0.991187
+  },
+  {
+    "text": " sieht",
+    "startMs": 2050,
+    "endMs": 2240,
+    "timestampMs": 2220,
+    "confidence": 0.935841
+  },
+  {
+    "text": " auf",
+    "startMs": 2240,
+    "endMs": 2390,
+    "timestampMs": 2400,
+    "confidence": 0.991858
+  },
+  {
+    "text": " der",
+    "startMs": 2390,
+    "endMs": 2570,
+    "timestampMs": 2620,
+    "confidence": 0.989081
+  },
+  {
+    "text": " Karte",
+    "startMs": 2570,
+    "endMs": 2800,
+    "timestampMs": 2820,
+    "confidence": 0.956132
+  },
+  {
+    "text": " wie",
+    "startMs": 2800,
+    "endMs": 2950,
+    "timestampMs": 3060,
+    "confidence": 0.958764
+  },
+  {
+    "text": " ein",
+    "startMs": 2950,
+    "endMs": 3100,
+    "timestampMs": 3220,
+    "confidence": 0.995292
+  },
+  {
+    "text": " riesiger",
+    "startMs": 3100,
+    "endMs": 3540,
+    "timestampMs": 3540,
+    "confidence": 0.981161
+  },
+  {
+    "text": " Umweg",
+    "startMs": 3540,
+    "endMs": 3950,
+    "timestampMs": 3940,
+    "confidence": 0.940568
+  },
+  {
+    "text": " aus.",
+    "startMs": 3950,
+    "endMs": 5000,
+    "timestampMs": 4600,
+    "confidence": 0.984955
+  },
+  {
+    "text": " Statt",
+    "startMs": 5000,
+    "endMs": 5390,
+    "timestampMs": 5320,
+    "confidence": 0.953923
+  },
+  {
+    "text": " geradeaus",
+    "startMs": 5390,
+    "endMs": 5790,
+    "timestampMs": 5840,
+    "confidence": 0.980582
+  },
+  {
+    "text": " über",
+    "startMs": 5790,
+    "endMs": 6070,
+    "timestampMs": 6160,
+    "confidence": 0.99771
+  },
+  {
+    "text": " den",
+    "startMs": 6070,
+    "endMs": 6240,
+    "timestampMs": 6400,
+    "confidence": 0.991843
+  },
+  {
+    "text": " Atlantik",
+    "startMs": 6240,
+    "endMs": 6690,
+    "timestampMs": 6640,
+    "confidence": 0.983787
+  },
+  {
+    "text": " fliegt",
+    "startMs": 6690,
+    "endMs": 7050,
+    "timestampMs": 7000,
+    "confidence": 0.985723
+  },
+  {
+    "text": " das",
+    "startMs": 7050,
+    "endMs": 7250,
+    "timestampMs": 7300,
+    "confidence": 0.996166
+  },
+  {
+    "text": " Flugzeug",
+    "startMs": 7250,
+    "endMs": 7670,
+    "timestampMs": 7500,
+    "confidence": 0.998582
+  },
+  {
+    "text": " hoch",
+    "startMs": 7670,
+    "endMs": 7890,
+    "timestampMs": 7880,
+    "confidence": 0.989615
+  },
+  {
+    "text": " bis",
+    "startMs": 7890,
+    "endMs": 8020,
+    "timestampMs": 8020,
+    "confidence": 0.980935
+  },
+  {
+    "text": " nach",
+    "startMs": 8020,
+    "endMs": 8240,
+    "timestampMs": 8280,
+    "confidence": 0.996955
+  },
+  {
+    "text": " Grönland.",
+    "startMs": 8240,
+    "endMs": 9000,
+    "timestampMs": 8420,
+    "confidence": 0.986276
+  },
+  {
+    "text": " Doch",
+    "startMs": 9000,
+    "endMs": 9390,
+    "timestampMs": 9580,
+    "confidence": 0.996831
+  },
+  {
+    "text": " diese",
+    "startMs": 9390,
+    "endMs": 9610,
+    "timestampMs": 9900,
+    "confidence": 0.991771
+  },
+  {
+    "text": " Kurve",
+    "startMs": 9610,
+    "endMs": 9940,
+    "timestampMs": 10140,
+    "confidence": 0.996004
+  },
+  {
+    "text": " spart",
+    "startMs": 9940,
+    "endMs": 10330,
+    "timestampMs": 10500,
+    "confidence": 0.997004
+  },
+  {
+    "text": " rund",
+    "startMs": 10330,
+    "endMs": 10590,
+    "timestampMs": 10820,
+    "confidence": 0.990639
+  },
+  {
+    "text": " 400",
+    "startMs": 10590,
+    "endMs": 11300,
+    "timestampMs": 11220,
+    "confidence": 0.992085
+  },
+  {
+    "text": " Kilometer.",
+    "startMs": 11300,
+    "endMs": 12070,
+    "timestampMs": 11580,
+    "confidence": 0.709072
+  },
+  {
+    "text": " Warum?",
+    "startMs": 12070,
+    "endMs": 13000,
+    "timestampMs": 12500,
+    "confidence": 0.505536
+  },
+  {
+    "text": " Weil",
+    "startMs": 13000,
+    "endMs": 13230,
+    "timestampMs": 13260,
+    "confidence": 0.995355
+  },
+  {
+    "text": " die",
+    "startMs": 13230,
+    "endMs": 13400,
+    "timestampMs": 13480,
+    "confidence": 0.998437
+  },
+  {
+    "text": " Erde",
+    "startMs": 13400,
+    "endMs": 13630,
+    "timestampMs": 13680,
+    "confidence": 0.998247
+  },
+  {
+    "text": " kein",
+    "startMs": 13630,
+    "endMs": 13860,
+    "timestampMs": 13920,
+    "confidence": 0.997193
+  },
+  {
+    "text": " flaches",
+    "startMs": 13860,
+    "endMs": 14310,
+    "timestampMs": 14120,
+    "confidence": 0.988614
+  },
+  {
+    "text": " Blatt",
+    "startMs": 14310,
+    "endMs": 14530,
+    "timestampMs": 14480,
+    "confidence": 0.993972
+  },
+  {
+    "text": " ist,",
+    "startMs": 14530,
+    "endMs": 14970,
+    "timestampMs": 14820,
+    "confidence": 0.998799
+  },
+  {
+    "text": " sondern",
+    "startMs": 14970,
+    "endMs": 15230,
+    "timestampMs": 15240,
+    "confidence": 0.995184
+  },
+  {
+    "text": " eine",
+    "startMs": 15230,
+    "endMs": 15490,
+    "timestampMs": 15540,
+    "confidence": 0.997352
+  },
+  {
+    "text": " Kugel.",
+    "startMs": 15490,
+    "endMs": 16000,
+    "timestampMs": 15760,
+    "confidence": 0.997229
+  },
+  {
+    "text": " Am",
+    "startMs": 16000,
+    "endMs": 16100,
+    "timestampMs": 16120,
+    "confidence": 0.9985
+  },
+  {
+    "text": " Äquator",
+    "startMs": 16100,
+    "endMs": 16510,
+    "timestampMs": 16280,
+    "confidence": 0.968721
+  },
+  {
+    "text": " ist",
+    "startMs": 16510,
+    "endMs": 16670,
+    "timestampMs": 16800,
+    "confidence": 0.997421
+  },
+  {
+    "text": " sie",
+    "startMs": 16670,
+    "endMs": 16830,
+    "timestampMs": 16900,
+    "confidence": 0.995911
+  },
+  {
+    "text": " über",
+    "startMs": 16830,
+    "endMs": 17210,
+    "timestampMs": 17180,
+    "confidence": 0.998807
+  },
+  {
+    "text": " 40.000",
+    "startMs": 17210,
+    "endMs": 18070,
+    "timestampMs": 17560,
+    "confidence": 0.961771
+  },
+  {
+    "text": " Kilometer",
+    "startMs": 18070,
+    "endMs": 18540,
+    "timestampMs": 18180,
+    "confidence": 0.939613
+  },
+  {
+    "text": " dick.",
+    "startMs": 18540,
+    "endMs": 19000,
+    "timestampMs": 18620,
+    "confidence": 0.993489
+  },
+  {
+    "text": " Weiter",
+    "startMs": 19000,
+    "endMs": 19290,
+    "timestampMs": 19260,
+    "confidence": 0.995277
+  },
+  {
+    "text": " im",
+    "startMs": 19290,
+    "endMs": 19390,
+    "timestampMs": 19500,
+    "confidence": 0.994044
+  },
+  {
+    "text": " Norden",
+    "startMs": 19390,
+    "endMs": 19680,
+    "timestampMs": 19700,
+    "confidence": 0.997997
+  },
+  {
+    "text": " werden",
+    "startMs": 19680,
+    "endMs": 19970,
+    "timestampMs": 19980,
+    "confidence": 0.998647
+  },
+  {
+    "text": " die",
+    "startMs": 19970,
+    "endMs": 20130,
+    "timestampMs": 20180,
+    "confidence": 0.998811
+  },
+  {
+    "text": " Ringe",
+    "startMs": 20130,
+    "endMs": 20440,
+    "timestampMs": 20260,
+    "confidence": 0.980643
+  },
+  {
+    "text": " viel",
+    "startMs": 20440,
+    "endMs": 20560,
+    "timestampMs": 20660,
+    "confidence": 0.998936
+  },
+  {
+    "text": " enger.",
+    "startMs": 20560,
+    "endMs": 21000,
+    "timestampMs": 20840,
+    "confidence": 0.99286
+  },
+  {
+    "text": " Was",
+    "startMs": 21000,
+    "endMs": 21170,
+    "timestampMs": 21800,
+    "confidence": 0.965484
+  },
+  {
+    "text": " auf",
+    "startMs": 21170,
+    "endMs": 21340,
+    "timestampMs": 21960,
+    "confidence": 0.998018
+  },
+  {
+    "text": " dem",
+    "startMs": 21340,
+    "endMs": 21510,
+    "timestampMs": 22160,
+    "confidence": 0.997158
+  },
+  {
+    "text": " Papier",
+    "startMs": 21510,
+    "endMs": 21850,
+    "timestampMs": 22400,
+    "confidence": 0.998056
+  },
+  {
+    "text": " nach",
+    "startMs": 21850,
+    "endMs": 22090,
+    "timestampMs": 22660,
+    "confidence": 0.993873
+  },
+  {
+    "text": " Umweg",
+    "startMs": 22090,
+    "endMs": 22360,
+    "timestampMs": 22880,
+    "confidence": 0.995908
+  },
+  {
+    "text": " aussieht,",
+    "startMs": 22360,
+    "endMs": 23000,
+    "timestampMs": 23300,
+    "confidence": 0.999112
+  },
+  {
+    "text": " ist",
+    "startMs": 23000,
+    "endMs": 23210,
+    "timestampMs": 23640,
+    "confidence": 0.982218
+  },
+  {
+    "text": " auf",
+    "startMs": 23210,
+    "endMs": 23400,
+    "timestampMs": 23780,
+    "confidence": 0.996029
+  },
+  {
+    "text": " der",
+    "startMs": 23400,
+    "endMs": 23600,
+    "timestampMs": 23960,
+    "confidence": 0.996174
+  },
+  {
+    "text": " Kugel",
+    "startMs": 23600,
+    "endMs": 23980,
+    "timestampMs": 24160,
+    "confidence": 0.999464
+  },
+  {
+    "text": " die",
+    "startMs": 23980,
+    "endMs": 24130,
+    "timestampMs": 24400,
+    "confidence": 0.99286
+  },
+  {
+    "text": " kürzeste",
+    "startMs": 24130,
+    "endMs": 24730,
+    "timestampMs": 24520,
+    "confidence": 0.993589
+  },
+  {
+    "text": " Strecke",
+    "startMs": 24730,
+    "endMs": 25190,
+    "timestampMs": 25040,
+    "confidence": 0.993904
+  },
+  {
+    "text": " der",
+    "startMs": 25190,
+    "endMs": 25380,
+    "timestampMs": 25340,
+    "confidence": 0.998795
+  },
+  {
+    "text": " Welt.",
+    "startMs": 25380,
+    "endMs": 26000,
+    "timestampMs": 25540,
+    "confidence": 0.999409
+  }
+]

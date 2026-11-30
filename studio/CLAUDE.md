@@ -2,7 +2,7 @@
 
 > **Verbindlicher 1-Phasen-Vollautopilot mit Google Flow:** Siehe [PRODUKTION.md](../PRODUKTION.md). Der Agent führt Produktionen von Skript, Voiceover (`kanal/stimme/`), Flow MCP-Bilderzeugung, Cover-Auswahl und Bildkontrolle bis zum finalen Render komplett autonom in einem durchgehenden Lauf aus.
 
-Hier entstehen alle Videos des Kanals **Denkwürfel**: ein Erklärkanal für Allgemeinwissen in Zahlen (Biologie, Geschichte, Politik, Geographie, Ideologien …) als 9:16-Shorts.
+Hier entstehen alle Videos des Kanals **Denkwürfel**: ein Erklärkanal mit der Nische „Die unsichtbaren Systeme deines Alltags“ (`kanal/NISCHE.md`) als 9:16-Shorts.
 
 **Standard für jedes neue Video: Skill `wissens-short`** – Look, Bewegungssprache, Sicherheitszonen, Sounds, Musik und Checkliste stehen dort. Grundlook seit 2026-11-11 ist das **Mittelding** (`projekte/wissen/mittel.tsx`, Beispiele `GPS-Mittel` und `Mittel-Stilbilder`). Weitere Bausteine: `projekte/wissen/` (`bausteine.tsx`, `stil.tsx`, `welten.tsx`). Prüfbilder: `npm run look -- <ID>`, MP4: `npm run render -- <ID>` (beide gehen auch ohne System-ffmpeg; dann ohne Kontaktbogen).
 

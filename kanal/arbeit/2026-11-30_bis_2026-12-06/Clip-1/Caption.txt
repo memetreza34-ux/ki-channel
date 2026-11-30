@@ -1,0 +1,15 @@
+Was passiert, wenn du deine Karte an die Kasse hältst
+
+Deine Bankkarte hat keinen Akku – trotzdem rechnet ihr Chip an der Kasse in einem Wimpernschlag einen Einmal-Code aus. Den Strom liefert der Kartenleser: Sein Magnetfeld schwingt 13,56 Millionen Mal pro Sekunde und erzeugt in einer hauchdünnen Kupferspule in der Karte genug Strom für den Chip. Deshalb klappt es nur auf wenige Zentimeter. Der Chip macht aus Betrag, einem Zähler und einer Zufallszahl der Kasse einen Code, den nur deine Karte und deine Bank prüfen können – abgefangen ist er wertlos. Bis 50 € geht es meist ohne PIN, nach ein paar Zahlungen fragt der Chip wieder nach.
+
+Schick das dem, der seine Karte immer noch reinsteckt.
+
+Quellen:
+- NFC / ISO 14443, 13,56 MHz, passive Karte, Reichweite meist ≤ 4 cm: Analog Devices, „Secure Microcontrollers NFC Overview“ – https://www.analog.com/en/resources/app-notes/secure-microcontrollers-nfc-overview.html
+- Einmal-Code aus Zufallszahl und Zähler, Bank lehnt bekannte Zähler ab: Bond et al., „Chip and Skim“ – https://arxiv.org/pdf/1209.2531
+- Kontaktlos bis 50 € ohne PIN, Zähler auf dem Chip: Finanztip – https://www.finanztip.de/kreditkarten/nfc-kontaktlos-bezahlen/ ; Sparkasse – https://www.sparkasse.de/unsere-loesungen/privatkunden/karten/girocard-kontaktlos.html
+
+Animation: eigene 3D-Grafik. Beispielwerte (Betrag, Zähler, Code) sind erfunden.
+Hinweis: Stimme ist ein KI-Klon.
+
+#denkwürfel #kontaktlos #technik #alltag #wissen

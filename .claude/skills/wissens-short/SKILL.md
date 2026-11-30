@@ -5,7 +5,7 @@ description: Produziert einen Allgemeinwissen-Short (9:16, 45–60 s) im Denkwü
 
 # Wissens-Short produzieren
 
-Seit 2026-10-31 ist Denkwürfel ein **Allgemeinwissen-Kanal in Zahlen** (Format-Vorbild: Instagram „schraffuren“ – nie deren Name, Logo oder konkrete Themen übernehmen). Ältere Vorgaben (Toki, heller Kanal-Look, KI-only) gelten für Shorts nicht mehr.
+**Seit 2026-11-29 gilt die Nische „Die unsichtbaren Systeme deines Alltags“** (`kanal/NISCHE.md`): Themen aus Verkehr, Bahn, Handy/Internet, Bezahlen, Strom, Logistik; Rezept A „Leitstand-Welt“ oder B „Makro-Objekt“ (`vorbild-analyse-2026-11-29.md`, Abschnitt 6). Vorher (seit 2026-10-31) war Denkwürfel ein **Allgemeinwissen-Kanal in Zahlen** (Format-Vorbild: Instagram „schraffuren“ – nie deren Name, Logo oder konkrete Themen übernehmen). Ältere Vorgaben (Toki, heller Kanal-Look, KI-only) gelten für Shorts nicht mehr.
 
 Code: `studio/projekte/wissen/` – `bausteine.tsx` (Farben, Titel, Zähler, Puls, Auftritt, Globus), Beispiele `Szenen.tsx` (Blitze, Jeans, Erdbahn) und `Daten.tsx` (Strom pro ChatGPT-Frage).
 
@@ -20,7 +20,15 @@ Verbindlich ist der 1-Phasen-Vollautopilot in `PRODUKTION.md` (ein Lauf, keine F
 
 ## Look und Regelwerk Text · Untertitel · Titel · Animation (Arman, 2026-11-08)
 
-Grundlage: Vorbild-Analyse vom 08.11. (`vorbild-analyse-2026-11-08.md`, 11 Reels je Kanal). Bausteine: `projekte/wissen/stil.tsx` (Text) und `projekte/wissen/welten.tsx` (Bühnen), Beispiele in Composition `Stil-Katalog`.
+Grundlage: Vorbild-Analyse vom 08.11. (`vorbild-analyse-2026-11-08.md`, 11 Reels je Kanal). **Neu ab 29.11.:** `vorbild-analyse-2026-11-29.md` (app.engineering, speedy_devv) – diese Punkte gehen vor:
+- **Eine Welt, Kamera fliegt:** eine 3D-Welt pro Video, `STATIONEN` fährt Totale → Karte → Schnitt → Detail in derselben Welt. Kein Weltbruch, keine Folge von Standbildern.
+- **Story-HUD Pflicht:** eine kleine Leiste oben, ganzes Video, 1–2 Messwerte, die auf den Schlüsselwörtern umspringen (z. B. `LIVE → CUT`, `~270 → ~100 km/h`). Ersetzt die Überschrift ab Sekunde 3.
+- **Bild füllen:** Handlung zwischen 15 und 70 % der Höhe, keine leere untere Hälfte.
+- **Etiketten-Chips** (Mono, Großbuchstaben, dünner Rahmen) am Objekt, 4–8 pro Video. **Punch-Tafel** 1–2 Mal auf der Pointe. **Auszahlung** am Schluss (Raster/Zähler springt um).
+- **Untertitel:** grau → weiß beim Sprechen, ein Schlüsselwort farbig, keine Kästen pro Wort.
+- **Schluss:** Aufruf zum Teilen/Kommentieren aus der Geschichte heraus, dann Loop.
+
+Bausteine: `projekte/wissen/stil.tsx` (Text) und `projekte/wissen/welten.tsx` (Bühnen), Beispiele in Composition `Stil-Katalog`.
 
 **Farben:** Grund `BG #0E1424`, Text `HELL #F3EFE7`, Akzent `AKZENT #FF6B4A` (Koralle), Cyan als zweite Signalfarbe nur sparsam (`PRODUKTION.md`), Nebeninfo `STAHL #8A93A8`. Eine Welt darf eigene Grundtöne haben (warmes Zimmer, grüne Insel), der Akzent bleibt.
 
@@ -46,7 +54,7 @@ Grundlage: Vorbild-Analyse vom 08.11. (`vorbild-analyse-2026-11-08.md`, 11 Reels
   - **Keine Quelle im Bild** (Arman, 2026-11-14): Quellen stehen nur in `Caption.txt`.
 - **Nein:**
   - Sätze, die schon gesprochen werden (dafür gibt es den Untertitel),
-  - Kapitel-Labels, Statuszeilen, Erklärkästen, Legenden ohne Not,
+  - Kapitel-Labels, Erklärkästen, Legenden ohne Not, mehr als ein Story-HUD,
   - das Schild „Illustration“ bei offensichtlich gezeichneten Bildern.
 - **Hinweis `Hinweis` („nachgebaut“, „Illustration“)** nur, wenn das Bild wie ein Foto oder ein echtes Produkt wirkt. Dann winzig oben links.
 

@@ -1,0 +1,1199 @@
+[
+  {
+    "text": "Du",
+    "startMs": 80,
+    "endMs": 120,
+    "timestampMs": 100,
+    "confidence": 0.918917
+  },
+  {
+    "text": " stehst",
+    "startMs": 120,
+    "endMs": 510,
+    "timestampMs": 440,
+    "confidence": 0.995042
+  },
+  {
+    "text": " nachts",
+    "startMs": 510,
+    "endMs": 850,
+    "timestampMs": 660,
+    "confidence": 0.982234
+  },
+  {
+    "text": " ganz",
+    "startMs": 850,
+    "endMs": 1080,
+    "timestampMs": 1120,
+    "confidence": 0.997603
+  },
+  {
+    "text": " allein",
+    "startMs": 1080,
+    "endMs": 1440,
+    "timestampMs": 1420,
+    "confidence": 0.982062
+  },
+  {
+    "text": " an",
+    "startMs": 1440,
+    "endMs": 1560,
+    "timestampMs": 1640,
+    "confidence": 0.987871
+  },
+  {
+    "text": " einer",
+    "startMs": 1560,
+    "endMs": 1860,
+    "timestampMs": 1800,
+    "confidence": 0.99886
+  },
+  {
+    "text": " roten",
+    "startMs": 1860,
+    "endMs": 2160,
+    "timestampMs": 2080,
+    "confidence": 0.965539
+  },
+  {
+    "text": " Ampel.",
+    "startMs": 2160,
+    "endMs": 2600,
+    "timestampMs": 2360,
+    "confidence": 0.992793
+  },
+  {
+    "text": " Kein",
+    "startMs": 2600,
+    "endMs": 2860,
+    "timestampMs": 2860,
+    "confidence": 0.995695
+  },
+  {
+    "text": " anderes",
+    "startMs": 2860,
+    "endMs": 3310,
+    "timestampMs": 3280,
+    "confidence": 0.994351
+  },
+  {
+    "text": " Auto",
+    "startMs": 3310,
+    "endMs": 3570,
+    "timestampMs": 3580,
+    "confidence": 0.995938
+  },
+  {
+    "text": " weit",
+    "startMs": 3570,
+    "endMs": 3830,
+    "timestampMs": 3820,
+    "confidence": 0.906502
+  },
+  {
+    "text": " und",
+    "startMs": 3830,
+    "endMs": 4020,
+    "timestampMs": 4100,
+    "confidence": 0.996968
+  },
+  {
+    "text": " breit.",
+    "startMs": 4020,
+    "endMs": 4560,
+    "timestampMs": 4220,
+    "confidence": 0.999415
+  },
+  {
+    "text": " Plötzlich",
+    "startMs": 4560,
+    "endMs": 5060,
+    "timestampMs": 4740,
+    "confidence": 0.997659
+  },
+  {
+    "text": " springt",
+    "startMs": 5060,
+    "endMs": 5480,
+    "timestampMs": 5200,
+    "confidence": 0.996217
+  },
+  {
+    "text": " sie",
+    "startMs": 5480,
+    "endMs": 5560,
+    "timestampMs": 5360,
+    "confidence": 0.990497
+  },
+  {
+    "text": " auf",
+    "startMs": 5560,
+    "endMs": 5740,
+    "timestampMs": 5520,
+    "confidence": 0.998152
+  },
+  {
+    "text": " grün.",
+    "startMs": 5740,
+    "endMs": 6120,
+    "timestampMs": 5700,
+    "confidence": 0.638372
+  },
+  {
+    "text": " Viele",
+    "startMs": 6120,
+    "endMs": 6490,
+    "timestampMs": 6440,
+    "confidence": 0.998327
+  },
+  {
+    "text": " glauben,",
+    "startMs": 6490,
+    "endMs": 7060,
+    "timestampMs": 6840,
+    "confidence": 0.997187
+  },
+  {
+    "text": " oben",
+    "startMs": 7060,
+    "endMs": 7260,
+    "timestampMs": 7300,
+    "confidence": 0.9587
+  },
+  {
+    "text": " auf",
+    "startMs": 7260,
+    "endMs": 7450,
+    "timestampMs": 7480,
+    "confidence": 0.998628
+  },
+  {
+    "text": " dem",
+    "startMs": 7450,
+    "endMs": 7640,
+    "timestampMs": 7660,
+    "confidence": 0.997402
+  },
+  {
+    "text": " Mast",
+    "startMs": 7640,
+    "endMs": 7900,
+    "timestampMs": 7820,
+    "confidence": 0.990573
+  },
+  {
+    "text": " sitzt",
+    "startMs": 7900,
+    "endMs": 8210,
+    "timestampMs": 8140,
+    "confidence": 0.989498
+  },
+  {
+    "text": " eine",
+    "startMs": 8210,
+    "endMs": 8460,
+    "timestampMs": 8340,
+    "confidence": 0.997592
+  },
+  {
+    "text": " Kamera.",
+    "startMs": 8460,
+    "endMs": 9100,
+    "timestampMs": 8800,
+    "confidence": 0.996881
+  },
+  {
+    "text": " Doch",
+    "startMs": 9100,
+    "endMs": 9300,
+    "timestampMs": 9260,
+    "confidence": 0.998232
+  },
+  {
+    "text": " das",
+    "startMs": 9300,
+    "endMs": 9470,
+    "timestampMs": 9500,
+    "confidence": 0.991083
+  },
+  {
+    "text": " stimmt",
+    "startMs": 9470,
+    "endMs": 9750,
+    "timestampMs": 9680,
+    "confidence": 0.998456
+  },
+  {
+    "text": " nicht.",
+    "startMs": 9750,
+    "endMs": 10160,
+    "timestampMs": 10020,
+    "confidence": 0.999287
+  },
+  {
+    "text": " Der",
+    "startMs": 10160,
+    "endMs": 10310,
+    "timestampMs": 10320,
+    "confidence": 0.99894
+  },
+  {
+    "text": " echte",
+    "startMs": 10310,
+    "endMs": 10570,
+    "timestampMs": 10520,
+    "confidence": 0.996662
+  },
+  {
+    "text": " Sensor",
+    "startMs": 10570,
+    "endMs": 10880,
+    "timestampMs": 10800,
+    "confidence": 0.995304
+  },
+  {
+    "text": " liegt",
+    "startMs": 10880,
+    "endMs": 11200,
+    "timestampMs": 11180,
+    "confidence": 0.997478
+  },
+  {
+    "text": " unsichtbar",
+    "startMs": 11200,
+    "endMs": 11710,
+    "timestampMs": 11440,
+    "confidence": 0.99065
+  },
+  {
+    "text": " direkt",
+    "startMs": 11710,
+    "endMs": 12080,
+    "timestampMs": 12060,
+    "confidence": 0.93365
+  },
+  {
+    "text": " unter",
+    "startMs": 12080,
+    "endMs": 12320,
+    "timestampMs": 12320,
+    "confidence": 0.987586
+  },
+  {
+    "text": " deinen",
+    "startMs": 12320,
+    "endMs": 12610,
+    "timestampMs": 12540,
+    "confidence": 0.980901
+  },
+  {
+    "text": " Reifen",
+    "startMs": 12610,
+    "endMs": 12920,
+    "timestampMs": 12780,
+    "confidence": 0.990403
+  },
+  {
+    "text": " im",
+    "startMs": 12920,
+    "endMs": 13110,
+    "timestampMs": 13040,
+    "confidence": 0.972938
+  },
+  {
+    "text": " Asphalt.",
+    "startMs": 13110,
+    "endMs": 14000,
+    "timestampMs": 13300,
+    "confidence": 0.992301
+  },
+  {
+    "text": " Schau",
+    "startMs": 14000,
+    "endMs": 14290,
+    "timestampMs": 14220,
+    "confidence": 0.999091
+  },
+  {
+    "text": " genau",
+    "startMs": 14290,
+    "endMs": 14570,
+    "timestampMs": 14600,
+    "confidence": 0.998681
+  },
+  {
+    "text": " auf",
+    "startMs": 14570,
+    "endMs": 14790,
+    "timestampMs": 14780,
+    "confidence": 0.997406
+  },
+  {
+    "text": " die",
+    "startMs": 14790,
+    "endMs": 14910,
+    "timestampMs": 14920,
+    "confidence": 0.999588
+  },
+  {
+    "text": " dunklen",
+    "startMs": 14910,
+    "endMs": 15310,
+    "timestampMs": 15160,
+    "confidence": 0.99681
+  },
+  {
+    "text": " Linien",
+    "startMs": 15310,
+    "endMs": 15650,
+    "timestampMs": 15540,
+    "confidence": 0.997012
+  },
+  {
+    "text": " auf",
+    "startMs": 15650,
+    "endMs": 15820,
+    "timestampMs": 15780,
+    "confidence": 0.995251
+  },
+  {
+    "text": " der",
+    "startMs": 15820,
+    "endMs": 15990,
+    "timestampMs": 16000,
+    "confidence": 0.9991
+  },
+  {
+    "text": " Straße.",
+    "startMs": 15990,
+    "endMs": 16640,
+    "timestampMs": 16340,
+    "confidence": 0.99574
+  },
+  {
+    "text": " Darunter",
+    "startMs": 16640,
+    "endMs": 17160,
+    "timestampMs": 16900,
+    "confidence": 0.970251
+  },
+  {
+    "text": " verläuft",
+    "startMs": 17160,
+    "endMs": 17660,
+    "timestampMs": 17360,
+    "confidence": 0.996932
+  },
+  {
+    "text": " eine",
+    "startMs": 17660,
+    "endMs": 17900,
+    "timestampMs": 17820,
+    "confidence": 0.998037
+  },
+  {
+    "text": " rechteckige",
+    "startMs": 17900,
+    "endMs": 18620,
+    "timestampMs": 18060,
+    "confidence": 0.967488
+  },
+  {
+    "text": " Kupferspule,",
+    "startMs": 18620,
+    "endMs": 19380,
+    "timestampMs": 18600,
+    "confidence": 0.991864
+  },
+  {
+    "text": " die",
+    "startMs": 19380,
+    "endMs": 19550,
+    "timestampMs": 19580,
+    "confidence": 0.776
+  },
+  {
+    "text": " sogenannte",
+    "startMs": 19550,
+    "endMs": 20110,
+    "timestampMs": 19820,
+    "confidence": 0.951223
+  },
+  {
+    "text": " Induktionsschleife.",
+    "startMs": 20110,
+    "endMs": 21320,
+    "timestampMs": 20260,
+    "confidence": 0.959923
+  },
+  {
+    "text": " Durch",
+    "startMs": 21320,
+    "endMs": 21600,
+    "timestampMs": 21540,
+    "confidence": 0.999197
+  },
+  {
+    "text": " diese",
+    "startMs": 21600,
+    "endMs": 21890,
+    "timestampMs": 21820,
+    "confidence": 0.99787
+  },
+  {
+    "text": " Spule",
+    "startMs": 21890,
+    "endMs": 22270,
+    "timestampMs": 22040,
+    "confidence": 0.996793
+  },
+  {
+    "text": " fließt",
+    "startMs": 22270,
+    "endMs": 22570,
+    "timestampMs": 22380,
+    "confidence": 0.97206
+  },
+  {
+    "text": " ständig",
+    "startMs": 22570,
+    "endMs": 22990,
+    "timestampMs": 22720,
+    "confidence": 0.996109
+  },
+  {
+    "text": " Strom",
+    "startMs": 22990,
+    "endMs": 23320,
+    "timestampMs": 23180,
+    "confidence": 0.99838
+  },
+  {
+    "text": " und",
+    "startMs": 23320,
+    "endMs": 23500,
+    "timestampMs": 23500,
+    "confidence": 0.973435
+  },
+  {
+    "text": " erzeugt",
+    "startMs": 23500,
+    "endMs": 23920,
+    "timestampMs": 23720,
+    "confidence": 0.999594
+  },
+  {
+    "text": " ein",
+    "startMs": 23920,
+    "endMs": 24100,
+    "timestampMs": 23980,
+    "confidence": 0.995251
+  },
+  {
+    "text": " unsichtbares",
+    "startMs": 24100,
+    "endMs": 24820,
+    "timestampMs": 24300,
+    "confidence": 0.995746
+  },
+  {
+    "text": " Magnetfeld.",
+    "startMs": 24820,
+    "endMs": 25640,
+    "timestampMs": 24980,
+    "confidence": 0.994789
+  },
+  {
+    "text": " Ohne",
+    "startMs": 25640,
+    "endMs": 25940,
+    "timestampMs": 25820,
+    "confidence": 0.998157
+  },
+  {
+    "text": " Fahrzeug",
+    "startMs": 25940,
+    "endMs": 26430,
+    "timestampMs": 26240,
+    "confidence": 0.998658
+  },
+  {
+    "text": " bleibt",
+    "startMs": 26430,
+    "endMs": 26720,
+    "timestampMs": 26660,
+    "confidence": 0.996561
+  },
+  {
+    "text": " die",
+    "startMs": 26720,
+    "endMs": 27000,
+    "timestampMs": 26820,
+    "confidence": 0.999367
+  },
+  {
+    "text": " Frequenz",
+    "startMs": 27000,
+    "endMs": 27390,
+    "timestampMs": 27000,
+    "confidence": 0.995292
+  },
+  {
+    "text": " dieses",
+    "startMs": 27390,
+    "endMs": 27750,
+    "timestampMs": 27560,
+    "confidence": 0.998163
+  },
+  {
+    "text": " Feldes",
+    "startMs": 27750,
+    "endMs": 28100,
+    "timestampMs": 27820,
+    "confidence": 0.95371
+  },
+  {
+    "text": " völlig",
+    "startMs": 28100,
+    "endMs": 28510,
+    "timestampMs": 28220,
+    "confidence": 0.996911
+  },
+  {
+    "text": " stabil.",
+    "startMs": 28510,
+    "endMs": 29080,
+    "timestampMs": 28580,
+    "confidence": 0.998112
+  },
+  {
+    "text": " Sobald",
+    "startMs": 29080,
+    "endMs": 29400,
+    "timestampMs": 29220,
+    "confidence": 0.991488
+  },
+  {
+    "text": " dein",
+    "startMs": 29400,
+    "endMs": 29620,
+    "timestampMs": 29640,
+    "confidence": 0.800079
+  },
+  {
+    "text": " schweres",
+    "startMs": 29620,
+    "endMs": 30070,
+    "timestampMs": 29960,
+    "confidence": 0.959715
+  },
+  {
+    "text": " Auto",
+    "startMs": 30070,
+    "endMs": 30280,
+    "timestampMs": 30380,
+    "confidence": 0.998685
+  },
+  {
+    "text": " aus",
+    "startMs": 30280,
+    "endMs": 30440,
+    "timestampMs": 30640,
+    "confidence": 0.996561
+  },
+  {
+    "text": " Stahl",
+    "startMs": 30440,
+    "endMs": 30710,
+    "timestampMs": 30760,
+    "confidence": 0.991524
+  },
+  {
+    "text": " darüber",
+    "startMs": 30710,
+    "endMs": 31200,
+    "timestampMs": 31180,
+    "confidence": 0.986824
+  },
+  {
+    "text": " rollt,",
+    "startMs": 31200,
+    "endMs": 31700,
+    "timestampMs": 31400,
+    "confidence": 0.977899
+  },
+  {
+    "text": " passiert",
+    "startMs": 31700,
+    "endMs": 32140,
+    "timestampMs": 32100,
+    "confidence": 0.954549
+  },
+  {
+    "text": " etwas",
+    "startMs": 32140,
+    "endMs": 32480,
+    "timestampMs": 32380,
+    "confidence": 0.995752
+  },
+  {
+    "text": " Entscheidendes.",
+    "startMs": 32480,
+    "endMs": 33640,
+    "timestampMs": 32860,
+    "confidence": 0.87853
+  },
+  {
+    "text": " Das",
+    "startMs": 33640,
+    "endMs": 33810,
+    "timestampMs": 33820,
+    "confidence": 0.996816
+  },
+  {
+    "text": " Metall",
+    "startMs": 33810,
+    "endMs": 34160,
+    "timestampMs": 34140,
+    "confidence": 0.995414
+  },
+  {
+    "text": " stört",
+    "startMs": 34160,
+    "endMs": 34500,
+    "timestampMs": 34360,
+    "confidence": 0.988487
+  },
+  {
+    "text": " das",
+    "startMs": 34500,
+    "endMs": 34670,
+    "timestampMs": 34660,
+    "confidence": 0.998353
+  },
+  {
+    "text": " Magnetfeld",
+    "startMs": 34670,
+    "endMs": 35260,
+    "timestampMs": 34960,
+    "confidence": 0.997375
+  },
+  {
+    "text": " und",
+    "startMs": 35260,
+    "endMs": 35430,
+    "timestampMs": 35460,
+    "confidence": 0.995186
+  },
+  {
+    "text": " löst",
+    "startMs": 35430,
+    "endMs": 35760,
+    "timestampMs": 35640,
+    "confidence": 0.99694
+  },
+  {
+    "text": " kleine",
+    "startMs": 35760,
+    "endMs": 36040,
+    "timestampMs": 36000,
+    "confidence": 0.995919
+  },
+  {
+    "text": " Wirbelströme",
+    "startMs": 36040,
+    "endMs": 36770,
+    "timestampMs": 36200,
+    "confidence": 0.99357
+  },
+  {
+    "text": " aus.",
+    "startMs": 36770,
+    "endMs": 37200,
+    "timestampMs": 36920,
+    "confidence": 0.992778
+  },
+  {
+    "text": " Dadurch",
+    "startMs": 37200,
+    "endMs": 37660,
+    "timestampMs": 37500,
+    "confidence": 0.997388
+  },
+  {
+    "text": " sinkt",
+    "startMs": 37660,
+    "endMs": 37900,
+    "timestampMs": 37820,
+    "confidence": 0.990416
+  },
+  {
+    "text": " die",
+    "startMs": 37900,
+    "endMs": 38080,
+    "timestampMs": 38000,
+    "confidence": 0.998753
+  },
+  {
+    "text": " Induktivität",
+    "startMs": 38080,
+    "endMs": 38890,
+    "timestampMs": 38240,
+    "confidence": 0.997801
+  },
+  {
+    "text": " der",
+    "startMs": 38890,
+    "endMs": 39010,
+    "timestampMs": 38840,
+    "confidence": 0.999184
+  },
+  {
+    "text": " Spule",
+    "startMs": 39010,
+    "endMs": 39360,
+    "timestampMs": 39040,
+    "confidence": 0.998195
+  },
+  {
+    "text": " und",
+    "startMs": 39360,
+    "endMs": 39510,
+    "timestampMs": 39480,
+    "confidence": 0.865669
+  },
+  {
+    "text": " die",
+    "startMs": 39510,
+    "endMs": 39660,
+    "timestampMs": 39660,
+    "confidence": 0.996405
+  },
+  {
+    "text": " Messfrequenz",
+    "startMs": 39660,
+    "endMs": 40270,
+    "timestampMs": 39820,
+    "confidence": 0.99478
+  },
+  {
+    "text": " im",
+    "startMs": 40270,
+    "endMs": 40370,
+    "timestampMs": 40380,
+    "confidence": 0.994594
+  },
+  {
+    "text": " Schaltkasten",
+    "startMs": 40370,
+    "endMs": 40980,
+    "timestampMs": 40600,
+    "confidence": 0.998891
+  },
+  {
+    "text": " steigt",
+    "startMs": 40980,
+    "endMs": 41360,
+    "timestampMs": 41300,
+    "confidence": 0.983485
+  },
+  {
+    "text": " messbar",
+    "startMs": 41360,
+    "endMs": 41720,
+    "timestampMs": 41640,
+    "confidence": 0.835562
+  },
+  {
+    "text": " an.",
+    "startMs": 41720,
+    "endMs": 42280,
+    "timestampMs": 41980,
+    "confidence": 0.974187
+  },
+  {
+    "text": " Die",
+    "startMs": 42280,
+    "endMs": 42450,
+    "timestampMs": 42380,
+    "confidence": 0.998818
+  },
+  {
+    "text": " Ampel",
+    "startMs": 42450,
+    "endMs": 42730,
+    "timestampMs": 42640,
+    "confidence": 0.999224
+  },
+  {
+    "text": " erkennt",
+    "startMs": 42730,
+    "endMs": 43220,
+    "timestampMs": 42960,
+    "confidence": 0.995693
+  },
+  {
+    "text": " sofort",
+    "startMs": 43220,
+    "endMs": 43480,
+    "timestampMs": 43400,
+    "confidence": 0.997029
+  },
+  {
+    "text": " dein",
+    "startMs": 43480,
+    "endMs": 43740,
+    "timestampMs": 43540,
+    "confidence": 0.992475
+  },
+  {
+    "text": " Auto",
+    "startMs": 43740,
+    "endMs": 43940,
+    "timestampMs": 43880,
+    "confidence": 0.998382
+  },
+  {
+    "text": " und",
+    "startMs": 43940,
+    "endMs": 44110,
+    "timestampMs": 44060,
+    "confidence": 0.998079
+  },
+  {
+    "text": " schaltet",
+    "startMs": 44110,
+    "endMs": 44570,
+    "timestampMs": 44300,
+    "confidence": 0.997919
+  },
+  {
+    "text": " um.",
+    "startMs": 44570,
+    "endMs": 44920,
+    "timestampMs": 44660,
+    "confidence": 0.997379
+  },
+  {
+    "text": " Aber",
+    "startMs": 44920,
+    "endMs": 45150,
+    "timestampMs": 45200,
+    "confidence": 0.997809
+  },
+  {
+    "text": " genau",
+    "startMs": 45150,
+    "endMs": 45440,
+    "timestampMs": 45460,
+    "confidence": 0.998235
+  },
+  {
+    "text": " deshalb",
+    "startMs": 45440,
+    "endMs": 45840,
+    "timestampMs": 45860,
+    "confidence": 0.996413
+  },
+  {
+    "text": " haben",
+    "startMs": 45840,
+    "endMs": 46180,
+    "timestampMs": 46120,
+    "confidence": 0.998167
+  },
+  {
+    "text": " Fahrräder",
+    "startMs": 46180,
+    "endMs": 46700,
+    "timestampMs": 46420,
+    "confidence": 0.998245
+  },
+  {
+    "text": " nachts",
+    "startMs": 46700,
+    "endMs": 47120,
+    "timestampMs": 46780,
+    "confidence": 0.996715
+  },
+  {
+    "text": " oft",
+    "startMs": 47120,
+    "endMs": 47230,
+    "timestampMs": 47160,
+    "confidence": 0.996964
+  },
+  {
+    "text": " ein",
+    "startMs": 47230,
+    "endMs": 47400,
+    "timestampMs": 47400,
+    "confidence": 0.999321
+  },
+  {
+    "text": " Problem.",
+    "startMs": 47400,
+    "endMs": 48080,
+    "timestampMs": 47740,
+    "confidence": 0.998353
+  },
+  {
+    "text": " Ein",
+    "startMs": 48080,
+    "endMs": 48250,
+    "timestampMs": 48240,
+    "confidence": 0.998411
+  },
+  {
+    "text": " leichter",
+    "startMs": 48250,
+    "endMs": 48710,
+    "timestampMs": 48520,
+    "confidence": 0.994404
+  },
+  {
+    "text": " Rahmen",
+    "startMs": 48710,
+    "endMs": 49080,
+    "timestampMs": 48860,
+    "confidence": 0.997824
+  },
+  {
+    "text": " aus",
+    "startMs": 49080,
+    "endMs": 49230,
+    "timestampMs": 49100,
+    "confidence": 0.998658
+  },
+  {
+    "text": " Alu",
+    "startMs": 49230,
+    "endMs": 49390,
+    "timestampMs": 49360,
+    "confidence": 0.990076
+  },
+  {
+    "text": " oder",
+    "startMs": 49390,
+    "endMs": 49620,
+    "timestampMs": 49620,
+    "confidence": 0.655628
+  },
+  {
+    "text": " Carbon",
+    "startMs": 49620,
+    "endMs": 50000,
+    "timestampMs": 49920,
+    "confidence": 0.832283
+  },
+  {
+    "text": " verändert",
+    "startMs": 50000,
+    "endMs": 50550,
+    "timestampMs": 50340,
+    "confidence": 0.992712
+  },
+  {
+    "text": " das",
+    "startMs": 50550,
+    "endMs": 50720,
+    "timestampMs": 50560,
+    "confidence": 0.998921
+  },
+  {
+    "text": " Magnetfeld",
+    "startMs": 50720,
+    "endMs": 51290,
+    "timestampMs": 50840,
+    "confidence": 0.997016
+  },
+  {
+    "text": " kaum.",
+    "startMs": 51290,
+    "endMs": 51760,
+    "timestampMs": 51400,
+    "confidence": 0.998753
+  },
+  {
+    "text": " Stehst",
+    "startMs": 51760,
+    "endMs": 52150,
+    "timestampMs": 51940,
+    "confidence": 0.74217
+  },
+  {
+    "text": " du",
+    "startMs": 52150,
+    "endMs": 52290,
+    "timestampMs": 52180,
+    "confidence": 0.899354
+  },
+  {
+    "text": " mitten",
+    "startMs": 52290,
+    "endMs": 52590,
+    "timestampMs": 52300,
+    "confidence": 0.996147
+  },
+  {
+    "text": " im",
+    "startMs": 52590,
+    "endMs": 52700,
+    "timestampMs": 52600,
+    "confidence": 0.998963
+  },
+  {
+    "text": " Feld,",
+    "startMs": 52700,
+    "endMs": 53090,
+    "timestampMs": 52820,
+    "confidence": 0.998833
+  },
+  {
+    "text": " passiert",
+    "startMs": 53090,
+    "endMs": 53410,
+    "timestampMs": 53320,
+    "confidence": 0.99405
+  },
+  {
+    "text": " nichts.",
+    "startMs": 53410,
+    "endMs": 54080,
+    "timestampMs": 53660,
+    "confidence": 0.998094
+  },
+  {
+    "text": " Stell",
+    "startMs": 54080,
+    "endMs": 54350,
+    "timestampMs": 54320,
+    "confidence": 0.990711
+  },
+  {
+    "text": " dich",
+    "startMs": 54350,
+    "endMs": 54570,
+    "timestampMs": 54480,
+    "confidence": 0.99371
+  },
+  {
+    "text": " deshalb",
+    "startMs": 54570,
+    "endMs": 54980,
+    "timestampMs": 54860,
+    "confidence": 0.996261
+  },
+  {
+    "text": " mit",
+    "startMs": 54980,
+    "endMs": 55140,
+    "timestampMs": 55000,
+    "confidence": 0.998681
+  },
+  {
+    "text": " den",
+    "startMs": 55140,
+    "endMs": 55290,
+    "timestampMs": 55200,
+    "confidence": 0.997501
+  },
+  {
+    "text": " Rädern",
+    "startMs": 55290,
+    "endMs": 55660,
+    "timestampMs": 55360,
+    "confidence": 0.98274
+  },
+  {
+    "text": " direkt",
+    "startMs": 55660,
+    "endMs": 56050,
+    "timestampMs": 55880,
+    "confidence": 0.992805
+  },
+  {
+    "text": " auf",
+    "startMs": 56050,
+    "endMs": 56170,
+    "timestampMs": 56060,
+    "confidence": 0.998411
+  },
+  {
+    "text": " die",
+    "startMs": 56170,
+    "endMs": 56360,
+    "timestampMs": 56240,
+    "confidence": 0.999363
+  },
+  {
+    "text": " sichtbare",
+    "startMs": 56360,
+    "endMs": 56800,
+    "timestampMs": 56440,
+    "confidence": 0.996305
+  },
+  {
+    "text": " Ecke",
+    "startMs": 56800,
+    "endMs": 57010,
+    "timestampMs": 56820,
+    "confidence": 0.995389
+  },
+  {
+    "text": " am",
+    "startMs": 57010,
+    "endMs": 57120,
+    "timestampMs": 57120,
+    "confidence": 0.999077
+  },
+  {
+    "text": " Rand.",
+    "startMs": 57120,
+    "endMs": 57600,
+    "timestampMs": 57320,
+    "confidence": 0.997335
+  },
+  {
+    "text": " Dort",
+    "startMs": 57600,
+    "endMs": 57790,
+    "timestampMs": 57740,
+    "confidence": 0.506679
+  },
+  {
+    "text": " ist",
+    "startMs": 57790,
+    "endMs": 57930,
+    "timestampMs": 57900,
+    "confidence": 0.991972
+  },
+  {
+    "text": " das",
+    "startMs": 57930,
+    "endMs": 58070,
+    "timestampMs": 58140,
+    "confidence": 0.990195
+  },
+  {
+    "text": " Magnetfeld",
+    "startMs": 58070,
+    "endMs": 58540,
+    "timestampMs": 58360,
+    "confidence": 0.994255
+  },
+  {
+    "text": " am",
+    "startMs": 58540,
+    "endMs": 58630,
+    "timestampMs": 58860,
+    "confidence": 0.993062
+  },
+  {
+    "text": " stärksten.",
+    "startMs": 58630,
+    "endMs": 59320,
+    "timestampMs": 59000,
+    "confidence": 0.989614
+  }
+]

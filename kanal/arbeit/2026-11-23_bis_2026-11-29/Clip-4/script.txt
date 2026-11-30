@@ -1,0 +1,7 @@
+Du stehst nachts ganz allein an einer roten Ampel. Kein anderes Auto weit und breit. Plötzlich springt sie auf Grün. Viele glauben, oben auf dem Mast sitzt eine Kamera. Doch das stimmt nicht. Der echte Sensor liegt unsichtbar direkt unter deinen Reifen im Asphalt.
+
+Schau genau auf die dunklen Linien auf der Straße. Darunter verläuft eine rechteckige Kupferspule, die sogenannte Induktionsschleife. Durch diese Spule fließt ständig Strom und erzeugt ein unsichtbares Magnetfeld. Ohne Fahrzeug bleibt die Frequenz dieses Feldes völlig stabil.
+
+Sobald dein schweres Auto aus Stahl darüber rollt, passiert etwas Entscheidendes. Das Metall stört das Magnetfeld und löst kleine Wirbelströme aus. Dadurch sinkt die Induktivität der Spule und die Messfrequenz im Schaltkasten steigt messbar an. Die Ampel erkennt sofort dein Auto und schaltet um.
+
+Aber genau deshalb haben Fahrräder nachts oft ein Problem. Ein leichter Rahmen aus Alu oder Carbon verändert das Magnetfeld kaum. Stehst du mitten im Feld, passiert nichts. Stell dich deshalb mit den Rädern direkt auf die sichtbare Ecke am Rand. Dort ist das Magnetfeld am stärksten.
