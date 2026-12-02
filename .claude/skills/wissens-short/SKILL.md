@@ -1,11 +1,13 @@
 ---
 name: wissens-short
-description: Produziert einen Allgemeinwissen-Short (9:16, 45–60 s) im Denkwürfel-Daten-Look – fester neugieriger Titel, ein sauberes Objekt oder Diagramm, echte Zahl mit Quelle. Verwenden, sobald Arman einen Wissens-Short, ein Fakten-Video, „Zahlen-Video“ oder ein neues Thema für den Kanal will („mach ein Short über …“, „wie viel …“, „so oft …“).
+description: Produziert einen Wissens-Short (9:16, Länge laut Armans Regel, derzeit 60–80 s) im Denkwürfel-Look – fester neugieriger Titel, ein sauberes Objekt oder Diagramm, echte Zahl mit Quelle. Verwenden, sobald Arman einen Wissens-Short, ein Fakten-Video, „Zahlen-Video“ oder ein neues Thema für den Kanal will („mach ein Short über …“, „wie viel …“, „so oft …“).
 ---
 
 # Wissens-Short produzieren
 
 **Seit 2026-11-29 gilt die Nische „Die unsichtbaren Systeme deines Alltags“** (`kanal/NISCHE.md`): Themen aus Verkehr, Bahn, Handy/Internet, Bezahlen, Strom, Logistik; Rezept A „Leitstand-Welt“ oder B „Makro-Objekt“ (`vorbild-analyse-2026-11-29.md`, Abschnitt 6). Vorher (seit 2026-10-31) war Denkwürfel ein **Allgemeinwissen-Kanal in Zahlen** (Format-Vorbild: Instagram „schraffuren“ – nie deren Name, Logo oder konkrete Themen übernehmen). Ältere Vorgaben (Toki, heller Kanal-Look, KI-only) gelten für Shorts nicht mehr.
+
+**Neueste Vorbild-Analyse: `vorbild-analyse-2026-12-02.md`** (Top-3 je Vorbild, Messwerte, Lücken). Kurz: Bildtempo passt schon; es fehlen Name im Hook, Länge, durchgehender Zustand (HUD/Status-Chip), echte Einschübe (`FotoEinschub`) und ein Teilen-Schluss (`TeilenEnde`, beide in `vorbild-bausteine.tsx`). Wiederholen mit Skill `vorbild-analyse`.
 
 Code: `studio/projekte/wissen/` – `bausteine.tsx` (Farben, Titel, Zähler, Puls, Auftritt, Globus), Beispiele `Szenen.tsx` (Blitze, Jeans, Erdbahn) und `Daten.tsx` (Strom pro ChatGPT-Frage).
 
@@ -14,9 +16,9 @@ Code: `studio/projekte/wissen/` – `bausteine.tsx` (Farben, Titel, Zähler, Pul
 Verbindlich ist der 1-Phasen-Vollautopilot in `PRODUKTION.md` (ein Lauf, keine Freigabe-Stopps). Dieser Skill liefert dazu Look, Skriptregeln und Bausteine.
 
 1. **Thema + Fakten:** eine überraschende Zahl, die man in *einem* Bild zeigen kann. Quelle + Datum aus Primärquelle (NASA, UN, Statistisches Bundesamt, Firmenangabe …). Eigene Rechnungen als „rund“ kennzeichnen und im Skript vorrechnen.
-2. **Skript** (`kanal/arbeit/<Mo>_bis_<So>/Clip-<n>/script.txt`; Ordnerregel in `kanal/README.md`): Satz 1 = stärkster Widerspruch/Rätsel, dann Ursache-Kette mit Brückensätzen (höchstens 3 große Zahlen), Schluss löst den Hook auf und führt ins erste Bild zurück. 130–180 Wörter (≈ 180 Wörter/Minute), Regeln unter „Skript“ weiter unten.
+2. **Skript** (`kanal/arbeit/<Mo>_bis_<So>/Clip-<n>/script.txt`; Ordnerregel in `kanal/README.md`): Satz 1 = stärkster Widerspruch/Rätsel, dann Ursache-Kette mit Brückensätzen (höchstens 3 große Zahlen), Schluss löst den Hook auf und führt ins erste Bild zurück. Wortzahl laut `.claude/arman-regeln.md` (derzeit 170–220), Regeln unter „Skript“ weiter unten. **Vor der Aufnahme Agent `skript-kritiker`** (Hook mit Name + Widerspruch, Kette, HUD-Zustand, Teilen-Schluss); unter 14/20 Punkten neu schreiben.
 3. **Ton:** Klon von Armans Stimme (`kanal/STIMMPROFIL.md`), Pausen kürzen, mit Whisper gegenlesen (fehlende Sätze einzeln nachklonen).
-4. **Bild + Video:** Flow-Bilder laut `PRODUKTION.md` und/oder Code-Bausteine; Wortzeiten (`npm run untertitel`), Beats wortgenau legen, Probebilder prüfen, Agent `video-kritiker`, nachbessern, rendern, -14 LUFS, ablegen.
+4. **Bild + Video:** Flow-Bilder laut `PRODUKTION.md` und/oder Code-Bausteine; Wortzeiten (`npm run untertitel`), Beats wortgenau legen, Probebilder prüfen, Agent `video-kritiker`, nachbessern, rendern, -14 LUFS, ablegen. Nach dem Export `npm run messen -- <Short.mp4>` (Abstand zu den Vorbildern als Zahl).
 
 ## Look und Regelwerk Text · Untertitel · Titel · Animation (Arman, 2026-11-08)
 

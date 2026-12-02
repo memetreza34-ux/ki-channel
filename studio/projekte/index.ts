@@ -28,6 +28,7 @@ import {steuerjahr} from './wissen/Steuerjahr';
 import {ampelSensor} from './wissen/AmpelSensor';
 import {cover} from './wissen/Cover';
 import {dokuDemo} from './wissen/DokuDemo';
+import {vorbildBausteine} from './wissen/VorbildBausteine';
 // neu:import
 
 export const PROJEKTE: Project[] = [
@@ -48,6 +49,7 @@ export const PROJEKTE: Project[] = [
   ...szenen,
   ...faecher,
   ...werkzeuge,
+  ...vorbildBausteine,
   ...stilKatalog,
   ...mittelStilbilder,
   ...gpsMittel,

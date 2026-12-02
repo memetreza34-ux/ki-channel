@@ -20,7 +20,8 @@
     "short-audio": "node studio/scripts/short-audio.mjs",
     "short-export": "node studio/scripts/short-export.mjs",
     "studio:check": "tsc -p studio/tsconfig.json",
-    "test": "vitest run studio"
+    "test": "vitest run studio",
+    "messen": "python3 studio/scripts/vorbild-messen.py"
   },
   "dependencies": {
     "@iconify-json/fluent-emoji-flat": "^1.2.6",

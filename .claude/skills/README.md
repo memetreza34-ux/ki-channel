@@ -25,6 +25,7 @@ Lineare Bewegung ist im Produktionscode nicht zulaessig, ausser fuer Endlos-Schl
 | Skill | Wofuer |
 |---|---|
 | `wissens-short` | Standard fuer jedes Kanal-Video: Allgemeinwissen-Short im Denkwuerfel-Look. |
+| `vorbild-analyse` | Top-Reels der Vorbilder im Browser messen und mit unseren Shorts abgleichen (`npm run messen`). |
 | `erklaervideo` | Allgemeiner Ablauf fuer andere Videos in `studio/` (Werbung, Spots). Vertrag: `studio/CLAUDE.md`. |
 
-Agent dazu: `.claude/agents/video-kritiker.md` (unabhaengige Sichtpruefung eines Kontaktbogens).
+Agenten: `.claude/agents/video-kritiker.md` (unabhaengige Sichtpruefung eines Kontaktbogens, mit Vorbild-Pflichtliste) und `.claude/agents/skript-kritiker.md` (Skript vor der Aufnahme gegen die Vorbild-Machart pruefen).

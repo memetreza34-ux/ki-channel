@@ -115,7 +115,8 @@ export const PunchTafel: React.FC<{text: string; ab: number; bis: number; top?: 
 
 /* ───────────── Untertitel: grau → weiß, ein Schlüsselwort farbig ───────────── */
 
-export const UntertitelLauf: React.FC<{captions: Caption[]; top?: number; farbig?: string[]; farbe?: string; seiteMs?: number; pausen?: Array<[number, number]>}> = ({captions, top = 1400, farbig = [], farbe = AKZENT, seiteMs = 900, pausen = []}) => {
+/** `unterstrich`: das gerade gesprochene Wort fett + unterstrichen (scroll.engineer/app.engineering-Art, Analyse 2026-12-02). */
+export const UntertitelLauf: React.FC<{captions: Caption[]; top?: number; farbig?: string[]; farbe?: string; seiteMs?: number; pausen?: Array<[number, number]>; unterstrich?: boolean}> = ({captions, top = 1400, farbig = [], farbe = AKZENT, seiteMs = 900, pausen = [], unterstrich = false}) => {
   const f = useCurrentFrame();
   const {fps} = useVideoConfig();
   const {pages} = useMemo(() => createTikTokStyleCaptions({captions, combineTokensWithinMilliseconds: seiteMs}), [captions, seiteMs]);
@@ -132,8 +133,9 @@ export const UntertitelLauf: React.FC<{captions: Caption[]; top?: number; farbig
           const key = roh.replace(/[.,!?;:„“"]/g, '').toLowerCase();
           const gesprochen = jetzt >= t.fromMs;
           const c = set.has(key) ? farbe : HELL;
+          const aktiv = unterstrich && jetzt >= t.fromMs && jetzt < t.toMs + 60;
           return (
-            <span key={i} style={{color: c, opacity: gesprochen ? 1 : 0.38}}>
+            <span key={i} style={{color: c, opacity: gesprochen ? 1 : 0.38, fontWeight: aktiv ? 900 : 700, textDecoration: aktiv ? `underline ${c} 5px` : 'none', textUnderlineOffset: 10}}>
               {roh}
             </span>
           );
